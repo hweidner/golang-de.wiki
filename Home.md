@@ -1,1 +1,83 @@
-Welcome to the golang-de wiki!
+# Die Programmiersprache Go
+
+**Diese Seiten werden derzeit überarbeitet. Es funktionieren nicht zwangsläufig alle Links!**
+
+_**This content is work in progress. Some links do not work yet.**_
+
+Go (golang) ist eine neue Programmiersprache, deren Entwicklung
+maßgeblich von Google getragen wird. Die Sprache ist imperativ und
+modular, mit Anleihen aus der Objektorientierung und funktionalen
+Sprachen. In die Entwicklung flossen Erfahrungen mit zahlreichen
+Sprachen ein, darunter C, C++, Java, Perl, Python und Algol.
+
+Die Sprache, Standardbibliothek und Toolchain sind erstklassig dokumentiert.
+Daneben gibt es eine Reihe von Newsseiten, Diskussionsforen und Blogs, die sich ganz
+oder teilweise der Go-Programmierung widmen. Diese Dokumente sind jedoch fast
+ausschließlich in englischer Sprache verfasst. Deutschsprachige Informationen über
+Go sind dagegen vergleichsweise rar.
+
+Auf diesen Seiten entsteht nach und nach eine deutschsprachige Informationssammlung über
+Go mit Anleitungen, Codebeispielen, Programmiertipps und Links auf interessante
+Informationquellen.
+
+## News
+
+13.02.2020 - Heute Nacht wurden
+[Go 1.13.8 und 1.12.17](https://groups.google.com/forum/#!topic/golang-announce/pYiaiBU6kvs)
+veröffentlicht. Darin sind kleinere Fehler in der Runtime und der
+Standardbibliothek behoben.
+
+06.02.2020 - Ein erster
+[Release Candidate](https://groups.google.com/forum/#!topic/golang-announce/mB1Mp9RlQw8)
+von Go 1.14 wurde veröffentlicht. Es gibt eine kleine Sprachänderung bei den
+Interfaces, außerdem Performanceverbesserungen beim ```defer``` Statement
+und Weiterentwicklung der Go Module.
+
+01.02.2020 - Im [Go-Blog](https://blog.golang.org/pkg.go.dev-2020)
+wird über den Stand der Entwickler-Seite
+[go.dev](https://go.dev) und der Paketsuchmaschine
+[pkg.go.dev](https://pkg.go.dev) berichtet. Geplant ist, die
+Paketsuche [godoc.org](https://godoc.org) einzustellen und
+auf pkg.go.dev umzuleiten.
+
+30.01.2020 - Ein [Artikel](https://blog.golang.org/go1.15-proposals)
+im offiziellen Go Blog beschreibt die geplanten Sprachänderungen für
+Go 1.15. Geplant sind drei kleinere Änderungen im Zusammenhang mit
+Type Conversions, Type Assertions und Konstanten. Darüber hinaus soll
+es eine Standardvorlage für die Einrichung von Proposals geben.
+
+20.03.2020 - Ein Blogpost der Cockroach-Labs erklärt, [warum Go Binaries so
+groß sind](https://www.cockroachlabs.com/blog/go-file-size/). Zentrale
+Erkenntnis ist, dass die Datenstruktur
+[runtime.pclntab](https://docs.google.com/document/d/1lyPIbmsYbXnpNj57a261hgOYVpNRcgydurVQIyZOz_o/pub),
+in der die Funktions- und Zeilennummern-Informationen für Stack-Dumps gespeichert
+sind, seit Go 1.2 unkomprimiert abgelegt wird. Diese macht ca. 1/4 bis 1/3
+der Binary-Größe aus.
+
+[Alle Nachrichten](/golang/News/)
+
+## Infrastruktur
+
+- [Compiler für Go](/golang/Compiler/)
+- [Laufzeitumgebung](/golang/Runtime/)
+- [Anbindung an Apache Webserver mit FastCGI](/golang/Apache/)
+- [Tipps und Tricks](/golang/Tipps/)
+
+## Sprache
+
+- [Spracheigenschaften](/golang/Eigenschaften/)
+- [Die Syntax von Go in Beispielen](/golang/Syntax/)
+- [Referenzsemantik](/golang/Referenz/) - wann wird *call by value*, wann *call by reference* verwendet?
+- [Objektorientierung in Go](/golang/OO/)
+- [Unicode, UTF-8, Strings und Byte Slices](/golang/utf-8/)
+
+## Externe Links
+
+- [Deutschsprachige Artikel, Vorträge, Community](/golang/LinksDE/)
+- [Deutschsprachige Bücher und eBooks](/golang/Books/)
+- [Presseartikel](/golang/Presse/)
+
+## Internationale Links
+
+- [Links in englischer Sprache](/golang/Links/)
+- [Go und andere Sprachen (größtenteils englisch)](/golang/Other/)
