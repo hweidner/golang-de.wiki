@@ -75,9 +75,8 @@ der Binary-Größe aus.
 
 - [Deutschsprachige Artikel, Vorträge, Community](LinksDE)
 - [Deutschsprachige Bücher und eBooks](Books)
-- [Presseartikel](Presse)
 
 ## Internationale Links
 
-- [Links in englischer Sprache](Links)
+- Links in englischer Sprache (wird noch überarbeitet)
 - [Go und andere Sprachen (größtenteils englisch)](Other)
