@@ -27,6 +27,13 @@ Ressourcen und Community
     auf [Xing](https://www.xing.com/) (Teilnahme erfordert eine
     kostenlose Mitgliedschaft).
 
+Presseartikel
+-------------
+
+- [Go-Channel von Golem](https://www.golem.de/specials/go/)
+- [Mit Go getaggte Artikel beim Linux-Magazin](http://www.linux-magazin.de/tag/go/)
+- [Go-Channel von JAXenter](https://jaxenter.de/tag/go)
+
 Usergroups / Meetups
 --------------------
 
