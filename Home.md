@@ -58,26 +58,26 @@ der Binary-Größe aus.
 
 ## Infrastruktur
 
-- [Compiler für Go](/golang/Compiler/)
-- [Laufzeitumgebung](/golang/Runtime/)
-- [Anbindung an Apache Webserver mit FastCGI](/golang/Apache/)
-- [Tipps und Tricks](/golang/Tipps/)
+- [Compiler für Go](Compiler)
+- [Laufzeitumgebung](Runtime)
+- [Anbindung an Apache Webserver mit FastCGI](Apache)
+- [Tipps und Tricks](Tipps)
 
 ## Sprache
 
-- [Spracheigenschaften](/golang/Eigenschaften/)
-- [Die Syntax von Go in Beispielen](/golang/Syntax/)
-- [Referenzsemantik](/golang/Referenz/) - wann wird *call by value*, wann *call by reference* verwendet?
-- [Objektorientierung in Go](/golang/OO/)
-- [Unicode, UTF-8, Strings und Byte Slices](/golang/utf-8/)
+- [Spracheigenschaften](Eigenschaften)
+- [Die Syntax von Go in Beispielen](Syntax)
+- [Referenzsemantik](Referenz) - wann wird *call by value*, wann *call by reference* verwendet?
+- [Objektorientierung in Go](Objektorientierung)
+- [Unicode, UTF-8, Strings und Byte Slices](UTF-8)
 
 ## Externe Links
 
-- [Deutschsprachige Artikel, Vorträge, Community](/golang/LinksDE/)
-- [Deutschsprachige Bücher und eBooks](/golang/Books/)
-- [Presseartikel](/golang/Presse/)
+- [Deutschsprachige Artikel, Vorträge, Community](LinksDE)
+- [Deutschsprachige Bücher und eBooks](Books)
+- [Presseartikel](Presse)
 
 ## Internationale Links
 
-- [Links in englischer Sprache](/golang/Links/)
-- [Go und andere Sprachen (größtenteils englisch)](/golang/Other/)
+- [Links in englischer Sprache](Links)
+- [Go und andere Sprachen (größtenteils englisch)](Other)
