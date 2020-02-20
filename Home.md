@@ -69,7 +69,7 @@ der Binary-Größe aus.
 - [Die Syntax von Go in Beispielen](Syntax)
 - [Referenzsemantik](Referenz) - wann wird *call by value*, wann *call by reference* verwendet?
 - [Objektorientierung in Go](Objektorientierung)
-- [Unicode, UTF-8, Strings und Byte Slices](UTF-8)
+- [Unicode, UTF-8, Strings und Byte Slices](UTF8)
 
 ## Externe Links
 
