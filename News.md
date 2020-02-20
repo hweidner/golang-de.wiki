@@ -1,0 +1,1373 @@
+# Aktuelles über Go
+
+## 2020
+
+* 13.02.2020 - Heute Nacht wurden
+  [Go 1.13.8 und 1.12.17](https://groups.google.com/forum/#!topic/golang-announce/pYiaiBU6kvs)
+  veröffentlicht. Darin sind kleinere Fehler in der Runtime und der
+  Standardbibliothek behoben.
+* 06.02.2020 - Ein erster
+  [Release Candidate](https://groups.google.com/forum/#!topic/golang-announce/mB1Mp9RlQw8)
+  von Go 1.14 wurde veröffentlicht. Es gibt eine kleine Sprachänderung bei den
+  Interfaces, außerdem Performanceverbesserungen beim ```defer``` Statement
+  und Weiterentwicklung der Go Module.
+* 01.02.2020 - Im [Go-Blog](https://blog.golang.org/pkg.go.dev-2020)
+  wird über den Stand der Entwickler-Seite
+  [go.dev](https://go.dev) und der Paketsuchmaschine
+  [pkg.go.dev](https://pkg.go.dev) berichtet. Geplant ist, die
+  Paketsuche [godoc.org](https://godoc.org) einzustellen und
+  auf pkg.go.dev umzuleiten.
+* 30.01.2020 - Ein [Artikel](https://blog.golang.org/go1.15-proposals)
+  im offiziellen Go Blog beschreibt die geplanten Sprachänderungen für
+  Go 1.15. Geplant sind drei kleinere Änderungen im Zusammenhang mit
+  Type Conversions, Type Assertions und Konstanten. Darüber hinaus soll
+  es eine Standardvorlage für die Einrichung von Proposals geben.
+* 24.01.2020 - Für den kommenden Dienstag wurde die Veröffentlichung von
+  [Go 1.13.7 und 1.12.16 angekündigt](https://groups.google.com/forum/#!topic/golang-announce/-sdUB4VEQkA).
+  Sie sollen Sicherheitskorrekturen für ein Zertifikatsproblem unter Windows
+  sowie eine noch nicht näher benannte Schwachstelle auf 32-Bit Systemen
+  bereitstellen.
+* 20.03.2020 - Ein Blogpost der Cockroach-Labs erklärt, [warum Go Binaries so
+  groß sind](https://www.cockroachlabs.com/blog/go-file-size/). Zentrale
+  Erkenntnis ist, dass die Datenstruktur
+  [runtime.pclntab](https://docs.google.com/document/d/1lyPIbmsYbXnpNj57a261hgOYVpNRcgydurVQIyZOz_o/pub),
+  in der die Funktions- und Zeilennummern-Informationen für Stack-Dumps gespeichert
+  sind, seit Go 1.2 unkomprimiert abgelegt wird. Diese macht ca. 1/4 bis 1/3
+  der Binary-Größe aus.
+* 19.01.2020 - Der Artikel [How to Write Go Code](https://golang.org/doc/code.html)
+  auf der offiziell Go-Homepage wurde aktualisiert und setzt nun konsequent
+  die Verwendung von Go 1.13 und Go-Modulen voraus.
+* 15.01.2020 - Ein Artikel auf Medium zählt Go neben Rust, Kotlin, TypeScript, Swift, Dart
+  und Julia zu den
+  [sieben besten modernen Programmiersprachen](https://towardsdatascience.com/top-7-modern-programming-language-to-learn-now-156863bd1eec),
+  die man lernen sollte. Als "modern" werden darin Sprachen bezeichnet, die
+  nach dem ersten iPhone im Jahr 2007 erschienen sind.
+* 13.01.2020 - Vom 21. bis 23. Januar 2020 findet in Berlin die Konferenz
+  [GoDays](https://www.godays.io/) statt.
+* 09.01.2020 - Das Go-Team hat
+  [Go 1.13.6 und 1.12.5](https://groups.google.com/forum/#!topic/golang-announce/RLFrcJ_FZZs)
+  freigegeben. Darin werden kleinere Fehler in der Runtime und der
+  HTTP-Bibliothek behoben.
+
+## 2019
+
+* 19.12.2019 - [Go Kit](https://github.com/go-kit/kit)
+  ist das wahrscheinlich bekannteste Microservice-Framework für Go.
+  Auf Medium gibt es einen guten
+  [Einführungsartikel](https://medium.com/swlh/getting-started-with-go-kit-f2ccf71d491f?)
+  dazu.
+* 19.12.2019 - Gestern wurde die erste Betaversion von Go 1.14 freigegeben.
+  Gemäß der noch sehr lückenhaften [Release Notes](https://tip.golang.org/doc/go1.14)
+  dürften die größten Änderungen bei den Go-Modulen liegen.
+* 11.12.2019 - Jaxenter vergleicht zum Jahresende
+  [die Programmiersprachen-Rankings TIOBE und
+  PYPL](https://jaxenter.de/karriere/programmiersprachen-rankings-vergleich-dezember-2019-89968).
+  In beiden schließt Go das Jahr 2019 auf Platz 15 ab.
+* 10.12.2019 - Ein Video auf der Entwickler-Site Morioh zählt Go zu den
+  [Top 5 Programming Languages to Learn in 2020](https://morioh.com/p/cc7415828279).
+  Die weiteren Empfehlungen sind Swift, Java, Javascript und Python,
+  außer der Reihe werden auch PHP, C# und SQL erwähnt.
+* 06.12.2019 - Die Go-Entwickler diskutieren den
+  [Vorschlag](https://github.com/golang/go/issues/35950), Unterstützung für
+  das Einbetten statischer binärer Dateien (z.B. Bilder) in die Go-Toolchain
+  aufzunehmen.
+* 05.12.2019 - Heute wurden
+  [Go 1.13.5 und 1.12.14 freigegeben](https://groups.google.com/forum/#!topic/golang-announce/2Vuzx20_rik).
+  Darin sind kleinere Fehler behoben, u.a. in der Runtime und in der HTTP
+  Standardbibliothek.
+* 23.11.2019 - Google unterstützt in seiner PaaS Plattform AppEngine nun
+  [Go 1.13](https://cloud.google.com/blog/products/application-development/updating-app-engine-with-more-new-runtimes).
+  Somit können Go-Module genutzt werden, zudem sinkt der RAM Verbrauch und
+  damit die Kosten bei der Nutzung.
+* 13.11.2019 - Das Go-Team gibt den
+  [Start des neuen Portals go.dev](https://blog.golang.org/go.dev) bekannt.
+  Während [golang.org](https://golang.org/) die Homepage des Open Source
+  Projekts Go bleibt, soll [go.dev](https://go.dev/) zu einem
+  zentraler Informationspool für Go-Entwickler werden.
+* 10.11.2019 - Die Cloud Native Foundation hat mit Vitess und Jaeger zwei
+  weiteren Projekten den *Graduated* Status erteilt. Die
+  [Liste](https://www.cncf.io/projects/) umfasst nun acht Projekte, sechs
+  davon in Go.
+* 08.11.2019 - Zwei Tage zu früh wurden im Go-Blog die Glückwünsche zum
+  [Geburtstag von Go](https://blog.golang.org/10years) veröffentlicht.
+  Am 10. November 2019 wurde Go im Open Source Blog von Google
+  [erstmals öffentlich angekündigt](https://opensource.googleblog.com/2009/11/hey-ho-lets-go.html)
+  und der Queltext einer Vorabversion zum Download angeboten. Die Version 1.0 mit dem
+  [Go 1 Kompatibilitätsversprechen](https://golang.org/doc/go1compat) folgte erst 2012.
+* 07.11.2019 - Heute wurde der
+  [vierte Teil](https://blog.golang.org/v2-go-modules)
+  der Blog-Serie über Go-Module veröffentlicht. Damit ist die Serie vollständig
+  ([Teil 1](https://blog.golang.org/using-go-modules),
+  [Teil 2](https://blog.golang.org/migrating-to-go-modules) und
+  [Teil 3](https://blog.golang.org/publishing-go-modules)).
+* 26.10.2019 - Fuzzing bedeutet das Testen von Programmen mit zufällig
+  generierten Daten. Der Artikel
+  [Fuzz Testing in Go](https://medium.com/a-journey-with-go/go-fuzz-testing-in-go-deb36abc971f)
+  auf Medium.com erklärt, wie das geht.
+* 26.10.2019 - [Chasquid](https://blitiri.com.ar/p/chasquid/) ist ein in Go
+  geschriebener SMTP Server. Er kann als Ersatz für Postfix oder Exim
+  verwendet werden.
+* 21.10.2019 - Die Go Standardbibliothek enthält einen fertigen Parser für Go
+  Quelltexte. Damit ist es möglich, sprachbezogene Tools wie einen Linter,
+  Interpreter oder sogar Compiler zu bauen.
+  Der Artikel [Interpreting Go](http://notes.eatonphil.com/interpreting-go.html)
+  beschreibt den Umgang mit dem Abstract Syntax Tree (AST).
+* 19.10.2019 - Ein Artikel im Go Blog erklärt die neuen Mechanismen der
+  [Fehlerbehandlung in Go 1.13](https://blog.golang.org/go1.13-errors).
+* 17.10.2019 - [Go 1.13.2 und 1.12.11](https://groups.google.com/forum/#!topic/golang-nuts/uQlAyLkZ5kg)
+  wurden heute wie angekündigt veröffentlicht. Die Security-Fixes betreffen
+  die Verifikation von SSL/TLS-Zertifikaten sowie die Indexprüfung bei Slices.
+* 12.10.2019 - Am kommenden Mittwoch sollen [Go 1.13.2 und
+  1.12.11](https://groups.google.com/forum/#!topic/golang-announce/7zbgLB1kCKU)
+  veröffentlicht werden. Grund ist ein bisher nicht näher benannter
+  Security Fix.
+* 26.09.2019 - Gestern wurden [Go 1.13.1 und
+  1.12.10](https://groups.google.com/forum/#!topic/golang-announce/cszieYyuL9Q)
+  veröffentlicht. Darin wird ein unter Umständen sicherheitsrelevanter Fehler im
+  HTTP Parser behoben.
+* 11.09.2019 - Im [IEEE Programmiersprachen-Ranking
+  2019](https://spectrum.ieee.org/computing/software/the-top-programming-languages-2019)
+  belegt Go den Platz 10. IEEE bewertet nach mehreren Kriterien, deren Gewichtung man in einem
+  [interaktiven Tool](https://spectrum.ieee.org/ns/IEEE_TPL_2019/index/2019/1/1/1/1/1/50/1/50/1/50/1/30/1/30/1/20/1/20/1/5/1/50/1/100/1/50/)
+  auch selber verändern kann.
+* 04.09.2019 - Das Go-Team gibt die [Veröffentlichung von Go 1.13
+  bekannt](https://groups.google.com/forum/#!topic/golang-announce/wQqVlKJiMBA).
+* 21.08.2019 - Heute wurde ein erster [Release Candidate von
+  Go 1.13](https://groups.google.com/forum/#!topic/golang-announce/WJwdF-j-UJI)
+  veröffentlicht. Go 1.13 unterstützt mehr Zahlenformate, vorzeichenbehaftete
+  shift counts und benutzt standardmäßig den von Google betriebenen Go-Modulproxy.
+  Die fertige Version soll noch im August erscheinen.
+* 13.08.2019 - Wie angekündigt, wurden heute [Go 1.12.8 und
+  1.11.13](https://groups.google.com/forum/#!topic/golang-announce/65QixT3tcmg)
+  veröffentlicht. Die behobenen Sicherheitsprobleme betreffen eine DoS
+  Schwachstelle bei HTTP/2 und einen Fehler im URL Parser.
+* 12.08.2019 - Der Vortrag [Warum Go?](https://media.ccc.de/v/froscon2019-2380-warum_go)
+  von der Konferenz [FrOSCon 2019](https://www.froscon.de/) ist als Video verfügbar.
+  Im Vortrag wird Go unter verschiedenen Gesichtspunkten mit Java und Node.js
+  verglichen.
+* 12.08.2019 - Das Go-Team hat für den kommenden Dienstag die [Veröffentlichung
+  von Go 1.12.8 und 1.11.13](https://groups.google.com/forum/#!topic/golang-announce/0uuMm1BwpHE)
+  angekündigt. Darin werden mehrere noch nicht benannte Sicherheitslücken beseitigt.
+* 05.08.2019 - Eric S. Raymond portiert sein Tool
+  [Reposurgeon von Python nach Go](https://www.pro-linux.de/news/1/27318/llvm-wechselt-von-svn-zu-git.html).
+  Das Tool ermöglicht u.a. Umzüge von Subversion nach Git und wird vom
+  LLVM-Projekt genutzt. Die Python-Version benötigt jedoch sehr viel RAM.
+* 24.07.2019 - Die Apache Software Foundation hat die Serverless
+  Computing Platform [OpenWhisk](http://openwhisk.apache.org/)
+  zum Top-Level-Projekt erklärt. Zu den unterstützten Programmiersprachen
+  gehören Go, Rust und Swift.
+* 19.07.2019 - Die Entwickler der quelloffenen Fileserver und Application
+  Platform Software [Owncloud](https://owncloud.org/) haben bekannt gegeben,
+  serverseitig [von PHP zu Go zu
+  migrieren](https://www.pro-linux.de/news/1/27272/owncloud-infinite-scale-vorgestellt.html).
+  Grund ist die bessere Parallelität und Effizienz von Go, jedoch ergeben sich
+  auch Vorteile bei der horizontalen Skalierung und im Software-Entwicklungsprozess.
+* 11.07.2019 - Auf der Konferenz [FrOSCon](https://www.froscon.de/), die
+  am 10. und 11. August in St. Augustin stattfindet, gibt es mit
+  [Warum Go?](https://programm.froscon.de/2019/events/2380.html) und
+  [Serverless ohne Vendor-Lock-In mit Go](https://programm.froscon.de/2019/events/2327.html)
+  zwei Vorträge über Go.
+* 09.07.2019 - Heute wurden [Go 1.12.7 und 1.11.12
+  veröffentlicht](https://groups.google.com/forum/#!topic/golang-announce/-JidGVRIVEc).
+  Die Minor Point Releases beheben Fehler im Compiler, Linker und der CGO
+  Schnittstelle.
+* 03.07.2019 - In der [Free Learning](https://www.packtpub.com/free-learning)
+  Reihe von Packt Publishing gibt es heute die zweite Auflage der _Go Programming
+  Blueprints_ von Mat Ryer. Für den Bezug ist eine (kostenlose) Registrierung
+  erforderlich, der Titel kann nur online gelesen werden.
+* 28.06.2019 - Zu der im August erwarteten neuen Go Version 1.13
+  [steht eine erste Beta bereit](https://groups.google.com/forum/#!topic/golang-announce/fmU5r5NfHZs).
+  Ein [Artikel im Go-Blog](https://blog.golang.org/go2-next-steps) erläutert die
+  Entwicklungen auf dem Weg zu Go 2.
+* 26.06.2019 - Mit [V](https://vlang.io/) positioniert sich eine neue Programmiersprache
+  als direkter Wettbewerber zu Go und Rust.
+* 12.06.2019 - Heute wurden
+  [Go 1.12.6 und 1.11.11](https://groups.google.com/forum/#!topic/golang-announce/dNU0sAdX65I)
+  veröffentlicht. Darin werden kleinere Fehler in allen Komponenten behoben.
+* 31.05.2019 - Zwei Youtube Videos erklären die Verwendung von
+  [Websockets](https://www.youtube.com/watch?v=dniVs0xKYKk) und
+  [Protocol Buffers](https://www.youtube.com/watch?v=NoDRq6Twkts) in Go.
+* 30.05.2019 - Im Rahmen der
+  [Free Learning](https://www.packtpub.com/free-learning)  Aktion von Packt gibt
+  es heute den Titel _Go Systems Programming_ kostenlos zum online Lesen. Das Buch
+  ist (gedruckt) 466 Seiten lang und wurde im September 2017 veröffentlicht.
+* 23.05.2019 - Die ersten 128-Bit Prozessoren werfen ihre Schatten voraus. Mit
+  [uint128](https://github.com/lukechampine/uint128) gibt es eine Bibliothek
+  für vorzeichenlose 128-Bit Integervariablen.
+* 13.05.2019 - In der [ActiveState Entwicklerbefragung
+  2019](https://www.activestate.com/resources/white-papers/developer-survey-2019-open-source-runtime-pains/)
+  belegt Go in der Kategorie der beliebtesten Programmiersprachen den 11.
+  Platz vor R, Ruby und PHP. Auf den vorderen drei Plätzen landen Python, C#
+  und Perl.
+* 07.05.2019 - Heute wurden
+  [Go 1.12.5 und 1.11.10](https://groups.google.com/forum/#!topic/golang-announce/GhnThAAITFI)
+  veröffentlicht. Die Releases beheben kleinere Fehler in Compiler, Linker, Runtime
+  und Standardbibliothek. Erstmals erreicht damit ein Go Release ein
+  zweistelliges Patchlevel.
+* 03.05.2019 - Der Artikel [Go is on a Trajectory to Become the Next Enterprise Programming
+  Language](https://hackernoon.com/go-is-on-a-trajectory-to-become-the-next-enterprise-programming-language-3b75d70544e)
+  auf Hackernoon erläutert anschaulich die Stärken, Schwächen und das Potenzial von Go.
+* 01.05.2019 - Mit Learning Functional Go gibt es heute einen weiteren Titel
+  zu Go in der
+  [Free Learning Aktion](https://www.packtpub.com/packt/offers/free-learning)
+  von Packt Publishing.
+* 29.04.2019 - Der Verlag Packt Publishing bietet im Rahmen seiner
+  [Free Learning](https://www.packtpub.com/packt/offers/free-learning) Reihe
+  täglich ein Online E-Book kostenlos an. Heute ist es das Go Cookbook
+  von Aaron Torres.
+* 20.05.2019 - [Revive](https://github.com/mgechev/revive) ist ein schneller und
+  erweiterbarer Ersatz für golint.
+* 15.04.2019 - Beim Release von Go 1.12.3 und 1.11.8 wurde versehentlich der
+  Bugfix für das CGO-Problem vergessen. Daher wurden nun
+  [Go 1.12.4 und 1.11.9](https://groups.google.com/forum/#!topic/golang-announce/_lOiGyQR5Fs)
+  veröffentlicht.
+* 09.04.2019 - StackOverflow hat die [Ergebnisse seiner diesjährigen
+  Entwicklerumfrage](https://insights.stackoverflow.com/survey/2019)
+  publiziert. Go belegt in der Kategorie _Most Loved_ den neunten und
+  in _Most Wanted_ den dritten Platz. Bei der tatsächlichen Nutzung kommt
+  Go auf Platz 13, bei der Einkommenshöhe auf Platz 3.
+* 09.04.2019 - [K9s](https://k9ss.io/) ist ein nützliches CLI Tool für die
+  Arbeit mit Kubernetes.
+* 09.04.2019 - Wenige Tage nach dem Update wurden
+  [Go 1.12.3 und Go 1.11.8](https://groups.google.com/forum/#!topic/golang-announce/o8f9J4WQhKs)
+  nachgeschoben. Damit wird ein [Fehler behoben](https://github.com/golang/go/issues/31293),
+  der im Zusammenhang mit älteren Linux-Distributionen und CGo auftreten kann.
+* 05.04.2019 - Heute wurden
+  [Go 1.12.2 und 1.11.7](https://groups.google.com/forum/#!topic/golang-announce/z9eTD34GEIs)
+  veröffentlicht. Darin wurden kleinere Fehler in Compiler, Runtime Toolchain
+  und Standardbibliothek behoben.
+* 31.03.2019 - Mit [Gio](https://git.sr.ht/~eliasnaur/gio) gibt es ein
+  weitere Cross-Platform GUI Toolkit für Go. Neben Linux, Windows und MacOS
+  unterstützt es auch Android und iOS.
+* 30.03.2019 - Uber hat seinen Workload Scheduler [Peloton](https://eng.uber.com/peloton/)
+  als [Open Source Software veröffentlicht](https://eng.uber.com/open-sourcing-peloton/).
+  Peloton orientiert sich an der Architektur von
+  [Google Borg](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43438.pdf)
+  und basiert auf [Apache Mesos](http://mesos.apache.org/).
+* 29.03.2019 - Das Cross-Plattform GUI Framework
+  [Fyne](https://fyne.io/) wurde in der ersten stabilen
+  [Version 1.0](https://github.com/fyne-io/fyne/releases/tag/v1.0.0)
+  freigegeben.
+* 29.03.2019 - Das Go Team hat die
+  [Ergebnisse der Entwickler-Befragung 2018](https://blog.golang.org/survey2018-results)
+  veröffentlicht. Die Ergebnisse gleichen weitgehend denen der
+  vorangegangen beiden Befragungen.
+* 23.03.2019 - Das CLI Tool CloudMonkey für die IaaS Orchestrierungsumgebung
+  Apache CloudStack wurde von Python nach Go portiert. Laut der
+  [Ankündigung](https://blogs.apache.org/foundation/entry/the-apache-software-foundation-announces47)
+  im Blog der Apache Software Foundation wurde dadurch ein
+  Geschwindigkeitsgewinn von Faktor 5 bis 20 erzielt.
+* 20.03.2019 - Ein Artikel im offiziellen Go-Blog erläutert die
+  [Verwendung von Go-Modulen](https://blog.golang.org/using-go-modules) in
+  Go 1.11 und 1.12.
+* 15.03.2019 - Heute wurden die neuen Go Releases
+  [1.12.1 und 1.11.6](https://groups.google.com/forum/#!topic/golang-announce/zQ5wLqPfLIU)
+  veröffentlicht. Sie beheben kleinere Fehler in Compiler, Bibliotheken und
+  Toolchain.
+* 02.03.2019 - Die [Rancher Labs](https://rancher.com/) haben das Projekt
+  [K3s](https://k3s.io/) vorgestellt. Dabei handelt es sich um eine
+  leichtgewichtige Kubernetes-Distribution.
+* 01.03.2019 - Ein [Forschungsbeitrag](https://songlh.github.io/paper/go-study.pdf)
+  untersucht bekannte Go-Projekte auf Fehler bei der Nebenläufigkeit.
+* 26.02.2019 - Heute Nacht wurde planmäßig
+  [Go 1.12 veröffentlicht](https://blog.golang.org/go1.12).
+* 13.02.2019 - Laut des
+  [Dice Tech Salary Report 2019](https://jaxenter.de/dice-tech-salary-report-2019-80298)
+  (Pressemeldung von JAXenter) liegt Go-Entwicklung an der Spitze der
+  bestbezahlten Technologiekenntnisse. Der Report ist nach Registrierung
+  kostenlos abrufbar.
+* 12.02.2019 - Heute wurde ein erster [Release Candidate für
+  Go 1.12](https://groups.google.com/forum/#!topic/golang-announce/r0R2jijOjBo)
+  veröffentlicht. Die fertige Version soll noch im Februar erscheinen.
+  Gegenüber Go 1.11 wurden hauptsächlich die Modulunterstützung,
+  Speicherverwaltung und Garbage Collection verbessert. Neu ist die
+  Unterstützung für TLS 1.3.
+* 31.01.2019 - Bei der diesjährigen
+  [HackerRank Studie](https://research.hackerrank.com/developer-skills/2019)
+  war Go die häufigste Antwort auf die Frage, welche Sprache man in diesem
+  Jahr lernen möchte. Mit deutlichem Abstand folgen Kotlin und Python.
+* 30.01.2019 - Neben Backends für webbasierte Anwendungen sind Proxies und
+  Gateways ein Haupteinsatzgebiet von Go. Der
+  [Livestatus Multitool Daemon](https://github.com/sni/lmd) ist ein
+  Proxy für das im Monitoring verbreitete Livestatus-Protokoll, das u.a.
+  von Nagios, Icinga und Check_MK verwendet wird.
+* 24.01.2019 - Ab sofort gibt es im sozialen Netzwerk
+  [MeWe](https://mewe.com/) eine deutschsprachige Diskussionsgruppe
+  [Die Programmiersprache Go](https://mewe.com/group/5c4b0dcb1c1ea52d0c45b6b0)
+  ([Einladung](https://mewe.com/join/golang-de)).
+* 24.01.2019 - Unter dem (hoffentlich noch nicht endgültigen) Namen
+  [GoDiscourse](https://github.com/godiscourse/godiscourse)
+  entsteht ein webbasiertes Diskussionsforum in Go.
+* 23.01.2019 - Wie angekündigt, wurden heute [Go 1.11.5 und Go 1.10.8
+  veröffentlicht](https://groups.google.com/forum/#!topic/golang-announce/mVeX35iXuSw).
+  Darin wird ein Fehler in der Implementierung der Elliptic Curve Cryptography
+  (ECC) behoben, der zu einem DoS-Angriff genutzt werden kann.
+* 23.01.2019 - Der Python-to-Go Transpiler [Grumpy](https://github.com/google/grumpy)
+  wurde von Google initiiert, wird aber nicht aktiv weiterentwickelt. Es gibt jedoch einen
+  [von der Community aktiv gepflegten Fork](https://github.com/grumpyhome/grumpy).
+* 22.01.2019 - Auf Heise online wurde der erste Teil einer Artikelserie
+  [Ein Einstieg in die Programmiersprache Go](https://heise.de/-4282998)
+  veröffentlicht.
+* 18.01.2019 - Die Container-Runtime [Podman](https://podman.io/) ist
+  [in Version 1.0 erschienen](https://podman.io/releases/2019/01/16/podman-release-v1.0.0.html).
+  Wie Docker wird Podman in Go entwickelt und führt Container unter
+  Linux aus. Es benötigt dazu aber keine root-Rechte und keinen ständig
+  laufenden Daemon
+  ([Vortragsfolien zu Podman, Buildah und
+  Skopeo](https://quantum-integration.org/slides/2018-11-21-podman-slides.pdf)).
+* 16.01.2019 - Nach Python und Node (Javascript) ist nun auch
+  [Go eine offizielle Sprache in Google
+  Functions](https://cloud.google.com/blog/products/application-development/cloud-functions-go-1-11-is-now-a-supported-language),
+  dem Serverless-Angebot in der Google Cloud Platform. Die
+  Go-Unterstützung hat noch Beta-Status und basiert auf Go 1.11, so
+  dass auch Go-Module verwendet werden können.
+* 15.01.2019 - Für das im Februar zu erwartende Go 1.12 gibt es eine
+  [zweite Betaversion](https://groups.google.com/forum/#!topic/golang-announce/QsjKbyHTaa8).
+  Zu den wesentlichen Neuerungen gehören Verbesserungen im Garbage
+  Collector und der Modulunterstützung sowie Support für TLS 1.3.
+* 02.01.2019 - [Sensu Go](https://sensu.io/) ist ein neues, in Go
+  geschriebenes Monitoring-System. Das Kernsystem Sensu Core steht unter
+  der MIT-License.
+
+## 2018
+
+* 16.12.2018 - In seiner
+  [Free Learning](https://www.packtpub.com/packt/offers/free-learning)
+  Aktion des Verlags Packt Publishing gibt es täglich ein eBook aus dem
+  Verlagsprogramm kostenlos. Heute ist es das
+  [Go Cookbook](https://www.packtpub.com/application-development/go-cookbook).
+* 15.12.2018 - Nur zwei Tage nach dem Security Release wurden
+  [Go 1.11.4 und 1.10.7](https://groups.google.com/forum/#!topic/golang-announce/7LQy56br6Y4)
+  freigegeben. Neben kleineren Bugfixes ist darin eine Regression
+  beim ```go get``` Kommando behoben, die mit der Vorversion eingeführt wurde.
+* 14.12.2018 - Das Programm für den
+  [Go Devroom](https://fosdem.org/2019/schedule/track/go/) auf der
+  [FOSDEM 2019](https://fosdem.org/2019/) am 2. Februar ist nun veröffentlicht.
+  Es gibt 16 30-minütige Vorträge sowie Lightning Talks von fünf
+  Minuten.
+* 14.12.2018 - [Go 1.11.3 und 1.10.6 wurden nun
+  veröffentlicht](https://groups.google.com/forum/#!topic/golang-announce/Kw31K8G7Fi0),
+  die angekündigten Sicherheitsprobleme betreffen das ```go get``` Kommando
+  und die Validierung von SSL Zertifikatsketten.
+* 13.12.2018 - Mit [GoCenter](https://jfrog.com/gocenter/) eröffnet Anfang
+  2019 ein zentrales Lib-Repository für Go. Die Qualität der Libraries soll
+  durch ein Validierungsverfahren gesichert werden.
+* 12.12.2018 - Mit dem neuen, von den [GrafanaLabs](https://grafana.com/)
+  initiierten Logging-Framework
+  [Loki](https://github.com/grafana/loki#loki-like-prometheus-but-for-logs)
+  entsteht eine leichtgewichtige, in Go geschriebene Alternative für das
+  zentrale Logging, z.B. in Kubernetes-Umgebungen.
+* 12.12.2018 - Auf der Konferenz [Code Days](https://www.code-days.de/),
+  die im Januar 2019 in München stattfindet, gibt es einen Vortrag über
+  [Programmiersprachen für die Cloud - Java und Go im
+  Vergleich](https://www.code-days.de/programm/programm-details/212/programmiersprachen-fuer-die-cloud-java-und-go-im-vergleich/).
+* 08.12.2018 - Am kommenden Mittwoch (12.12.) werden die neuen Go-Versionen
+  [1.11.3 und 1.10.6
+  veröffentlicht](https://groups.google.com/forum/#!topic/golang-announce/D4sE5tGvhe8).
+  Die Releases beheben ein bisher nicht näher bekanntes Sicherheitsproblem.
+  (Ergänzung: die Veröffentlichung verschiebt sich um einen Tag.)
+* 01.12.2018 - Mit [TinyGo](https://github.com/aykevl/tinygo) gibt es neben
+  [EmGo](https://github.com/ziutek/emgo) einen weiteren Go-Compiler für
+  Embedded Systems. TinyGo unterstützt derzeit die ARM- und AVR-Plattformen
+  sowie WebAssembly.
+  (Update: jetzt mit eigener [Website](https://tinygo.org/).)
+* 29.11.2018 - Go 2 wird langsam konkret: in einem
+  [Blogartikel](https://blog.golang.org/go2-here-we-come) erklärt das Go Team,
+  sich ab sofort auch Vorschlägen zur Verbesserung der Sprache, die nicht dem
+  [Go 1 Kompatibilitätsversprechen](https://golang.org/doc/go1compat)
+  genügen, zu widmen. Für die Diskussion und Entscheidung neuer Features wird
+  ein Prozess vorgestellt.
+* 18.11.2018 - Eine neue Artikelserie beschreibt die Programmierung von
+  [Microservices mit Go kit](https://medium.com/@shijuvar/go-microservices-with-go-kit-introduction-43a757398183).
+* 16.11.2018 - Auch 2018 findet wieder eine
+  [Go-Entwickler-Umfrage](https://goo.gl/8Vzquh) statt.
+* 16.11.2018 - [Go ist 9 Jahre alt](https://blog.golang.org/9years),
+  genauer gesagt die erste Veröffentlichung als Open Source.
+* 08.11.2018 - [Go 1.11.2 und 1.10.5](https://groups.google.com/forum/#!topic/golang-announce/XwnlNhVZE5o)
+  beheben diverse kleinere Fehler in Compiler, Standardbibliothek, Toolchain
+  und Dokumentation.
+* 02.11.2018 - Pünktlich zum Code Freeze von Go 1.12 erläutert eine
+  [Präsentation](https://blog.myitcv.io/gopherjs_examples_sites/present/?url=https://raw.githubusercontent.com/mvdan/talks/master/2018/go1.12-pre.slide&hideAddressBar=true)
+  die zu erwartenden Neuerungen. Diesmal sind es viele kleine Verbesserungen,
+  aber keine wesentlichen neuen Features.
+* 21.10.2018 - [PhotoPrism](https://photoprism.org/) ist eine interessante,
+  in Go geschriebene Software für die Verwaltung und Publikation von
+  Bildergallerien.
+* 19.10.2018 - Auf der größten europäischen Open Source Konferenz
+  [FOSDEM](https://fosdem.org/2019/) soll es auch 2019
+  [wieder einen Go-DevRoom geben](https://medium.com/@maartjeme/go-devroom-cfp-fosdem-2019-60616770f3a5).
+  Vortragsvorschläge werden bis Ende November entgegen genommen.
+* 19.10.2018 - Das Go Team erwägt, die Unterstützung für Binary-only
+  Packages einzustellen. Dazu hat Russ Cox eine
+  [Umfrage gestartet](https://groups.google.com/forum/#!topic/golang-nuts/juPzaRDVB9c),
+  um herauszufinden, ob reine Binärmodule derzeit in nennenswertem Umfang
+  genutzt werden.
+* 19.10.2018 - Im September fand in Minsk das
+  [GoWayFest 2.0](https://goway.io/) mit Vorträgen und Workshops statt. Die
+  [Videos der Vorträge](https://www.youtube.com/playlist?list=PLpVeA1tdgfCD7CRJ49gsRfwZPr9w-kS0O)
+  sind nun auf YouTube verfügbar.
+* 18.10.2018 - Laut eines [Artikels von Packt
+  Publishing](https://hub.packtpub.com/golang-plans-to-add-a-core-implementation-of-an-internal-language-server-protocol/)
+  gibt es Pläne, einen Language Server in die offizielle Go Toolchain
+  aufzunehmen. Ein Language Server ist ein Hilfsmittel für integrierte
+  Entwicklungsumgebungen, um Auto-Vervollständigung, Querverweise
+  und Sprung zur Definition von Namen sprachspezifisch anzubieten.
+* 17.10.2018 - [Die Google App Engine unterstützt nun
+  Go 1.11](https://blog.golang.org/appengine-go111). Gegenüber früheren
+  Versionen wurde die Benutzung vereinfacht. Es können jetzt alle Frameworks
+  genutzt werden, die Notwendigkeit einer speziellen AppEngine-Bibliothek
+  entfällt.
+* 11.10.2018 - [CLI Color](https://github.com/gookit/color#cli-color) ist eine
+  Bibliothek für die farbenfrohe Textausgabe in CLI Anwendungen.
+* 08.10.2018 - Im Rahmen einer
+  [Forschungsarbeit](https://www.usenix.org/conference/osdi18/presentation/cutler)
+  wurde ein POSIX-kompatibler Betriebssystemkern in Go geschrieben. Dabei
+  wurde auch von High Level Programmierkonstrukten wie Channels, Interfaces,
+  oder Maps Gebrauch gemacht. Anschließende Messungen zeigten, dass der
+  Kernel in typischen System Call Pfaden nur etwa 5-15% langsamer als eine
+  vergleichbare Implementierung in C ist.
+* 02.10.2018 - Heute wurde [Go 1.11.1
+  freigegeben](https://groups.google.com/forum/#!topic/golang-announce/pFXKAfoVJqw).
+  Das Minor Release behebt kleinere Fehler in Compiler, Runtime,
+  Standardbibliothek, Toolchain und Dokumentation.
+* 29.09.2018 - Mit [mergi](http://mergi.io/) gibt es eine Go-Bibliothek und ein
+  CLI Tool zur Bildbearbeitung. Der
+  [Sourcecode](https://github.com/noelyahan/mergi) steht unter der MIT Lizenz.
+* 29.09.2018 - In einem
+  [zweiteiligen](https://www.ardanlabs.com/blog/2018/08/scheduling-in-go-part1.html)
+  [Blogartikel](https://www.ardanlabs.com/blog/2018/08/scheduling-in-go-part2.html)
+  erklärt William Kennedy die Funktionsweise des Go Schedulers, warum
+  Goroutinen effizienter sind als Betriebssystem-Threads, und was man am
+  Scheduler noch verbessern könnte.
+* 02.09.2018 - Die Planungen für Go 2 werden langsam konkreter. Das Go Team
+  hat in dieser Woche drei
+  [*draft design* Dokumente](https://go.googlesource.com/proposal/+/master/design/go2draft.md)
+  zu Fehlerbehandlung und generischer Programmierung veröffentlicht.
+  Die Dokumente sind ausdrücklich nicht als Proposals, sondern als
+  Diskussionsgrundlage zu verstehen.
+* 24.08.2018 - Soeben wurden [Go 1.11](https://blog.golang.org/go1.11)
+  und 1.10.4 veröffentlicht. Go 1.11 enthält nur zwei wirkliche Neuerungen:
+  Modulunterstützung und WebAssembly. Daneben gibt es zahlreiche
+  Verbesserungen in Compiler, Runtime, Toolchain und Standardbibliothek.
+  Go 1.10.4 ist ein Bugfix-Release für die letzte Version von Go.
+* 05.08.2018 - Zu den mit Go 1.11 eingeführten Modulen (ehemals VGO) gibt es
+  jetzt eine [offizielle Dokumentation](https://github.com/golang/go/wiki/Modules)
+  im Go Wiki.
+* 24.07.2018 - Ein [Blogartikel](https://blog.golang.org/go-cloud)
+  im offiziellen Go-Blog stellt das neue Projekt
+  [Go Cloud](https://github.com/google/go-cloud#the-go-cloud-project)
+  vor. Dabei geht es um eine Sammlung von APIs für den Betrieb von
+  Go-Applikationen in den Clouds verschiedener Hersteller. Das Projekt
+  umfasst derzeit ein HTTP-Frontend, Storage, Datenbanken, Logging,
+  Konfiguration, Tracing und Health Checking.
+* 20.07.2018 - Auf der OSCON wurden die Preise in den Kategorien *Most
+  Impact*, *Breakout Year* und *Lifetime Achievement* an
+  [Kubernetes](https://kubernetes.io/), [Vault](https://www.vaultproject.io/)
+  und [Linux](http://kernel.org/) vergeben - zwei der drei Preisträger sind
+  Go-Projekte.
+* 20.07.2018 - Seit heute gibt es eine
+  [zweite Beta von Go 1.11](https://groups.google.com/forum/#!topic/golang-announce/RVR0FzIKBsU).
+  Darin steht nun auch die neue Modulverwaltung, ehemals bekannt als VGO, zur Verfügung.
+* 17.07.2018 - Auf der [FrOSCon 2018](https://www.froscon.de/) gibt es einen Vortrag über
+  [Nebenläufige reaktive Programmierung mit Go](https://programm.froscon.de/2018/events/2121.html)
+  sowie einen vierstündigen
+  [Go Workshop](https://programm.froscon.de/2018/events/2156.html) mit dem
+  Schwerpunkt CLI Programmierung. Die Konferenz findet am 25. und 26. August
+  in Sankt Augustin statt. (Nachtrag: Der Workshop wurde abgesagt!)
+* 28.06.2018 - Gestern wurde die erste
+  [Beta von Go 1.11](https://groups.google.com/forum/#!topic/golang-announce/m1Szl8Mu_Fs)
+  sowie eine Vorabversion der dazugehörigen
+  [Release Notes](https://tip.golang.org/doc/go1.11) veröffentlicht.
+  Wichtigeste Neuerung ist die Unterstützung von WebAssembly.
+* 26.06.2018 - Einer der häufigsten Kritikpunkte an Go ist das
+  Nicht-Vorhandensein von Generics. [Fo](https://github.com/albrow/fo)
+  ist ein experimenteller Fork von Go, der zeigt, wie Go mit Generics
+  aussehen könnte. Gewählt wurde ein Compile-Time Ansatz, vergleichbar
+  mit C++ Templates.
+* 26.06.2018 - Ein Framework für Unit Tests ist in Go bereits eingebaut.
+  Daneben gibt es eine Reihe von Testing Frameworks weiterer Anbieter,
+  größtenteils motiviert durch die Tools anderer Sprachen. Ein
+  [Blogartikel](https://bmuschko.com/blog/go-testing-frameworks/)
+  beschreibt die wichtigsten davon.
+* 26.06.2018 - Ein [Forschungsbeitrag](www.dcs.gla.ac.uk/~trinder/papers/sac-18.pdf)
+  vergleicht die Performance typischer nebenläufiger Operationen in Erlang, Scala
+  und Go. Go beeindruckt hauptsächlich beim Durchsatz der
+  Channel-Kommunikation, der stets um die Faktoren 2-5 höher als bei den
+  anderen Sprachen ist.
+* 12.06.2018 - Die diesjährige
+  [JetBrains Entwicklerstudie](https://www.jetbrains.com/research/devecosystem-2018/)
+  kürt Go zur *most promising programming language*.
+* 08.06.2018 - Heute wurden [Go 1.10.3 und 1.9.7
+  freigegeben](https://groups.google.com/forum/#!topic/golang-announce/_S9YQriFKuU).
+  Die Releases beheben kleinere Fehler in der Toolchain und der
+  Standardbibliothek und enthalten erste Vorbereitungen zur Einführung
+  von VGO.
+* 06.06.2018 - Mit [Kata Containers](https://katacontainers.io/) gibt es eine
+  weitere, in Go geschriebene Security-Erweiterung für Container-Runtimes.
+  Kata bildet eine "Mini-VM", die die Isolationseigenschaften virtueller
+  Maschinen mit der Performance von Containern bieten soll. Das Projekt wird
+  von der OpenStack Foundation gesteuert.
+* 29.05.2018 - Zu der jährlichen Entwickler-Umfrage auf StackOverflow liegen
+  nun auch die
+  [Ergebnisse aus Deutschland](https://www.stackoverflowbusiness.com/de/talent/ressourcen/stack-overflow-entwicklerumfrage-deutschland-report-2018)
+  vor. Go belegt hier Platz 5 in der Kategorie *beliebteste* und Platz 2 als
+  *meistgesuchte Programmiersprache*.
+* 28.05.2018 - Das Fehlen einer offiziellen GUI Library gehört zu häufigsten
+  Kritikpunkten an Go. Eine Wiki-Seite auf Github enthält eine
+  [Übersicht über verfügbare GUI Bibliotheken](https://github.com/tomarus/go-gui-libs/wiki).
+* 12.05.2018 - Die Zeitschrift iX enthält ab der aktuellen Ausgabe 5/2018 ein
+  3-teiliges [Go Tutorial](https://www.heise.de/-4023572).
+* 11.05.2018 - Ab sofort sind die
+  [Videos der diesjährigen Gophercon India](https://www.youtube.com/playlist?list=PLhJxE57Cki63cElK2kmt3_vi8j2eIHTqZ)
+  auf Youtube verfügbar.
+* 03.05.2018 - Mit
+  [gVisor](https://cloudplatform.googleblog.com/2018/05/Open-sourcing-gVisor-a-sandboxed-container-runtime.html)
+  veröffentlicht Google eine in Go geschriebene Sandbox für Docker Container.
+  Sie wird als alternative Runtime in Docker eingebunden und bildet eine
+  Firewall zwischen den System Calls, die ein Container tätigt, und dem
+  Kernel.
+* 02.05.2018 - Phoronix vergleicht die
+  [Performance von Ubuntu 16.04 und 18.04](https://www.phoronix.com/scan.php?page=article&item=ubuntu-1804-6systems&num=2)
+  auf sechs verschiedenen Prozessoren. Während die Unterschiede größtenteils
+  gering ausfallen, zeigen die Go-Benchmarks deutliche Verbesserungen. Kein
+  Wunder, denn es werden Go 1.6.2 mit 1.10.1 verglichen.
+* 01.05.2018 - Heute wurden [Go 1.10.2 und Go 1.9.6
+  veröffentlicht](https://groups.google.com/forum/#!topic/golang-announce/qXEbop4t-Wg).
+  Darin sind einige Fehler in Compiler, Linker und Toolchain behoben.
+* 26.04.2018 - [Go erhält ein neues Design.](https://blog.golang.org/go-brand)
+* 26.04.2018 - Heute wurde wie geplant
+  [Ubuntu 18.04 LTS "Bionic Beaver" freigegeben](https://lists.ubuntu.com/archives/ubuntu-announce/2018-April/000231.html).
+  Mit an Bord sind [Go 1.10.1](https://packages.ubuntu.com/bionic/golang)
+  und [Gccgo 8.0.1](https://packages.ubuntu.com/bionic/gccgo).
+* 20.04.2018 - Wieder mal wird Go
+  [für Malware missbraucht](https://www.csoonline.com/article/3266586/security/goscanssh-malware-targets-linux-systems-but-avoids-government-servers.html):
+  ein offensichtlich in Go geschriebener SSH Client scannt IP-Adressbreiche
+  nach zu offenen SSH-Servern, nistet sich auf den Systemen ein und meldet
+  seinen Fund über Tor an den Angreifer zurück.
+* 19.04.2018 - Das Jupyter Notebook, ein aus der
+  Python-Welt bekanntes Tool zur interaktiven Programmierung,
+  [unterstützt jetzt auch Go](https://medium.com/@yunabe/interactive-go-programming-with-jupyter-93fbf089aff1).
+* 19.04.2018 - Netflix hat seine auf Apache Mesos basierende
+  Container-Orchestrierungsplattform
+  [Titus](https://netflix.github.io/titus/) als Open Source Software
+  veröffentlicht. Der Orchestrierungsdienst
+  [Titus Control Plane](https://github.com/Netflix/titus-control-plane)
+  ist in Java, die Ablaufumgebung
+  [Titus Executor](https://github.com/Netflix/titus-executor) in Go
+  geschrieben.
+* 13.04.2018 - Gestern wurde der Application Server für Microservices
+  [NGINX Unit 1.0](https://www.nginx.com/blog/nginx-unit-1-0-released/)
+  freigegeben. Initial unterstützt er Perl, PHP, Python, Ruby und Go; weitere
+  Sprachen wie Javascript und Java sollen folgen.
+* 12.04.2018 - Wie man einen in Go geschriebenen Server in Systemd einbindet, erklären
+  [zwei](https://vincent.bernat.im/en/blog/2017-systemd-golang)
+  [Blogartikel](https://vincent.bernat.im/en/blog/2018-systemd-golang-socket-activation).
+* 11.04.2018 - Auf [GoChanges](https://gochanges.org/) können Änderungen
+  an Go-Programmen und Bibliotheken angezeigt werden. Die Seite funktioniert
+  analog zu [GoDoc](https://godoc.org/) und [GoIssues](https://goissues.org/),
+  ist allerdings (noch?) auf offizielle Go-Quellen der Standardbibliothek und
+  golang.org beschränkt.
+* 09.04.2018 - Dank des Parsers in der Standardbibliothek ist es einfach,
+  einen Parser für Go in Go zu schreiben. Daher gibt es viele Tools
+  für die statische Codeanalyse von Go-Programmen.
+  [Awesome Go Linters](https://github.com/golangci/awesome-go-linters)
+  enthält eine handverlesene Linkliste auf viele solcher Tools.
+* 08.04.2018 - Der Artikel
+  [Go on very small hardware](https://ziutek.github.io/2018/03/30/go_on_very_small_hardware.html)
+  beschreibt die Programmierung eines 32-Bit Microcontrollers mit 48 MHz, 4 kB
+  RAM und 16 kB Flash auf Basis von [Emgo](https://github.com/ziutek/emgo).
+* 06.04.2018 - Der April 2018 ist bei Canonical der
+  [Kubernetes Month](https://pages.ubuntu.com/kubernetes-month.html). Jede
+  Woche gibt es ein Webinar rund um [Kubernetes](https://kubernetes.io/),
+  eines der größten in Go geschriebenen Projekte.
+* 02.04.2018 - Auf dem [17. Augsburger Linux-Infotag](https://www.luga.de/Aktionen/LIT-2018/)
+  gibt es Vorträge über die in Go geschriebenen Tools
+  [brig](https://github.com/sahib/brig) zur Datensynchronisation und 
+  [SystemTestPortal](https://gitlab.com/stp-team/systemtestportal-webapp) für
+  manuelle Systemtests.
+* 29.03.2018 - Heute wurden
+  [Go 1.10.1 und Go 1.9.5](https://groups.google.com/forum/#!topic/golang-announce/IkPkOF8JqLs)
+  veröffentlicht. Die Releases beheben eine Reihe kleinerer Fehler.
+* 26.03.2018 - In der Podcast-Reihe [Go Time](https://changelog.com/gotime)
+  werden interessante Neuigkeiten und Lösungen rund um Go vorgestellt.
+* 22.03.2018 - Auf Basis der Vorschläge von Russ Cox gibt es mittlerweile ein
+  [Proposal](https://github.com/golang/proposal/blob/master/design/24301-versioned-go.md)
+  für die Versionierung von Modulen.
+* 22.03.2018 - [RSQL](http://rsql.ch/) ist ein leichtgewichtige Alternative zu
+  Microsoft SQL Server in Go.
+* 14.03.2018 - Die Seite [GoIssues](https://goissues.org/) bietet einen
+  Direkteinstieg auf offene Tickets (Issues) von Go-Projekten, wenn diese auf
+  den bekannten Hostingplattformen wie GitHub liegen. Die Site funktioniert
+  analog zu den Dokumentationen unter [GoDoc](https://godoc.org/).
+* 13.03.2018 - In der diesjährigen [Entwicklerumfrage](https://insights.stackoverflow.com/survey/2018)
+  von StackOverflow belegt Go den fünften Platz als *most loved* und den dritten als *most
+  wanted language*. Go-Entwickler liegen weltweit auf Platz neun, in den USA auf
+  Platz fünf der Einkommensskala.
+* 08.03.2018 - [A Gophers Reading List](https://github.com/enocom/gopher-reading-list)
+  ist eine handverlesene Linkliste mit Dokumentationen und Blogbeiträgen über Go.
+* 08.03.2018 - Vom 1. bis 3. August 2018 findet die
+  [GopherCon 2018](https://www.gophercon.co.uk/) in London statt.
+* 04.03.2018 - In einem [Blogbeitrag](https://blog.travelex.io/blazing-fast-microservice-with-go-and-lambda-d30d95290f28)
+  werden die Performance und der Speicherbedarf eines Microservice in Kotlin und Go
+  gemessen und daraus die Kosten beim Betrieb unter AWS Lambda berechnet.
+* 02.03.2018 - Die Alibaba Cloud, einer der größten weltweiten Cloud-Anbieter,
+  hat ihr [Go-SDK](https://github.com/aliyun/alibaba-cloud-sdk-go) in der
+  Version 1.0 veröffentlicht. Die Dokumentation ist allerdings überwiegend
+  nur auf Chinesisch verfügbar.
+* 01.03.2018 - Die Ergebnisse der
+  [Go-Umfrage 2017](https://blog.golang.org/survey2017-results) wurden
+  veröffentlicht. Es gibt nur kleine Verschiebungen gegenüber 2016.
+* 21.02.2018 - Russ Cox aus dem Go-Kernteam hat in einem
+  [zweiteiligen](https://research.swtch.com/vgo-intro)
+  [Blogbeitrag](https://research.swtch.com/vgo-tour)
+  einen neuen Vorschlag zur Versionsverwaltung für Go vorgelegt.
+* 16.02.2018 - Heute wurde [Go 1.10 freigegeben](https://blog.golang.org/go1.10).
+  Die wichtigsten [Neuerungen](https://golang.org/doc/go1.10) betreffen die
+  Toolchain. Die Änderungen an der Sprache, Runtime und Standardbibliothek
+  fallen vergleichsweise moderat aus.
+* 09.02.2018 - [hub](https://github.com/github/hub) ist ein in Go
+  geschriebenes Kommandozeilen-Tool für GitHub. Es vereinfacht
+  GitHub-spezifische Funktionen wie die Suche auf der Plattform, das Anzeigen
+  des Wiki oder das Erstellen von Pull Requests.
+* 08.02.2018 - Ein Artikel auf RedMonk analysiert die [Beliebtheit von
+  Frameworks](https://redmonk.com/fryan/2018/02/07/language-framework-popularity-a-look-at-go/)
+  für Webprogrammierung und Microservices.
+* 08.02.2018 - Gestern Abend wurde wie angekündigt
+  [Go 1.9.4 und Go 1.8.7 veröffentlicht](https://groups.google.com/forum/#!topic/golang-announce/s_hLxKF9ApA).
+  Darin wurde eine Sicherheitsschwäche behoben, durch die trickreich gebaute
+  Pakete beim Download mit `go get` beliebigen Code auf dem System ausführen
+  konnten.
+* 05.02.2018 - Die Folien des Vortrags
+  [The State of Go](https://speakerdeck.com/campoy/the-state-of-go-1-dot-10)
+  von der FOSDEM 2018 sind jetzt online. Sie geben einen guten Überblick
+  über die Neuerungen in Go 1.10.
+* 03.02.2018 - Die [GopherCon Iceland 2018](https://gophercon.is/) vom 31. Mai
+  bis 3. Juni ist die erste GopherCon in Europa.
+* 03.02.2018 - Auf YourBasic gibt es eine
+  [handverlesene Linkliste](http://yourbasic.org/golang/) für den Einsteig in Go.
+* 02.02.2018 - In einer
+  [Umfrage auf HackerRank](https://research.hackerrank.com/developer-skills/2018/)
+  unter knapp 40.000 Entwicklern belegt Go den ersten Platz bei der Frage,
+  welche Sprache man als nächstes lernen möchte. Bei der Frage nach der
+  beliebtesten Sprache kommt Go insgesamt auf Platz sieben, unter den 45-54jährigen
+  hinter Python auf zweiten Platz.
+* 02.02.2018 - Das Go Team hat eine Vorankündigung für das Release von
+  [Go 1.9.4 und 1.8.7](https://groups.google.com/forum/#!topic/golang-announce/lGkem2e5WyQ)
+  veröffentlicht. Es soll ein noch nicht näher benanntes Sicherheitsproblem
+  behoben werden.
+* 25.01.2018 - Der erste [Release Candidate für
+  Go 1.10](https://groups.google.com/forum/#!topic/golang-announce/Pt6Zra9OY3s),
+  das im Februar fertig sein soll, ist freigeben worden. Go 1.10 bringt
+  deutliche Verbesserungen bei der Toolchain. Dagegen fallen die Arbeiten an
+  Runtime und Standardbibliothek vergleichsweise moderat aus, an der Sprache
+  gibt es nur zwei minimale Änderungen.
+* 24.01.2018 - Der Artikel [Seven Programming Languages That Every Beginner Should
+  Consider](https://medium.com/@richardeng/seven-programming-languages-that-every-beginner-should-consider-3c3b7fa3eb9e)
+  attestiert Go den schnellsten Aufstieg aller Zeiten in die Top 10 der
+  Programmiersprachen. Daneben werden C, Java, Javascript und Python wegen ihrer
+  Bedeutung in der IT-Industrie, Elixir wegen seines Beitrags zur
+  nebenläufigen Programmierung und das Smalltalk-Derivat Pharo wegen seiner
+  Einfachheit empfohlen.
+* 24.01.2018 - Canonical, der Hersteller von Ubuntu Linux, hat den Februar zum
+  [Ubuntu product month](https://pages.ubuntu.com/ubuntu_product_month.html)
+  erklärt. In Webinaren wird jede Woche ein Enterprise-Produkt vorgestellt.
+  Am 7.2. ist dies der Container-Hypervisor LXD, am 28. die
+  Cloud-Automatisierungssoftware Juju; beide wurden in Go geschrieben.
+* 23.01.2018 - [Go 1.9.3](https://groups.google.com/forum/#!topic/golang-announce/MncqFjb7WMA)
+  behebt mehrere kleinere Fehler in Compiler, Runtime, Standardbibiliothek und Toolchain.
+* 23.01.2018 - Der deutsche Hostinganbieter Hetzner
+  bietet für die API seiner [Cloudserver](https://www.hetzner.de/cloud)
+  mit [hcloud-go](https://github.com/hetznercloud/hcloud-go)
+  eine Client-Bibliothek in Go. Go ist derzeit die einzige unterstützte
+  Sprache.
+* 22.01.2018 - Mit [Go auf der pure.box](https://www.wut.de/e-505ww-ww-npde-000.php)
+  des Herstellers W&T rückt Go in die Domäne der Industrie 4.0 vor.
+* 16.01.2018 - Die Automatisierungsplattform Lambda von Amazon Web Services
+  [unterstützt jetzt auch Go](https://aws.amazon.com/de/blogs/compute/announcing-go-support-for-aws-lambda/).
+* 11.01.2018 - Etwa einen Monat vor dem Release von Go 1.10 ist eine
+  [zweite Beta-Version](https://groups.google.com/forum/#!topic/golang-announce/mfyjMHbaeDA)
+  veröffentlicht worden. Das Go-Team bittet alle Entwickler um Tests,
+  insbesondere in exotischen Konstellationen und von seltener genutzten
+  Features der Go-Toolchain.
+* 11.01.2018 - Auf RankRed ist der Artikel
+  [9 New Programming Languages To Learn In 2018](https://www.rankred.com/new-programming-languages-to-learn/)
+  erschienen. Go kommt darin auf den ersten Platz, der Artikel ist aber auch
+  wegen anderer herausragender Sprachen wie Kotlin, Julia und Rust
+  lesenswert.
+
+## 2017
+
+* 22.12.2017 - Das Programm für den
+  [Go Developer Room](https://fosdem.org/2018/schedule/track/go/)
+  auf der [FOSDEM 2018](https://fosdem.org/2018/) steht fest. Anders als
+  in früheren Jahren findet er am Samstag statt.
+* 21.12.2017 - Die aktuelle Ausgabe der Golang Weekly fasst die
+  [Highlights des Jahres 2017](https://golangweekly.com/issues/192) zusammen.
+* 21.12.2017 - Unter [gameswithgo.org](http://gameswithgo.org/) startet
+  demnächst ein Online Tutorial zur Spieleprogrammierung in Go.
+* 08.12.2017 - Die erste Beta von
+  [Go 1.10 wurde freigegeben](https://groups.google.com/forum/#!topic/golang-announce/Zc6kgP2VzhY).
+* 01.12.2017 - Wie in den vergangenen Jahren gibt es bei der Gopher Academy
+  auch 2017 wieder einen
+  [Adventskalender](https://blog.gopheracademy.com/series/advent-2017/).
+  Bis zum 24. Dezember soll täglich ein interessanter Artikel publiziert
+  werden.
+* 27.11.2017 - Zu der für Februar geplanten neuen Go-Version 1.10 liegen
+  erste [Release Notes](https://tip.golang.org/doc/go1.10) vor. Die
+  Änderungen betreffen hauptsächlich die Standardbibliothek und die
+  Toolchain.
+* 27.11.2017 - Zum achten Geburtstag von Go berichtet das Go-Team in einem
+  Blogbeitrag von den
+  [erreichten Zielen und Erfolgen](https://blog.golang.org/8years).
+* 02.11.2017 - In einem Blogbeitrag auf StackOverflow wurde eine
+  [Liste der ungeliebtesten Programmiersprachen](https://stackoverflow.blog/2017/10/31/disliked-programming-languages/),
+  basierend auf Angaben von Job-Suchenden, veröffentlicht und ein Zusammenhang 
+  zwischen Beliebtheit und Wachstum hergestellt. Go gehört zu den Sprachen mit
+  einer geringen Ablehnungsquote und wächst dementsprechend stark.
+* 21.10.2017 - Nächste Woche sollen [Go 1.9.2 und 1.8.5 veröffentlicht
+  werden](https://groups.google.com/forum/#!topic/golang-dev/xpXPFZX_REo).
+  Die Releases beheben mehrere kleinere Bugs.
+  (Nachtrag: [ist mittlerweile geschehen](https://groups.google.com/forum/#!topic/golang-announce/s_hLxKF9ApA).)
+* 15.10.2017 - Im [aktuellen Statusbericht von GitHub](https://octoverse.github.com/)
+  belegt Go bei den populärsten Programmiersprachen (nach geöffneten Pull Requests)
+  den neuten Platz und lässt C hinter sich. Das in Go geschriebene
+  [Kubernetes](https://github.com/kubernetes/kubernetes) ist das Projekt
+  mit den mit großem Abstand meisten Diskussionsbeiträgen.
+* 10.10.2017 - In Go 1.9 wurde das neue Package [math/bits](https://golang.org/pkg/math/bits/)
+  in die Standardbibliothek aufgenommen. Was man damit machen kann, erläutert
+  [dieser Artikel](http://herman.asia/bit-manipulation-in-go-1-9).
+* 09.10.2017 - Interfaces gehören zu den wichtigsten Konzepten von Go. Sie
+  sind besonders leistungsfähig, wenn man die vorhandenen Interfaces der
+  Standardbibliothek für eigene Implementierungen nutzt, anstatt viele
+  kaum genutzte selber zu definieren. Eine Blogartikel liefert eine
+  [Übersicht über die wichtigsten
+  Interfaces](https://www.rzaluska.com/blog/important-go-interfaces/#golang).
+* 30.09.2017 - In der Mailingliste
+  [golang-announce](https://groups.google.com/forum/#!forum/golang-announce)
+  wurde die bevorstehende
+  [Veröffentlichung von Go 1.9.1 und 1.8.4](https://groups.google.com/forum/#!topic/golang-announce/Aqam2y8QoLA)
+  am kommenden Mittwoch bekannt gegeben. In beiden Versionen wird eine
+  bisher nicht näher bekannte Sicherheitslücke behoben.
+* 30.08.2017 - Auf github.com findet man eine
+  [Sammlung von Texten über Go](https://github.com/miguellgt/books/tree/master/go)
+  im PDF Format.
+* 25.08.2017 - Heute wurde [Go 1.9 freigegeben](https://blog.golang.org/go1.9).
+  Zu den wesentlichen Neuerungen zählen Typ-Aliase für die Code-Refakturierung
+  und monotone Zeit-Differenzen gegen Probleme mit der Schaltsekunde.
+* 22.08.2017 - Der Artikel
+  [Golang Guide](https://medium.com/@quintinglvr/golang-guide-a-list-of-top-golang-frameworks-ides-tools-e7c7866e96c9)
+  stellt je 10 wichtige Web Frameworks, Entwicklungsumgebungen und Tools für Go-Entwickler vor.
+* 07.08.2017 - Channels in Go ermöglichen die Kommunikation zwischen
+  Goroutinen innerhalb eines Go-Prozesses.
+  [Vice](https://github.com/matryer/vice)
+  erweitert dies um Kommunikation zwischen verschiedenen Prozessen,
+  die auf verschiedenen Rechnern laufen können. Bei Medium gibt es eine
+  [Einführung](https://medium.com/@matryer/introducing-vice-go-channels-across-many-machines-bcac1147d7e2)
+  dazu.
+* 28.07.2017 - Go wurde u.a. mit dem Ziel, dass Quelltexte leicht lesbar sein sollen,
+  entworfen. Dass man trotzdem schwer lesbaren Code schreiben kann, beweist
+  humorvoll der Artikel
+  [6 Go Tips You Should (probably not) Use](https://medium.com/@Raedwulf/6-go-tips-you-should-probably-not-use-b252dfd0a3c4).
+* 25.07.2017 - Es gibt einen ersten
+  [Release Candidate von Go 1.9](https://groups.google.com/forum/#!topic/golang-nuts/AvJ6FHZCiYQ).
+* 25.07.2017 - Die [Videos der GopherCon 2017](https://www.youtube.com/playlist?list=PL2ntRZ1ySWBdD9bru6IR-_WXUgJqvrtx9)
+  sind auf Youtube verfügbar.
+* 20.07.2017 - Ein Blogartikel erklärt die
+  [Funktionsweise des Schedulers für Goroutinen](https://rakyll.org/scheduler/).
+* 15.07.2017 - Mittlerweile ist die Go-Distribution
+  [ActiveGo](https://www.activestate.com/activego) in einer ersten
+  stabilen Version erschienen. ActiveGo vereinfacht die Installation
+  einer Entwicklungsumgebung, insbesondere unter Windows.
+* 13.07.2017 - Im Go-Kernteam wird erstmals öffentlich
+  [über Go 2 nachgedacht](https://blog.golang.org/toward-go2).
+  Konkrete Zusagen gibt es dabei nicht, außer Generics werden auch keine
+  Wünsche der Community angesprochen. Statt dessen geht es eher um den
+  Weg, auf dem man zu einem neuen Release gelangen könnte.
+* 13.07.2017 - Russ Cox schätzt die
+  [Anzahl der Go-Entwickler](https://research.swtch.com/gophercount) weltweit
+  anhand diverser Studien. Im Ergebnis kommt er auf eine halbe bis ganze Million.
+* 11.07.2017 - In der Juli-Ausgabe des
+  [TIOBE-Programmiersprachenindex](https://www.tiobe.com/tiobe-index/) liegt
+  Go erstmals auf Platz 10 und ist nur 1,2 Prozentpunkte von Platz 4 (Python)
+  entfernt.
+* 10.07.2017 - Mit [Elvish](https://github.com/elves/elvish) gibt es eine
+  in Go geschriebene Unix-Shell.
+* 22.06.2017 - Der Blogger Felix von Leitner
+  [kommentiert den Vorschlag, D zum festen Teil von GCC zu machen](http://blog.fefe.de/?ts=a7b51cac)
+  und vergleicht dabei D mit Go.
+* 15.06.2017 - Es gibt eine
+  [erste Beta von Go 1.9](https://groups.google.com/forum/#!msg/golang-announce/4NhDbvlC4pM/nowY_nAlAAAJ).
+* 05.06.2017 - Mit [gollvm](https://go.googlesource.com/gollvm/) arbeitet Google an einem
+  weiteren Go-Compiler auf Basis von LLVM. Das Projekt ist in einer sehr frühen Phase. Mit
+  [LLGo](https://github.com/go-llvm/llgo) gibt es bereits einen Go-Compiler auf LLVM-Basis.
+* 29.05.2017 - Ein
+  [Artikel im Entwickler-Magazin](https://entwickler.de/online/development/golang-das-neue-java-579800853.html)
+  stellt die Frage, ob sich Go ähnlich stark etablieren wird wie Java in den vergangenen 20 Jahren.
+* 26.05.2017 - Zur Mitte des Entwicklungszyklus für Go 1.9 gibt Francesc Campoy vom Go Team in
+  [The State of Go](https://talks.golang.org/2017/state-of-go-may.slide#1)
+  einen Überblick über die aktuellen Entwicklungsaktivitäten.
+* 26.05.2017 - Kurz nach dem Release von Go 1.8.2 folgt bereits
+  [Go 1.8.3](https://groups.google.com/forum/#!topic/golang-nuts/oUOV9PFq_8s).
+  Dabei handelt es sich um ein normales Bugfix-Release, das
+  [einige weniger schwere Fehler](https://github.com/golang/go/issues?q=milestone%3AGo1.8.3)
+  behebt. Neue Features gibt es nicht.
+* 23.05.2017 - Heute wurde [Go 1.8.2 und Go 1.7.6 freigegeben](https://groups.google.com/forum/#!topic/golang-nuts/vbHB2zj5xCk).
+  Grund war ein sicherheitsrelevanter Fehler in der Bibliothek für Kryptographie auf Basis elliptischer Kurven.
+* 12.05.2017 - Kurz nach dem Release von GCC 7 sind zahlreiche Neuerungen in die
+  Entwicklungsversion von GCC 8 eingezogen.
+  [Einer der größten ist das Update des Go Frontends auf den Stand von Go 1.8](http://www.phoronix.com/scan.php?page=news_item&px=Golang-Update-GCC-8).
+* 11.05.2017 - Zu den häufig geäußerten Kritikpunkten an Go gehört das nicht-Vorhandensein
+  von Generics. Ein Blogartikel erklärt, wie man
+  [mit Code-Generierung zum selben Ziel kommt](https://www.calhoun.io/using-code-generation-to-survive-without-generics-in-go/).
+* 05.05.2017 - Das freie E-Book
+  [Go Language - Web Application Secure Coding Practices](https://checkmarx.gitbooks.io/go-scp/)
+  behandelt Sicherheitsaspekte bei der Entwicklung webbasierter Anwendungen.
+* 05.05.2017 - Der Verlag [Packt Publishing](https://www.packtpub.com/) bietet täglich ein
+  [E-Book zum kostenlosen Download](https://www.packtpub.com/packt/offers/free-learning) an.
+  Heute handelt es sich dabei um den Titel
+  [Go Programming Blueprints](https://www.packtpub.com/application-development/go-programming-blueprints),
+  von Mat Ryder, der im Januar 2015 erschienen ist.
+* 04.05.2017 - Wenn dein Code trotz lokaler Optimierungen langsam bleibt, wird es Zeit, sich der
+  [Komplexität von Algorithmen](https://appliedgo.net/big-o/) und der O-Notation zu beschäftigen;
+  mit Beispielen in Go.
+* 28.04.2017 - Zu den Vorzeigeprojekten in Go gehört mittlerweile der Webserver [Caddy](https://caddyserver.com/).
+  Das aktuelle Release 0.10 [unterstützt nun auch HTTP/2 Server Push](https://caddyserver.com/blog/caddy-0_10-released).
+* 28.04.2017 - Langsam aber stetig werden immer mehr Alternativen zu bekannten Web-Services in Go
+  entwickelt. [Commento](https://github.com/adtac/commento) ist eine Kommentar-Engine und damit
+  eine freie Alternative zu dem bekannten Disqus, die man selbst hosten kann.
+* 20.04.2017 - Eine neue [Artikelserie](http://gopherdata.io/post/deeplearning_in_go_part_1/)
+  erläutert Deep Learning mit Beispielen in Go.
+* 16.04.2017 - Mit [C2Go](https://github.com/elliotchance/c2go) können C-Quelltexte automatisch
+  nach Go umgesetzt werden.
+* 16.04.2017 - Immer mehr kritische Infrastruktur-Komponenten von Linux-Systemen werden in
+  Go reimplementiert. Der SSH Daemon [Teleport](https://github.com/gravitational/teleport)
+  stellt eindrucksvoll die
+  [Stärken von Go bei der Systementwicklung](http://www.infoworld.com/article/3189668/open-source-tools/new-linux-ssh-server-shows-off-golangs-infrastructure-power.html)
+  unter Beweis.
+* 13.04.2017 - Eine neue [Developer Experience Working Group](https://blog.golang.org/developer-experience)
+  will die Einstiegshürden für neue Entwickler senken. U.a. sollen die [Go Tour](https://tour.golang.org/)
+  und der [Go Playground](https://play.golang.org/) verbessert werden.
+* 10.04.2017 - Der [Go Performance Playground](https://play.stackimpact.com/) ermöglicht
+  eine webbasierte Performanceanalyse (kleiner) Go-Programme.
+* 07.04.2017 -  Heute wurde [Go 1.8.1 veröffentlicht](https://golang.org/doc/devel/release.html#go1.8.minor).
+  Wie immer enthält das Minor-Release [diverse Bugfixes](https://github.com/golang/go/issues?q=milestone%3AGo1.8.1),
+  aber keine neuen Features.
+* 29.03.2017 - Eine neue Webseite von Google informiert über die
+  [Open Source Projekte](https://opensource.google.com/)
+  des Konzerns. Auch [Go](https://opensource.google.com/projects/go) und
+  [in Go geschriebene Projekte](https://opensource.google.com/projects/search?q=%20&language=go)
+  haben dort Einträge.
+* 28.03.2017 - Gemäß der
+  [diesjährigen Entwicklerumfrage von StackOverflow](https://stackoverflow.com/insights/survey/2017/)
+  gehören Go-Entwickler mit durchschnittlich $110.000 zu den Spitzenverdienern in den USA.
+  Die Entwickler wählten Go auf Platz 5 der *most loved* sowie Platz 3 der *most wanted
+  languages*.
+* 21.03.2017 - Seit heute ist die erste
+  [Beta-Version von ActiveGo](http://www.activestate.com/blog/2017/03/activego-beta-released)
+  für Windows verfügbar. [ActiveGo](http://www.activestate.com/go) ist ein Distribution von
+  Go mit wichtigen Third-Party Bibliotheken und Tools.
+* 16.03.2017 - Die Entwickler der verteilten, in Go geschriebenen Datenbank
+  [CockroachDB](https://www.cockroachlabs.com/) stellen in ihrem Blog ihre
+  [Implementierung einer Langzahlarithmetik-Bibliothek
+  apd](https://www.cockroachlabs.com/blog/apd-arbitrary-precision-decimal-package/)
+  vor. [apd](https://github.com/cockroachdb/apd) wird für den Datentyp DECIMAL
+  in CockroachDB verwendet.
+* 06.03.2017 - Im Dezember 2016 wurde eine Befragung zur Nutzung von Go durchgeführt.
+  [Die Ergebnisse sind nun veröffentlicht](https://blog.golang.org/survey2016-results).
+* 05.03.2017 - [GoKrazy](http://hweidner.de/post/2017/go-userland/) ist ein Userland für Linux,
+  das rein in Go geschrieben ist. Es orientiert sich am Raspberry Pi 3.
+* 28.02.2017 - Der Verlag dpunkt bietet Ende März einen eintägigen Workshop
+  [Schnelleinstieg in Go](http://www.dpunkt.de/lecture.php?event_id=7777) an.
+* 22.02.2017 - [Upspin](https://security.googleblog.com/2017/02/another-option-for-file-sharing.html)
+  ist ein interessantes neues Framework zum sicheren Filesharing in Go.
+* 21.02.2017 - Mit [fleet](https://github.com/coreos/fleet/)
+  und [Torus](https://github.com/coreos/torus) werden zwei einst vielversprechende
+  in Go geschriebene Projekte nicht mehr weiter entwickelt. fleet ist ein
+  Ausweitung von Systemd Unit Files in Cluster-Umgebungen, Torus ein
+  verteiltes Storagesystem.
+* 16.02.2017 - Heute wurde [Go 1.8 freigegeben](https://blog.golang.org/go1.8).
+* 06.02.2017 - [Awesome Go Storage](https://github.com/gostor/awesome-go-storage) ist eine
+  Liste handverlesener Programme und Bibliotheken rund um das Thema Datenspeicherung.
+* 27.01.2017 - [Go 1.7.5 und Go 1.8rc3](https://groups.google.com/forum/#!topic/golang-nuts/oLhiu3KHBsg)
+  wurden heute veröffentlicht.
+* 18.01.2017 - In einem Blogartikel gibt Russ Cox, einer der Hauptautoren des Go-Compilers Gc,
+  [seine persönlichen Pläne für die Weiterentwicklung von Go](https://research.swtch.com/go2017)
+  in diesem Jahr bekannt. Sie betreffen die Einführung von Typ-Aliasen, das Build-System,
+  Paketmanagement, Fehlerquellen und Fehlerbehandlung, Nebenläufigkeit und auch das
+  Dauerthema Generics.
+* 18.01.2017 - Eric S. Raymond vergleicht
+  [Rust und Go](https://blog.ntpsec.org/2017/01/18/rust-vs-go.html) bezüglich der
+  Eignung zur (Re-)Implementierung des sicheren NTP-Servers
+  [NTPsec](https://www.ntpsec.org/).
+* 18.01.2017 - Auf der Konferenz [parallel 2017](https://www.parallelcon.de/), die Ende
+  März in Heidelberg stattfindet, gibt es einen Workshop
+  [Schnelleinstieg in Go](https://www.parallelcon.de/veranstaltung-5702-schnelleinstieg-in-go.html)
+  und einen Vortrag [Go parallel](https://www.parallelcon.de/veranstaltung-5684-go-parallel.html).
+* 17.01.2017 - [Curated Go](https://twitter.com/CuratedGo) auf Twitter ist eine Sammlung
+  ausgewählter Artikel und Videos über Go.
+* 11.01.2017 - Der erste
+  [Release Candidate für Go 1.8](https://groups.google.com/forum/#!topic/golang-nuts/tr2ZKSQ42zE)
+  ist verfügbar. Die Entwickler erhoffen sich Feedback aus der Community, insbesondere
+  von Anwendungen unter Produktivlast.
+* 10.01.2017 - Ein erstes Programm für den
+  [Go Developer Room](https://fosdem.org/2017/schedule/track/go/)
+  auf der [FOSDEM 2017](https://fosdem.org/2017/) ist nun verfügbar.
+* 08.01.2017 - [Tiobe](http://www.tiobe.com/) hat Go zum zweiten Mal nach 2009 zur
+  [Programmiersprache des Jahres 2016](http://www.tiobe.com/tiobe-index/) gekürt.
+  Grundlage ist die Verbesserung im Rating beim Tiobe-Index, wo Go 2,16 Prozentpunkte
+  zulegen konnte. Auf den weiteren Plätzen folgen Dart (+0,95%) und Perl (+0,91%).
+* 05.01.2017 - Google hat mit [Grumpy](https://github.com/google/grumpy) einen
+  Python-to-Go Übersetzer vorgestellt. Die Hintergründe erläutert der Blogartikel
+  [Go running Python](https://opensource.googleblog.com/2017/01/grumpy-go-running-python.html).
+* 04.01.2017 - In Erwartung der bevorstehenden Veröffentlichung von Go 1.8 finden am 16.
+  Februar weltweit [Go 1.8 Release Parties](https://github.com/golang/go/wiki/Go-1.8-Release-Party)
+  statt.
+* 03.01.2017 - Die Entwickler der in Go geschriebenen, verteilten Datenbank
+  [TiDB](https://github.com/pingcap/tidb) haben einen ersten
+  [Release Candidate veröffentlicht](https://www.heise.de/newsticker/meldung/Release-Candidate-der-verteilten-Datenbank-TiDB-veroeffentlicht-3586610.html).
+  TiDB ist voll transaktional und lässt sich über ein NoSQL Frontend sowie
+  per SQL über das MySQL-Protokoll ansprechen.
+* 02.01.2017 - Ein Blogartikel bei der Gopher Academy beschreibt die
+  [Neuerungen von Go 1.8](https://blog.gopheracademy.com/advent-2016/go-1.8/).
+
+## 2016
+
+* 17.12.2016 - Mit [Gogland](https://blog.jetbrains.com/go/2016/12/15/announcing-gogland-brand-new-go-ide-from-jetbrains/)
+  erscheint eine neue IDE für Go von Jetbrains.
+* 16.12.2016 - Es gibt eine
+  [zweite Beta-Version von Go 1.8](https://groups.google.com/forum/#!topic/golang-nuts/5YvvkQjJJW0).
+  Der erste Release Candidate ist für Anfang Januar 2017 geplant.
+* 09.12.2016 - [ActiveGo](http://www.activestate.com/blog/2016/12/go-big-or-go-home-activego-beta-coming-february-2017)
+  soll bereits im Februar in einer ersten Betaversion erscheinen.
+* 09.12.2016 - Ein Artikel der GopherAcademy beschreibt die
+  [neuen Features von Go 1.8 beim Zugriff auf SQL Datenbanken](https://blog.gopheracademy.com/advent-2016/database_sql/).
+* 02.12.2016 - Gestern und heute wurden gleich drei neue Versionen von Go veröffentlicht.
+  [Go 1.8beta1](https://beta.golang.org/doc/go1.8) ist die erste öffentliche Betaversion
+  von Go 1.8.
+  [Go 1.6.4 und 1.7.4](https://groups.google.com/forum/#!topic/golang-nuts/cesfYcoBlEA)
+  schließen zwei Sicherheitslücken in den stabilen Versionen.
+* 01.12.2016 - Bei der Gopher Academy gibt es auch 2016 wieder einen
+  [Adventskalender](https://blog.gopheracademy.com/series/advent-2016/).
+  Bis zum 24. Dezember soll jeden Tag ein Artikel erscheinen.
+* 22.11.2016 - Seit einiger Zeit tobt in verschiedenen Mailinglisten und Foren die
+  Diskussion um die Einführung von Aliases als Sprachfeature in Go. Auf Hackernoon
+  gibt es nun eine nicht ganz objektive, aber lesenswerte
+  [Zusammenfassung](https://hackernoon.com/gos-alias-proposal-and-all-my-concerns-of-google-controlling-go-a39f6c6046aa#.pq02vzd5n).
+* 17.11.2016 - Das Go-Team ist immer mal wieder für eine Überraschung gut.
+  Seit gestern gehört auch ein [eigener Font](https://blog.golang.org/go-fonts)
+  zu den Produkten des Go-Projekts.
+* 12.11.2016 - [Activestate](http://www.activestate.com/) kennen viele als Anbieter
+  schlüsselfertiger Perl-, TCL- und Python-Distributionen unter Windows. Nun werden mit
+  Ruby, Node.js, Lua und Go weitere Sprachen
+  [ins Programm aufgenommen](https://www.heise.de/developer/meldung/ActiveState-nimmt-Ruby-Node-js-Go-und-Lua-ins-Portfolio-mit-auf-3455094.html).
+* 11.11.2016 - Die Folien meines Vortrags zur Parallelprogrammierung in Go sind nun
+  [online](/docs/Vortrag_Go_ORR2016/).
+* 11.11.2016 - Go wurde gestern [7 Jahre alt](https://blog.golang.org/7years).
+* 23.10.2016 - Auf der [OpenRheinRuhr 2016](http://openrheinruhr.de/) am 5./6. November 2016
+  in Oberhausen halte ich einen Vortrag über
+  [Parallelprogrammierung in Go](http://programm.openrheinruhr.de/current/events/513.de.html).
+* 20.10.2016 - Heute wurde [Go 1.7.3](https://golang.org/doc/devel/release.html#go1.7.minor)
+  veröffentlicht. Dass die Version 1.7.2 übersprungen wurde, ist
+  [Absicht](https://groups.google.com/forum/#!topic/golang-nuts/f5egnoSnBjY):
+  sie wurde bereit im Git Repository zur Veröffentlichung getaggt, danach verhinderte ein
+  Bug Report das Release in letzter Minute. 
+* 07.10.2016 - Auf imgur.com ist ein [Vergleich der Compilierzeiten](http://imgur.com/a/jQUav)
+  zwischen Visual C++, D, Go, Free Pascal und Rust erschienen. Compiliert wurde jeweils mit
+  und ohne Optimierungen. Go schlägt sich gut und liegt Kopf an Kopf mit unoptimiertem C++,
+  während Rust sehr langsam wird und D und Free Pascal bei zunehmener Programmgröße aussteigen.
+* 23.09.2016 - Das Fehlen einer GUI Bibliothek ist einer der Hauptkritikpunkte an Go.
+  In diese Lücke springt [Gallium](https://github.com/alexflint/gallium), mit dem man
+  Desktop-Anwendungen in Go, HTML, CSS und Javascript erstellen kann.
+* 19.09.2016 - Mit [Gorgonia](http://blog.chewxy.com/2016/09/19/gorgonia/) gibt es eine
+  Bibliothek für Maschinelles Lernen und Neuronale Netze in Go.
+* 19.09.2016 - Es gibt eine erste Implementierung des
+  [Plugin Execution Mode](https://tip.golang.org/pkg/plugin/),
+  mit dem sich Go Packages zur Laufzeit nachladen lassen. Derzeit funktioniert das nur unter Linux.
+* 16.09.2016 - In einer von GitHub veröffentlichten [Nutzungsstatistik](https://octoverse.github.com/)
+  belegt Go den 10. Platz bei der Anzahl der Pull Requests. Mit 93% Wachstum kommt Go in dieser
+  Kategirie sogar auf Platz 4 hinter Swift, Typescript und Javascript.
+* 06.09.2016 - Auch Bad Guys nutzen Go: Mit [Linux.Rex.1](http://vms.drweb.com/virus/?_is=1&i=8436299&lng=en)
+  ist ein Trojaner für Linux aufgetaucht, der in Go geschrieben wurde.
+* 30.08.2016 - Nachdem Go 1.7 eine Portierung auf Linux/s390 brachte, diskutieren Entwickler
+  auf der Mailingliste golang-dev nun über einen
+  [Port auf z/OS](https://groups.google.com/forum/#!topic/golang-dev/f6IC8Dm7weI) ohne Linux
+  darunter. Als Hauptprobleme werden dabei der von z/OS standardmäßig verwendete
+  [EBCDIC](https://de.wikipedia.org/wiki/Extended_Binary_Coded_Decimal_Interchange_Code)-Zeichensatz
+  und der fehlende, für CGO wichtige GCC-Support genannt.
+* 30.08.2016 - In der August-Version des [TIOBE-Index](http://www.tiobe.com/tiobe-index/) ist
+  Go von Platz 55 auf 20 geklettert. Ursache ist allerdings eine Änderung des Messverfahrens;
+  es wird nicht mehr nach "Google Go", sondern nur noch nach "Go" gesucht.
+* 29.08.2016 - In einer
+  [Diskussion auf Reddit](https://www.reddit.com/r/golang/comments/4zr8j0/what_should_we_be_excited_about_in_go_18/)
+  äußert sich Brad Fitzpatrick zu den Plänen für Go 1.8. Neben weiteren Arbeiten an SSA und kleineren Binaries
+  soll es einen "Plugin Execution Mode" geben. Damit können Module zur Laufzeit nachgeladen werden.
+* 29.08.2016 - Das Thema Paketmanagement bleibt ein Dauerbrenner in der Go Community. Gemäß einer
+  [Ankündigung](https://groups.google.com/forum/#!msg/go-package-management/P8TehVoFLjg/Ni6VRyOjEAAJ)
+  auf der Mailingliste golang-nuts hat sich nun ein Paketmanagement-Komitee gegründet,
+  das ein Proposal erarbeiten möchte.
+* 16.08.2016 - Heute wurde [Go 1.7 veröffentlicht](https://blog.golang.org/go1.7).
+* 23.07.2016 - Auch in diesem Jahr findet in Paris wieder die Konferenz 
+  [DotGo](http://www.dotgo.eu/) statt. Der prominenteste Redner ist wohl
+  Robert Grisemer von Google, einer der drei Erfinder von Go.     
+* 15.07.2016 - Mit [Oden](https://oden-lang.org/) gibt es eine funktionale, statisch typisierte Programmiersprache
+  auf Basis des Go-Ökosystems. Oden ist freie Software unter der MIT-Lizenz, der Quelltext liegt auf
+  [Github](https://github.com/oden-lang/oden).
+* 11.07.2016 - Es gibt einen ersten
+  [Release Candidate von Go 1.7](https://groups.google.com/forum/?fromgroups#!topic/golang-nuts/K1gZPWaCI3I).
+* 11.07.2016 - Die Linux Performance Site [Phoronix](http://www.phoronix.com/)
+  benutzt für ihre [Phoronix Test Suite](http://www.phoronix-test-suite.com/)
+  neuerdings auch Benchmarks in Go. Aktuell werden
+  [Debian 8.5 (stable) und Debian 9 (testing) verglichen](http://www.phoronix.com/scan.php?page=news_item&px=Debian-8.5-Testing-July),
+  wobei eine erhebliche Performancesteigerung festgestellt wird. Das ist keine Überraschung,
+  denn es geht um Go [1.3.3](https://packages.debian.org/jessie/golang) vs.
+  [1.6.2](https://packages.debian.org/stretch/golang-1.6).
+* 06.07.2016 - Auf der diesjährigen Konferenz [FrOSCon 11](http://www.froscon.de/)
+  beinhaltet das umfangreiche [Vortragsprogramm](https://programm.froscon.de/2016/)
+  mit [golang rockt!](https://programm.froscon.de/2016/events/1787.html)
+  auch einen Vortrag über Go.
+* 01.07.2016 - Die Seite [StableLib](https://stablelib.com/) hat
+  [bekannt gegeben](https://stablelib.com/blog/shutting-down/), den Betrieb einzustellen
+  und keine Updates mehr zu veröffentlichen. StableLib war ein Versuch, einen Long Term Support
+  von mindestens drei Jahren für ausgewählte, wichtige Go-Bibliotheken anzubieten. Der Dienst
+  kann nicht aufrecht erhalten werden, da es nicht gelungen ist, zahlende Kunden zu finden.
+* 07.06.2016 - Es gibt eine erste Betaversion von [Go 1.7](https://tip.golang.org/doc/go1.7). Wichtigste
+  Neuerung ist die Umstellung des Compilers auf ein
+  [SSA-Backend](https://en.wikipedia.org/wiki/Static_single_assignment_form),
+  das wesentlich bessere Optimierungen des compilierten Codes ermöglicht.
+* 24.04.2016 - Die neue Version 
+  [Go 1.6.2](https://groups.google.com/forum/#!msg/golang-announce/8FwSHbMTEjQ/2-IAqgSbLgAJ) 
+  behebt kleinere Fehler in Compiler, Runtime, Toolchain, Standardbibliothek und Dokumentation.
+* 15.04.2016 - Der Artikel
+  [6 New Programming Languages to Learn in 2016](http://www.learnunbound.com/articles/6-new-programming-languages-to-learn-in-2016)
+  empfiehlt neben den naheliegenden Sprachen Go, Rust, Swift und Dart mit Julia und Hack auch zwei Exoten.
+* 13.04.2016 - Wegen zweier Sicherheitslücken wurden heute
+  [Go 1.5.4 und Go 1.6.1 veröffentlicht](https://groups.google.com/forum/#!topic/golang-nuts/9eqIHqaWvck).
+* 17.03.2016 - Laut einer [Studie über Softwareentwickler](http://stackoverflow.com/research/developer-survey-2016)
+  von [StackOverflow](http://stackoverflow.com/) gehören Go-Entwickler zu den überdurchschnittlich bezahlten
+  Entwicklern und Go (wie bereits 2015) zu den Top 5 der _most loved technologies_.
+* 14.03.2016 - Auf dem diesjährigen [LUG-Camp](https://lugcamp.lugbruchsal.de/), das vom 5. bis 8. Mai
+  in Untergrombach bei Bruchsal stattfindet, gibt es einen Vortrag
+  [Programmierung in Google Go](https://lugcamp.lugbruchsal.de/programm/).
+* 18.02.2016 - Heute Nacht wurde [Go 1.6 freigegeben](https://blog.golang.org/go1.6).
+  Go 1.6 unterstützt standardmäßig HTTP/2 (nur bei HTTPS) und beschleunigt den Garbage Collector
+  und das Sortieren. Weitere Verbesserungen betreffen die Template-Bibliothek, die Runtime und die Toolchain.
+* 28.01.2016 - Go 1.6 steht in den Startlöchern. [Heute wurde der erste Release Candidate
+  veröffentlicht](https://groups.google.com/forum/#!topic/golang-nuts/4iqU__h7skQ), [für den 17. Februar
+  sind weltweit Go 1.6 Release Parties geplant](https://github.com/golang/go/wiki/Go-1.6-release-party).
+* 13.01.2016 - Benutzer von Go 1.5 sollten auf die neuste Version 1.5.3 updaten, die [gestern
+  veröffentlicht wurde](https://groups.google.com/forum/#!topic/golang-nuts/MEATuOi_ei4).
+  Sie behebt einen Bug in der Bibliothek `math/big`, die u.a. für RSA Berechnungen genutzt wird, weshalb
+  der Bug sicherheitskritisch ist. Der Fehler wurde mit Go 1.5 eingeführt, ältere Versionen sind nicht
+  betroffen.
+* 12.01.2016 - [IBM bringt Go auf den
+  Mainframe](http://www.heise.de/developer/meldung/IBM-bringt-Go-auf-den-Mainframe-3068764.html).
+
+## 2015
+
+-   19.12.2015 - Es gibt eine erste [Betaversion von Go 1.6](https://golang.org/dl/#go1.6beta1)
+    ([Release Notes](https://tip.golang.org/doc/go1.6)). Wichtigste Neuerung ist der Support für HTTP/2.
+-   07.12.2015 - Einen weiteren Adventskalender hat das [Blog von Matt Ryer](https://medium.com/@matryer).
+-   01.12.2015 - Auch in diesem Jahr gibt es wieder einen
+    [Go-Adventskalender](https://blog.gopheracademy.com/advent-2015/), auch wenn er dieses Mal politisch
+    korrekt in "December Blog Series" umbenannt wurde. Jeden Tag soll ein Artikel veröffentlicht werden.
+-   12.11.2015 - Go feiert seinen [sechsten Geburtstag](http://blog.golang.org/6years).
+-   11.11.2015 - Ein Blogpost erklärt die [Benutzung von HTTP/2](http://www.integralist.co.uk/posts/http2.html),
+    von den Grundlagen bis zum API der Go-Bibliothek.
+-   21.10.2015 - Es gibt [experimentellen Support für Go in Azure App
+    Service](http://www.theregister.co.uk/2015/10/20/microsoft_azure_goes_with_go_google/),
+    dem PaaS Cloud Angebot von Microsoft.
+-   26.09.2015 - In einem Blogbeitrag erläutert Ian Eyberg, warum [Go
+    die dominierende Sprache des nächsten Jahrzehnts sein
+    wird](https://www.linkedin.com/pulse/go-dominate-next-decade-ian-eyberg).
+-   15.09.2015 - Nach der Freigabe von Go 1.5 gibt es eine erste
+    [Roadmap für den Garbage Collector von Go
+    1.6](https://docs.google.com/document/d/1kBx98ulj5V5M9Zdeamy7v6ofZXX3yPziAf0V27A64Mo/preview).
+-   20.08.2015 - Heute wurde wie geplant die neue Version [Go 1.5
+    veröffentlicht](https://blog.golang.org/go1.5).
+-   29.07.2015 - Zu der Konferenz Gophercon 2015 sind zahlreiche
+    [Materialien online](http://blog.golang.org/gophercon2015) verfügbar
+    (Folien, Videos und Transkripte der Vorträge).
+-   14.07.2015 - Es gibt eine [erste Betaversion von Go
+    1.5](https://groups.google.com/forum/#!topic/golang-nuts/0Twz24CjYas).
+-   09.07.2015 - Mit [Heroku](https://www.heroku.com/) hat eine weitere
+    PaaS Plattform [Unterstützung für Go
+    angekündigt](http://www.heise.de/developer/meldung/PaaS-Heroku-unterstuetzt-Go-2743304.html).
+-   07.07.2015 - Im [aktuellen Ranking von
+    RedMonk](http://redmonk.com/sogrady/2015/07/01/language-rankings-6-15/)
+    belegt Go den 15. Platz. Der Sprache wird zusammen mit Swift [eine
+    gute Chance
+    prognostiziert](http://www.heise.de/newsticker/meldung/Programmiersprachen-Ranking-Go-und-Swift-koennten-Schwung-in-Top-10-bringen-2733192.html),
+    in die seit Jahren relativ statische Top 10 vorzudringen.
+-   04.06.2015 - Im aktuellen TIOBE Index ist Go nicht mehr vertreten.
+    [Russ Cox erklärt auf Google+, warum das so
+    ist](https://plus.google.com/+RussCox-rsc/posts/ExP5BeXUujn).
+-   21.04.2015 - In der [Go Challenge](http://golang-challenge.com/)
+    können Anfänger und Fortgeschrittene an kniffligen Aufgaben tüfteln
+    und Preise gewinnen. Etwa alle vier Wochen wird eine neue
+    Aufgabe vorgestellt. Für die Bearbeitung bleiben ca. 4-6
+    Wochen Zeit. Danach prüft eine Jury aus erfahrenen Go Entwicklern
+    die Einsendungen und prämiert die Sieger. Auch wenn man für die
+    eigentlichen Aufgaben keine Zeit hat, lohnt es sich, die
+    Aufgabenstellungen und Auswertungen durch die Juroren zu lesen.
+-   10.04.2015 - In einer Umfrage von
+    [StackOverflow](http://stackoverflow.com/) unter seinen Benutzern
+    wurde Go in der Kategorie “Most loved technology” [auf den vierten
+    Platz
+    gewählt](http://stackoverflow.com/research/developer-survey-2015#tech-super).
+    Die ersten drei Plätze belegen Swift, C++11 und Rust. Auf den
+    weiteren Plätzen folgen überwiegend eher selten genutzte funktionale
+    Sprachen, erst auf dem zehnten Platz kommt mit Python eine der
+    populären Skriptsprachen.
+-   15.03.2015 - Der [Release-Zyklus für Go wurde um zwei Monate
+    verschoben](http://grokbase.com/t/gg/golang-dev/14cg6cce3t/release-timing).
+    Bisher waren Releases immer für den 1. Juni und 1. Dezember geplant.
+    Das führte dazu, dass jeweils die ersten drei Monate ab dem Release,
+    in der üblicherweise die meisten neuen Features entwickelt werden,
+    in die Zeit des Sommer- und Winterurlaubs fallen. Mit dem neuen
+    Zyklus sind Releases für 1. August und 1. Februar geplant, was das
+    Problem entzerrt. Go 1.5 ist also für den 1. August 2015 geplant.
+-   07.03.2015 - Auch von der GopherCon India gibt es schon
+    [Videos](https://www.youtube.com/playlist?list=PLxFC1MYuNgJTY3uQ5Ja4F5Sz305nnrBOq).
+-   04.03.2015 - Die [Videos der FOSDEM
+    2015](http://video.fosdem.org/2015/devroom-go/) sind nun verfügbar.
+-   Der [interaktive Go to X86 Assembler Viewer](http://go.godbolt.org/)
+    zeigt, wie eine Go-Funktion in X86 Assembler übersetzt wird. Genutzt
+    wird derzeit nur der Compiler [GccGo](/golang/Compiler/) 4.9.1.
+-   20.02.2015 - Andrew Gerrand hat auf der FOSDEM 2015 einen
+    interessanten Vortrag über [The State of
+    Go](https://talks.golang.org/2015/state-of-go.slide) gehalten. Es
+    ging u.a. um die Migration zu GitHub und die Pläne für Go 1.5.
+-   18.02.2015 - Heute wurde [Go
+    1.4.2](https://golang.org/doc/devel/release.html#go1.4.minor) freigegeben.
+    Das Release enthält keine neuen Funktionen, aber es wurden diverse
+    Fehler im `go` Kommando, dem Compiler und der
+    Standardbibliothek behoben.
+-   02.02.2015 - Auf der [FOSDEM 2015](https://fosdem.org/2015/) gab es
+    im [Go Developer Room](https://fosdem.org/2015/schedule/track/go/)
+    neben den Hauptvorträgen auch eine Serie von Lightning Talks. Hier
+    konnten Interessierte kurzfristig einen Kurzvortrag anbieten, z.B.
+    über ein selbst entwickeltes Tool oder eine Library. Das Programm
+    der Lightning Talks kann
+    [hier](https://gist.github.com/adg/bcde06fb867968519479)
+    eingesehen werden.
+-   30.01.2015 - Amazon hat angekündigt, ein [Go-SDK für die Amazon Web
+    Service
+    Plattform](http://venturebeat.com/2015/01/29/amazon-web-services-is-building-an-sdk-for-the-go-programming-language/)
+    bereit zu stellen. Go ist somit Standardsprache bei den beiden
+    großen PaaS Anbietern Amazon und Google AppEngine. Der Grund dafür
+    ist die starke Nachfrage seitens der Kunden.
+-   27.01.2015 - Die Berliner Firma
+    [Soundcloud](https://soundcloud.com/) hat ihr in Go geschriebenes
+    Monitoring-System [Prometheus](https://github.com/prometheus)
+    [veröffentlicht](https://developers.soundcloud.com/blog/prometheus-monitoring-at-soundcloud).
+    Es steht unter der Apache Lizenz.
+-   26.01.2015 - Keath Lea hat eine
+    [Artikelserie](https://medium.com/using-go-in-mobile-apps/) über das
+    Schreiben nativer Apps für Android und iOS veröffentlicht.
+-   23.01.2015 - Bei der Konferenz [parallel
+    2015](http://parallelcon.de/), die vom 22. bis 24. April in
+    Karlsruhe stattfindet, gibt es mit [Juju: verteilte Software auf
+    Basis von Google Go](http://parallelcon.de/lecture.php?id=4668)
+    wieder einen Vortrag über Parallelprogrammierung in Go.
+-   16.01.2015 - Michel Casabianca pflegt eine [Liste der Go
+    Interfaces](http://sweetohm.net/html/gointerfaces.en.html), die in
+    der Standardbibliothek definiert werden. Der Hintergrund ist die
+    Empfehlung, dass selbst definierte Datentypen möglichst viele
+    passende Interfaces der Standardbibliothek implementieren sollen, um
+    universell verwendbar zu sein.
+-   16.01.2015 - Gestern wurde [Go 1.4.1
+    freigegeben](https://groups.google.com/forum/#!topic/golang-nuts/kRD3iiidU_0),
+    welches eine Reihe kleinerer Fehler in der Standardbibliothek und
+    der Runtime beseitigt.
+-   16.01.2015 - Das aktuelle [Programmiersprachen-Ranking von
+    Redmonk](http://redmonk.com/sogrady/2015/01/14/language-rankings-1-15/)
+    listet Go auf Platz 17. Ausgewertet werden die Popularitätswerte von
+    GitHub und Stackoverflow.
+-   10.01.2015 - Die Videos der Konferenz Gotham Go vom November 2014 in
+    New York City können [hier](https://blog.golang.org/gothamgo)
+    angeschaut werden.
+-   10.01.2015 - Das (vorläufige) Programm für den [Go Developer
+    Room](https://fosdem.org/2015/schedule/track/go/) auf der [FOSDEM
+    2015](https://fosdem.org/2015/) wurde veröffentlicht.
+-   09.01.2015 - Auf der Mailingliste
+    [golang-dev](https://groups.google.com/forum/#!forum/golang-dev)
+    finden seit dieser Woche konkrete [Diskussionen zum Aufbau des
+    Build-Systems von Go
+    1.5](https://groups.google.com/forum/#!msg/golang-dev/3bTIOleL8Ik/D8gICLOiUJEJ) statt.
+    Ziel ist es, möglichst viele für den Buildprozess nötige Tools in Go
+    zu implementieren und die Abhängigkeit zu C auf ein Mindestmaß
+    zu beschränken.
+
+## 2014
+
+-   11.12.2014 - Kurz nach dem Release von Go 1.4 wurde eine neue
+    Version der Entwickungsumgebung [LiteIDE
+    25.1](http://sourceforge.net/projects/liteide/files/X25.1/)
+    veröffentlicht, die an Go 1.4 angepasst ist.
+-   11.12.2014 - Heute wurde [Go 1.4
+    veröffentlicht](https://blog.golang.org/go1.4). Mit dem Release ist
+    auch der Umzug von Subversion (Google Code) nach Git (GitHub)
+    verbunden.
+-   05.12.2014 - Das interaktive Go Tutorial unter
+    http://tour.golang.org/ wurde überarbeitet und erweitert. Die
+    einzelnen Lernschritte sind jetzt in thematische Blöcke
+    strukturiert, was die Navigation einfacher macht.
+-   04.12.2014 - Rob Pike hat in der Mailingliste golang-dev die ersten
+    [Ziele für Go 1.5 bekannt
+    gegeben](https://groups.google.com/forum/#!topic/golang-dev/2ZUi792oztM).
+    Die wesentliche Änderung findet in der Runtime statt: der Gabage
+    Collector soll nebenläufig arbeiten und nicht mehr die gesamte
+    Programmausführung blockieren. Daneben sollen der Compiler und die
+    Toolchain vollständig in Go implementiert werden und keine
+    Abhängigkeiten von einem C-Compiler mehr bestehen. Es soll einen
+    offiziellen Port für PowerPC geben und die Android-Unterstützung
+    verbessert werden.
+-   03.12.2014 - Auch wenn er bisher nicht großartig öffentlich
+    angekündigt wurde, scheint es auch [2014 einen Go
+    Adventskalender](http://blog.gopheracademy.com/advent-2014/)
+    zu geben. Bisher wurden zwei Artikel über [Lexer und
+    Parser](http://blog.gopheracademy.com/advent-2014/parsers-lexers/)
+    sowie [probabilistische
+    Datenstrukturen](http://blog.gopheracademy.com/advent-2014/go-probably/) veröffentlicht.
+-   02.12.2014 - Heute ist ein [zweiter Release Candidate von Go
+    1.4](https://groups.google.com/forum/#!topic/golang-nuts/AXBjhN3xvjI) veröffentlicht.
+    Go 1.4 soll noch im Dezember fertig sein.
+-   26.11.2014 - Auf der Mailingliste des LLVM Projektes wird derzeit
+    die Idee diskutiert, [das LLVM Frontend für Go LLGO zum offiziellen
+    LLVM Bestandteil zu
+    machen](http://www.golem.de/news/llgo-go-compiler-auf-basis-von-llvm-1411-110789.html).
+-   19.11.2014 - Gestern wurde der [erste Release Candidate für Go 1.4
+    veröffentlicht](https://groups.google.com/forum/#!topic/golang-nuts/mP5sSNwezVc).
+-   14.11.2014 - Im aktuellen [TIOBE
+    Programmiersprachen-Index](http://www.tiobe.com/index.php/content/paperinfo/tpci/index.html)
+    erreicht Go den 41. Platz. Anders als IEEE und Gartner, die Go auf
+    den Plätzen 20 bzw. 24 listen, wertet TIOBE nur
+    Internet-Suchergebnisse aus.
+-   14.11.2014 - Nach Veröffentlichung von Go 1.4 Anfang Dezember sollen
+    die Go Sourcen [von Google Code nach GitHub und damit von Mercurial
+    nach Git
+    umziehen](https://groups.google.com/forum/#!msg/golang-dev/sckirqOWepg/YmyT7dWJiocJ).
+    Rob Pike erklärt, warum die Zeit dafür gekommen ist und merkt an,
+    dass Go somit schon das vierte Versionsverwaltungssystem benutzt
+    (Subversion, Perforce, Mercurial und nun Git).
+-   11.11.2014 - Die Liste eindrucksvoller Anwendungen, die in Go
+    geschrieben sind, ist mit [Bosun](http://bosun.org/) wieder um einen
+    Eintrag länger geworden. Bosun ist ein Monitoring- und
+    Alarmierungssystem für Zeitreihendaten und stammt von
+    [StackExchange](http://blog.stackoverflow.com/2014/11/announcing-bosun-our-new-open-source-monitoring-alerting-system/),
+    dem Betreiber von [StackOverflow](http://stackoverflow.com/).
+-   10.11.2014 - Heute wird Go [fünf Jahre
+    alt](http://blog.golang.org/5years), jedenfalls wenn man die
+    Veröffentlichung der ersten Testversion als Geburt von Go ansieht.
+-   10.11.2014 - Auch auf der [FOSDEM 2015](http://fosdem.org/) soll es
+    wieder einen [Go Developer
+    Room](https://lists.fosdem.org/pipermail/fosdem/2014-October/002059.html) geben.
+-   03.11.2014 - Die Videos der Konferenz [dotGo
+    2014](http://www.dotgo.eu/) sind
+    [online](https://www.youtube.com/channel/UCSRhwaM00ay0fasnsw6EXKA).
+-   02.11.2014 - Anfang November wurde eine erste [Betaversion von Go
+    1.4](http://tip.golang.org/doc/go1.4) veröffentlicht. Neben zwei
+    geringfügigen Änderungen an der Sprache gibt es Verbesserungen in
+    der Standardbibliothek, der Runtime und der Toolchain.
+-   07.10.2014 - Das Paket
+    [go-operators](https://github.com/jessevdk/go-operators) bietet
+    Operator Overloading für Go. Gedacht ist es für den Einsatz
+    selbstdefinierter numerischer Typen, als Beispiel wird ein Datentyp
+    für vierdimensionale Vektoren mitgeliefert.
+-   05.10.2014 - Gartner hat einen [Programmiersprachen-Index
+    2014](http://blogs.gartner.com/mark_driver/2014/10/02/gartner-programming-language-index-for-2014/) veröffentlicht.
+    Go belegt darin Platz 24. Es werden verschiedene Kriterien für die
+    Berechnung des Ranges herangezogen, u.a. die Anzahl neuer und
+    bestehender Projekte auf Sourcecode-Sites wie Github und
+    Fragen/Diskussionen auf Stackoverflow u.a. Der genaue Algorithmus
+    ist allerdings nicht öffentlich.
+-   08.08.2014 - In einer Liste zum Thema [The Best Programming Language
+    to Learn in 2014: Mid-Year
+    Update](http://www.sitepoint.com/best-programming-language-learn-2014-mid-year-update/)
+    der IEEE belegt Go den 20. Platz. Für das Ranking werden
+    unterschiedliche Datenquellen herangezogen, u.a. Web-Suchergebnisse,
+    Online-Diskussionen, Stellenangebote, Veröffentlichungen auf Open
+    Source Software-Plattformen und Publikationen der IEEE.
+-   22.07.2014 - Mit
+    [CockroachDB](http://www.golem.de/news/cockroachdb-die-datenbank-die-alles-ueberleben-soll-1407-108037.html)
+    gibt es eine weitere innovative Key-Value-Datenbank, die in Go
+    geschrieben wird. Zu den Designkriterien gehören Verteiltheit,
+    Skalierbarkeit und Fehlertoleranz.
+-   16.07.2014 - Von 20. bis 24. Juli findet in Portland (USA) die
+    Konferenz [OSCON](http://www.oscon.com/oscon2014) statt. Dabei gibt
+    es [mehrere Vorträge über Go](http://blog.golang.org/oscon).
+-   09.07.2014 - [Awesome Go](https://github.com/avelino/awesome-go) ist
+    der Versuch, eine handverlesene Liste herausragender Go-Projekte
+    zu pflegen.
+-   03.07.2014 - [Dropbox](https://www.dropbox.com/) hat die freie
+    Verfügbarkeit seiner [in Go geschriebenen Bibliotheken
+    angekündigt](https://tech.dropbox.com/2014/07/open-sourcing-our-go-libraries/).
+    Diese sind bei der Migration ihrer Backend-Dienste von Python nach
+    Go entstanden.
+-   24.06.2014 - Es gibt erste [Pläne für Go
+    1.4](https://docs.google.com/document/d/1sYiPs2KWhNkygrmj-kJuQ1X1uYQF4aKiMZU9WR0Nw_U/edit).
+-   19.06.2014 - Gestern wurde [Go 1.3
+    freigegeben](http://blog.golang.org/go1.3).
+-   25.05.2014 - Mit [Clive](http://lsub.org/ls/clive.html) ist erstmals
+    ein in Go geschriebenes Betriebssystem veröffentlicht worden
+    ([Designpaper](http://lsub.org/export/clivesys.pdf) dazu).
+-   07.05.2014 - Nun erscheinen auch nach und nach die [Videos der
+    Gophercon 2014](http://confreaks.com/events/gophercon2014).
+-   06.05.2014 - Die Folien der Vorträge von der [GopherCon
+    2014](http://gophercon.com/) in Denver sind [auf Github
+    verfügbar](https://github.com/gophercon/2014-talks).
+-   05.05.2014 - In dem Blog [No Effing
+    Clue](http://noeffclue.blogspot.ca/) ist eine 10-teilige Serie zum
+    Thema [Writing a Compiler in
+    Go](http://noeffclue.blogspot.ca/2014/05/compiler-part-10-compiling-to-c.html) erschienen.
+    Der Link führt auf den letzten Teil, der ein Inhaltsverzeichnis
+    aller vorhergehenden Teile enthält.
+-   22.04.2014 - Die neue Version 4.9 der [GNU Compiler
+    Collection](http://gcc.gnu.org/) enthält eine [vollständige
+    Implementierung von Go
+    1.2.1](http://gcc.gnu.org/gcc-4.9/changes.html)
+-   04.03.2014 - Am 10. Oktober 2014 findet in Paris die Konferenz
+    [DotGo](http://www.dotgo.eu/) statt. Es sind technische Vorträge im
+    Umfang von 20 Minuten geplant. Im Anschluss gibt es am 11.10.
+    mehrere Workshops. Die Veranstaltung richtet sich an Entwickler.
+-   24.02.2014 - Die Videos des Go Developer Room auf der FOSDEM 2014
+    sind nun [verfügbar](http://video.fosdem.org/2014/K4601/Sunday/).
+-   14.02.2014 - Auf der Konferenz
+    [parallel2014](http://www.parallel2014.de/), die Anfang Mai in
+    Karlsruhe stattfindet, gibt es einen Vortrag über [Parallel Go – an
+    Introduction to Channels and Lightweight
+    Threads](http://www.parallel2014.de/lecture.php?id=4349).
+-   11.02.2014 - Die FOSDEM ist gelaufen und die Vorträge über [GPU
+    Computing](http://ftp.osuosl.org/pub/fosdem/2014/AW1126/Saturday/Scientific_GPU_Computing_with_Googles_Go_Language.webm),
+    [Juju](http://ftp.osuosl.org/pub/fosdem/2014/H1309_Van_Rijn/Saturday/Service_orchestration_in_the_cloud_with_Juju.webm)
+    und
+    [Docker.io](http://ftp.osuosl.org/pub/fosdem/2014/H1309_Van_Rijn/Saturday/Introduction_to_Docker.webm)
+    sind bereits als Video verfügbar.
+
+## 2013
+
+-   23.12.2013 - Das
+    [Programm](https://fosdem.org/2014/schedule/track/go/) für den Go
+    Dev-Room auf der [FOSDEM 2014](https://fosdem.org/2014/) steht
+    nun fest. Nach der Eröffnung gibt es sieben Fachvorträge und eine
+    Stunde Lightning Talks. Es gibt auch eine [Mailingliste zum Dev-Room
+    2014](https://groups.google.com/forum/#!forum/go-devroom-fosdem2014).
+-   09.12.2013 - Heute wurde die neue Version 20 der
+    Entwicklungsumgebung
+    [GolangIDE](https://code.google.com/p/golangide/downloads/list) veröffentlicht.
+    GolangIDE basiert auf LiteIDE und steht für Linux, Windows und Apple
+    zur Verfügung.
+-   01.12.2013 - Im [Blog der Gopher
+    Academy](http://blog.gopheracademy.com/) gibt es ab heute den [Go
+    Adventskalender](http://blog.gopheracademy.com/day-01-go-1.2). Bis
+    zum 25. Dezember soll täglich ein neuer Artikel
+    veröffentlicht werden.
+-   01.12.2013 - Heute wurde die [neue Version 1.2 von Go
+    veröffentlicht](http://blog.golang.org/go12) und steht [hier zum
+    Download bereit](http://code.google.com/p/go/downloads/list).
+-   21.11.2013 - Auf der [FOSDEM 2014](https://fosdem.org/2014/) wird
+    einen Go Developer Room geben. Hier der [Call for
+    Contributions](https://code.google.com/p/go-wiki/wiki/Fosdem2014).
+-   10.11.2013 - Go feiert seinen [4.
+    Geburtstag](http://blog.golang.org/4years), denn am 10.11.2009 wurde
+    die erste Version von Go offiziell veröffentlicht.
