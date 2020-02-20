@@ -54,7 +54,7 @@ in der die Funktions- und Zeilennummern-Informationen für Stack-Dumps gespeiche
 sind, seit Go 1.2 unkomprimiert abgelegt wird. Diese macht ca. 1/4 bis 1/3
 der Binary-Größe aus.
 
-[Alle Nachrichten](/golang/News/)
+[Alle Nachrichten](News)
 
 ## Infrastruktur
 
