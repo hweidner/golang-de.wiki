@@ -1,0 +1,98 @@
+Compiler für Go
+===============
+
+Gc
+--
+
+[Gc](http://golang.org/cmd/gc/) ist der offizielle Compiler von Google.
+Er wurde in C geschrieben und erzeugt statische Binaries. Derzeit werden
+nur die Architekturen i386, amd64 und ARM (armel und armhf) und auf
+Intel-Prozessoren die Betriebssysteme Linux, FreeBSD, Windows und MacOS
+unterstützt.
+
+Die jeweils aktuelle Version des Compiler kann
+[hier](http://code.google.com/p/go/downloads/list) herunter geladen
+werden. Für Debian ab wheezy ist er als Paket
+[golang](http://packages.debian.org/stable/golang) verfügbar.
+
+Ein Go-Programm kann mit Gc direkt ausgeführt oder compiliert werden.
+Bei der direkten Ausführung wird es zunächst unterhalb von /tmp
+compiliert und dann ausgeführt.
+
+    $ go run hello.go
+
+    $ go build hello.go
+    $ ./hello
+
+Seit Go 1.5 ist der Compiler vollständig in Go (und kleinen Teilen in Assembler)
+geschrieben. Im Compiler und der Runtime gibt es keinen C-Code mehr. Ein C-Compiler
+wird nur noch benötigt, wenn man Software compilieren möchte, die
+[CGO](https://golang.org/cmd/cgo/) verwendet.
+
+GccGo
+-----
+
+[GccGo](http://golang.org/doc/install/gccgo) ist ein Compiler auf Basis
+der GNU Compiler Collection. Das dazugehörige Debian-Paket ist
+[gccgo](http://packages.debian.org/stable/gccgo). Es werden alle
+offiziellen Architekturen in Debian Wheezy unterstützt.
+
+    $ gccgo -Wall -O2 -s -o hello hello.go
+    $ ./hello
+
+GccGo erzeugt dynamisch gelinkte Binaries. Sie sind üblicherweise gegen
+die folgenden Bibliotheken gelinkt:
+
+    $ ldd hello
+        linux-vdso.so.1 =>  (0x00007fffb31ff000)
+        libgo.so.0 => /usr/lib/x86_64-linux-gnu/libgo.so.0 (0x00007fa704c26000)
+        libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007fa7049a4000)
+        libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007fa70478d000)
+        libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fa704403000)
+        /lib64/ld-linux-x86-64.so.2 (0x00007fa707938000)
+        libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007fa7041e7000)
+
+Weitere Compiler
+----------------
+
+Neben den beiden oben genannten Compilern gibt es weitere
+Implementierungen von Go.
+
+-   [LLGo](https://github.com/go-llvm/llgo) ist ein Compiler Go, der auf
+    der LLVM (Low Level Virtual Machine) Infrastruktur basiert. Es gibt
+    [Überlegungen](http://www.golem.de/news/llgo-go-compiler-auf-basis-von-llvm-1411-110789.html),
+    ihn in den Standard-Lieferumfang von LLVM zu integrieren.
+-   [gollvm](https://go.googlesource.com/gollvm/) ist ein weiterer Go Compiler auf Basis
+    von LLVM. Das Projekt ist relativ jung und wird von Google vorangetrieben.
+
+Interpreter
+-----------
+
+-   Der [SSA
+    Interpreter](https://godoc.org/golang.org/x/tools/go/ssa/interp)
+    ist ein Interpreter, der Go Quelltext parst und direkt ausführt.
+-   [gomacro](https://github.com/cosmos72/gomacro) ist ein interaktiver Go
+    Interpreter und Debugger.
+-   [Yaegi](https://github.com/containous/yaegi), ein anderer Go-Interpreter.
+
+Transpiler
+----------
+
+-   [GopherJS](https://github.com/gopherjs/gopherjs) übersetzt Go-Quelltext
+    nach Javascript, das im Browser ausgeführt werden kann. Damit lassen
+    sich moderne Web-Anwendungen vollständig in Go implementieren.
+-   [Joy](https://mat.tm/joy/) ist ein anderer Go-to-Javascript Compiler.
+    Die Entwicklung ist noch nicht so weit wie bei GopherJS, dafür soll der
+    erzeugte Javascript-Code schneller, schlanker und besser lesbar sein.
+-   [Gomoku](https://github.com/lpereira/gomoku) übersetzt Go-Programme nach
+    C oder C++.
+
+
+Embedded Systems
+----------------
+
+-   [EmGo](https://github.com/ziutek/emgo) ist ein (Cross-)Compiler für
+    Embedded Systems auf Basis von ARM Cotrex-M Prozessoren.
+-   [TinyGo](https://github.com/aykevl/tinygo) ist ein Go-Compiler für
+    Embedded Systems auf Basis von LLVM. Derzeit werden ARM und
+    AVR-Plattformen sowie WebAssembly unterstützt.
