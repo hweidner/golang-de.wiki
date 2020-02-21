@@ -72,6 +72,7 @@ Einführung und Tutorials
     [Teil 2](https://www.innoq.com/de/articles/2019/11/einstieg-in-go-2/)
 -   [Go-Tour](https://go-tour-de.appspot.com/welcome/1), die deutsche
     Übersetzung der [Tour of Go](https://tour.golang.org/)
+-   [Go lernen an ein paar verregneten Tagen](https://www.innoq.com/de/blog/go-lernen-an-ein-paar-verregneten-Tagen/)
 -   Video: [Golang Tutorial - Einführung und Installation](https://www.youtube.com/watch?v=V02OnQmQEks)
 
 Weiterführende Artikel
