@@ -68,7 +68,8 @@ Einführung und Tutorials
 -   [Einführung in die Programmiersprache
     Go](http://bigwhoop.ch/artikel/125/2012-04-25/eine-einfuehrung-in-die-programmiersprache-go)
 -   [Die Sprache Go](https://www.innoq.com/de/blog/golang-grundlagen/)
--   [Einstieg in Go](https://www.innoq.com/de/articles/2019/11/einstieg-in-go-2/)
+-   Einstieg in Go [Teil 1](https://www.innoq.com/de/articles/2019/11/einstieg-in-go-1/) /
+    [Teil 2](https://www.innoq.com/de/articles/2019/11/einstieg-in-go-2/)
 -   [Go-Tour](https://go-tour-de.appspot.com/welcome/1), die deutsche
     Übersetzung der [Tour of Go](https://tour.golang.org/)
 -   Video: [Golang Tutorial - Einführung und Installation](https://www.youtube.com/watch?v=V02OnQmQEks)
