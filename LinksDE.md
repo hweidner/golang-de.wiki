@@ -94,6 +94,7 @@ Weiterführende Artikel
 -   [Go-Kategorie im PAL-Blog](http://www.pal-blog.de/entwicklung/go/)
 -   [Vorteile und Nachteile von
     Golang](https://www.yuhiro.de/vorteile-und-nachteile-von-golang-go-die-google-programmiersprache/)
+-   [Hidden Champion - SQLite Datenbanken in Go](https://www.innoq.com/de/blog/sqlite-and-go/)
 
 Vorträge auf FLOSS-Events
 -------------------------
