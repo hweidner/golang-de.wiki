@@ -2,6 +2,9 @@
 
 ## 2020
 
+* 22.02.2020 - Gemäß eines
+  [Artikels der IEEE](https://spectrum.ieee.org/view-from-the-valley/at-work/tech-careers/go-language-tops-list-of-indemand-software-skills?fbclid=IwAR1uk9pJ_9h-rt5PmlUbJs2fnMEb3rsppDDSisiitViFs54w_WMJI5aZZHI)
+  gehören Kenntnisse in Go zu den gefragtesten Skills auf dem Arbeitsmarkt.
 * 13.02.2020 - Heute Nacht wurden
   [Go 1.13.8 und 1.12.17](https://groups.google.com/forum/#!topic/golang-announce/pYiaiBU6kvs)
   veröffentlicht. Darin sind kleinere Fehler in der Runtime und der
