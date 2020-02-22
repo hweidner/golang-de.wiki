@@ -18,7 +18,8 @@ Go sind dagegen vergleichsweise rar.
 
 Auf diesen Seiten entsteht nach und nach eine deutschsprachige Informationssammlung über
 Go mit Anleitungen, Codebeispielen, Programmiertipps und Links auf interessante
-Informationquellen.
+Informationquellen. Wenn ihr Vorschläge oder Informationen habt, die hier publiziert werden
+sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://t.me/hweidner).
 
 ## News
 
