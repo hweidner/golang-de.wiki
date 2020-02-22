@@ -23,6 +23,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+22.02.2020 - Gemäß eines
+[Artikels der IEEE](https://spectrum.ieee.org/view-from-the-valley/at-work/tech-careers/go-language-tops-list-of-indemand-software-skills?fbclid=IwAR1uk9pJ_9h-rt5PmlUbJs2fnMEb3rsppDDSisiitViFs54w_WMJI5aZZHI)
+gehören Kenntnisse in Go zu den gefragtesten Skills auf dem Arbeitsmarkt.
+
 13.02.2020 - Heute Nacht wurden
 [Go 1.13.8 und 1.12.17](https://groups.google.com/forum/#!topic/golang-announce/pYiaiBU6kvs)
 veröffentlicht. Darin sind kleinere Fehler in der Runtime und der
@@ -46,14 +50,6 @@ im offiziellen Go Blog beschreibt die geplanten Sprachänderungen für
 Go 1.15. Geplant sind drei kleinere Änderungen im Zusammenhang mit
 Type Conversions, Type Assertions und Konstanten. Darüber hinaus soll
 es eine Standardvorlage für die Einrichung von Proposals geben.
-
-20.03.2020 - Ein Blogpost der Cockroach-Labs erklärt, [warum Go Binaries so
-groß sind](https://www.cockroachlabs.com/blog/go-file-size/). Zentrale
-Erkenntnis ist, dass die Datenstruktur
-[runtime.pclntab](https://docs.google.com/document/d/1lyPIbmsYbXnpNj57a261hgOYVpNRcgydurVQIyZOz_o/pub),
-in der die Funktions- und Zeilennummern-Informationen für Stack-Dumps gespeichert
-sind, seit Go 1.2 unkomprimiert abgelegt wird. Diese macht ca. 1/4 bis 1/3
-der Binary-Größe aus.
 
 [Alle Nachrichten](News)
 
