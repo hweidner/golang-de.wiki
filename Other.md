@@ -121,11 +121,6 @@ ColdFusion
     über den Wechsel von ColdFusion zu Go bei
     [Teamwork](http://www.teamwork.com/).
 
-D
----
-
--   [Ein Vergleich zwischen D und Go](http://www.llucax.com.ar/blog/blog/post/-522a870c).
-
 Elixir
 ------
 
