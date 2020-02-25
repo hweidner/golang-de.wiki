@@ -2,6 +2,11 @@
 
 ## 2020
 
+* 25.02.2020 - Soeben wurde
+  [Go 1.14 veröffentlicht](https://groups.google.com/forum/#!topic/golang-announce/AYd4cXYG8qk).
+  Neben einer minimalen Sprachänderung bei den Interfaces gibt es Überarbeitungen an
+  Compiler, Toolchain und Standardbibliothek. Das ```defer``` Statement wird performanter,
+  der Goroutinen-Scheduler ist nun immer präemptiv und SSLv3 wurde abgeschafft.
 * 22.02.2020 - Gemäß eines
   [Artikels der IEEE](https://spectrum.ieee.org/view-from-the-valley/at-work/tech-careers/go-language-tops-list-of-indemand-software-skills?fbclid=IwAR1uk9pJ_9h-rt5PmlUbJs2fnMEb3rsppDDSisiitViFs54w_WMJI5aZZHI)
   gehören Kenntnisse in Go zu den gefragtesten Skills auf dem Arbeitsmarkt.
