@@ -43,9 +43,9 @@ Assembler
 ---------
 
 -   [A Quick Guide to Go’s Assembler](http://tip.golang.org/doc/asm)
-    behandelt die Einbindung von Assembercode in Go.
+    behandelt die Einbindung von Assemblercode in Go.
 -   [A Foray Into Go Assembly Programming](https://blog.sgmansfield.com/2017/04/a-foray-into-go-assembly-programming/)
-    über Assember in Go-Programmen
+    über Assembler in Go-Programmen
 
 AWK
 ===
