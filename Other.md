@@ -48,7 +48,7 @@ Assembler
     über Assembler in Go-Programmen
 
 AWK
-===
+---
 
 -   [GoAWK](https://github.com/benhoyt/goawk) ist ein in Go geschriebener
     AWK Interpreter
