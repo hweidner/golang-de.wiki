@@ -2,6 +2,13 @@
 
 ## 2020
 
+* 19.03.2020 - Drei Wochen nach dem letzten Go Release 1.14 gibt es ein erstes Patch Release in Form
+  von [Go 1.14.1 und 1.13.9](https://groups.google.com/forum/#!topic/golang-announce/Ix2U_8WWmXo).
+  Darin werden Fehler in der Toolchain, der Runtime und der Kryptographie-Bibliothek behoben.
+* 19.03.2020 - Nach zehn Jahren ihres Bestehens wurde eine
+  [neue API für Protocol Buffers](https://blog.golang.org/protobuf-apiv2)
+  entwickelt. Sie ermöglicht mehr Dynamik bei der Nutzung von Protocol
+  Buffers, u.a. bei der Reflection.
 * 25.02.2020 - Soeben wurde
   [Go 1.14 veröffentlicht](https://groups.google.com/forum/#!topic/golang-announce/AYd4cXYG8qk).
   Neben einer minimalen Sprachänderung bei den Interfaces gibt es Überarbeitungen an
