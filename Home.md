@@ -38,30 +38,6 @@ der Goroutinen-Scheduler ist nun immer präemptiv und SSLv3 wurde abgeschafft.
 [Artikels der IEEE](https://spectrum.ieee.org/view-from-the-valley/at-work/tech-careers/go-language-tops-list-of-indemand-software-skills?fbclid=IwAR1uk9pJ_9h-rt5PmlUbJs2fnMEb3rsppDDSisiitViFs54w_WMJI5aZZHI)
 gehören Kenntnisse in Go zu den gefragtesten Skills auf dem Arbeitsmarkt.
 
-13.02.2020 - Heute Nacht wurden
-[Go 1.13.8 und 1.12.17](https://groups.google.com/forum/#!topic/golang-announce/pYiaiBU6kvs)
-veröffentlicht. Darin sind kleinere Fehler in der Runtime und der
-Standardbibliothek behoben.
-
-06.02.2020 - Ein erster
-[Release Candidate](https://groups.google.com/forum/#!topic/golang-announce/mB1Mp9RlQw8)
-von Go 1.14 wurde veröffentlicht. Es gibt eine kleine Sprachänderung bei den
-Interfaces, außerdem Performanceverbesserungen beim ```defer``` Statement
-und Weiterentwicklung der Go Module.
-
-01.02.2020 - Im [Go-Blog](https://blog.golang.org/pkg.go.dev-2020)
-wird über den Stand der Entwickler-Seite
-[go.dev](https://go.dev) und der Paketsuchmaschine
-[pkg.go.dev](https://pkg.go.dev) berichtet. Geplant ist, die
-Paketsuche [godoc.org](https://godoc.org) einzustellen und
-auf pkg.go.dev umzuleiten.
-
-30.01.2020 - Ein [Artikel](https://blog.golang.org/go1.15-proposals)
-im offiziellen Go Blog beschreibt die geplanten Sprachänderungen für
-Go 1.15. Geplant sind drei kleinere Änderungen im Zusammenhang mit
-Type Conversions, Type Assertions und Konstanten. Darüber hinaus soll
-es eine Standardvorlage für die Einrichung von Proposals geben.
-
 [Alle Nachrichten](News)
 
 ## Infrastruktur
