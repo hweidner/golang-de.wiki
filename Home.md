@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+25.03.2020 - Go ist im [TIOBE Programmiersprachen-Index](https://www.tiobe.com/tiobe-index/)
+auf den zehnten Platz geklettert. In den letzten Jahren lag Go meistens zwischen den Plätzen
+15 und 20.
+
 19.03.2020 - Drei Wochen nach dem letzten Go Release 1.14 gibt es ein erstes Patch Release in Form
 von [Go 1.14.1 und 1.13.9](https://groups.google.com/forum/#!topic/golang-announce/Ix2U_8WWmXo).
 Darin werden Fehler in der Toolchain, der Runtime und der Kryptographie-Bibliothek behoben.
