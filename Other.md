@@ -105,6 +105,7 @@ C#
 -   [Go vs. C#](https://medium.com/@alexyakunin/go-vs-c-part-1-goroutines-vs-async-await-ac909c651c11)
     ist eine mehrteilige Artikelserie. In Teil 1 geht um Nebenläufigkeit, in
     Teil 2 um Garbage Collection.
+-   [Lessons Learned after 1 year of programming in Go as a C# developer](https://pajak.home.blog/2020/02/28/lessons-learned-after-1-year-of-programming-in-go-as-a-c-developer/)
 
 Clojure
 -------
