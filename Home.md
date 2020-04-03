@@ -19,6 +19,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+03.04.2020 - Ein [Blogbeitrag](https://www.bacancytechnology.com/blog/golang-best-programming-language-for-web-development-in-2020)
+analysiert den Erfolg von Go bei der Web-Entwicklung.
+
 25.03.2020 - Go ist im [TIOBE Programmiersprachen-Index](https://www.tiobe.com/tiobe-index/)
 auf den zehnten Platz geklettert. In den letzten Jahren lag Go meistens zwischen den Plätzen
 15 und 20.
