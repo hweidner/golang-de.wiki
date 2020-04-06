@@ -311,6 +311,7 @@ Rust
 -   [Go vs Rust? Choose Go](https://endler.dev/2017/go-vs-rust/)
 -   [Should I Rust, or Should I Go](https://codeburst.io/should-i-rust-or-should-i-go-59a298e00ea9)
 -   [Rust Versus Go? Why Not Both!](https://thenewstack.io/this-week-in-programming-rust-versus-go-why-not-both/)
+-   [Pros and Cons of Rust and Go](https://dmv.myhatchpad.com/insight/choosing-between-rust-or-go/)
 
 Scala
 -----
