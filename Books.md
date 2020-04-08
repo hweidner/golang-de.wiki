@@ -44,6 +44,11 @@ Andreas Schröpfer:
 Go-Ökosystem](https://www.dpunkt.de/buecher/13398/9783864907135-das-go-praxisbuch.html).
 dpunkt Verlag, erscheint voraussichtlich am 30. April 2020.
 
+Sonderhefte
+-----------
+
+[GOLANG - Alles über Googles Programmiersprache](https://kiosk.entwickler.de/kiosk-specials/kiosk-specials-volume-3/) -
+Sonderheft aus der Reihe entwickler.kiosk von Software & Support Media GmbH
 
 Internationale Bücher
 ---------------------
