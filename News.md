@@ -1,6 +1,9 @@
 # Aktuelles über Go
 
 ## 2020
+
+* 09.04.2020 - [Go 1.14.2 und 1.13.10](https://groups.google.com/forum/#!topic/golang-announce/9UJN3gwMzhY)
+  wurden heute freigegeben. Darin wurden kleinere Fehler in Runtime, Libraries und Toolchain behoben.
 * 03.04.2020 - Ein [Blogbeitrag](https://www.bacancytechnology.com/blog/golang-best-programming-language-for-web-development-in-2020)
   analysiert den Erfolg von Go bei der Web-Entwicklung.
 * 25.03.2020 - Go ist im [TIOBE Programmiersprachen-Index](https://www.tiobe.com/tiobe-index/)
