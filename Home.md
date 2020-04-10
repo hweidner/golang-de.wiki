@@ -19,6 +19,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+10.04.2020 - Das Grafik-Toolkit [GoKi](https://github.com/goki/gi) ist in der stabilen Version 1.0
+erschienen. Es erlaubt 2D und 3D Grafiken und auch die Einbettung von 2D in 3D.
+
 09.04.2020 - [Go 1.14.2 und 1.13.10](https://groups.google.com/forum/#!topic/golang-announce/9UJN3gwMzhY)
 wurden heute freigegeben. Darin wurden kleinere Fehler in Runtime, Libraries und Toolchain behoben.
 
