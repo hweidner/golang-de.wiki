@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+14.04.2020 - Die Bibliothek [dbr](https://github.com/gocraft/dbr) (database records) bietet eine
+komfortable Schnittstelle zu SQL-Datenbanken. Verglichen mit dem populären
+[sqlx](https://github.com/jmoiron/sqlx) ist sie etwas schneller und speicherfreundlicher, läuft
+allerdings nur mit MySQL/MariaDB, Postgres und SQLite.
+
 13.04.2020 - [Unik](https://git.sr.ht/~eliasnaur/unik) ist ein Uni-Kernel Modul, mit dem man Go-Programme ohne
 einen Kernel (wie Linux) direkt in einer virtuellen Maschine mit KVM laufen lassen kann.
 
@@ -30,15 +35,6 @@ wurden heute freigegeben. Darin wurden kleinere Fehler in Runtime, Libraries und
 
 03.04.2020 - Ein [Blogbeitrag](https://www.bacancytechnology.com/blog/golang-best-programming-language-for-web-development-in-2020)
 analysiert den Erfolg von Go bei der Web-Entwicklung.
-
-25.03.2020 - Go ist im [TIOBE Programmiersprachen-Index](https://www.tiobe.com/tiobe-index/)
-auf den zehnten Platz geklettert. In den letzten Jahren lag Go meistens zwischen den Plätzen
-15 und 20.
-
-19.03.2020 - Nach zehn Jahren ihres Bestehens wurde eine
-[neue API für Protocol Buffers](https://blog.golang.org/protobuf-apiv2)
-entwickelt. Sie ermöglicht mehr Dynamik bei der Nutzung von Protocol
-Buffers, u.a. bei der Reflection.
 
 [Alle Nachrichten](News)
 
