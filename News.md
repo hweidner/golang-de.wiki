@@ -2,6 +2,10 @@
 
 ## 2020
 
+* 14.04.2020 - Die Bibliothek [dbr](https://github.com/gocraft/dbr) (database records) bietet eine
+  komfortable Schnittstelle zu SQL-Datenbanken. Verglichen mit dem populären
+  [sqlx](https://github.com/jmoiron/sqlx) ist sie etwas schneller und speicherfreundlicher, läuft
+  allerdings nur mit MySQL/MariaDB, Postgres und SQLite.
 * 13.04.2020 - [Unik](https://git.sr.ht/~eliasnaur/unik) ist ein Uni-Kernel Modul, mit dem man Go-Programme ohne
   einen Kernel (wie Linux) direkt in einer virtuellen Maschine mit KVM laufen lassen kann.
 * 10.04.2020 - Das Grafik-Toolkit [GoKi](https://github.com/goki/gi) ist in der stabilen Version 1.0
