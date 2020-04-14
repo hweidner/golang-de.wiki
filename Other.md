@@ -290,6 +290,7 @@ Ruby
     Sanity](https://blog.parseplatform.org/learn/how-we-moved-our-api-from-ruby-to-go-and-saved-our-sanity/)
 -   [How Go language is making Resource Guru a gazillion times faster](http://blog.resourceguruapp.com/go-language-google-cloud-platform/)
 -   [From Ruby to Go: a rewrite for the future](https://scoutapm.com/blog/from-ruby-to-go-a-rewrite-for-the-future)
+-   [Learn a New Language: Ruby or Go? ](https://dev.to/m_nevin/learn-a-new-language-ruby-or-go-3ifh)
 
 Rust
 ----
