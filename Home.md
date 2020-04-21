@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+20.04.2020 - Heute wurde die
+[Auswertung der Go-Entwicklerbefragung 2019](https://blog.golang.org/survey2019-results)
+veröffentlicht. Die Überraschungen halten sich in Grenzen, im wesentlichen werden Trends der
+Vorjahre bestätigt.
+
 14.04.2020 - Die Bibliothek [dbr](https://github.com/gocraft/dbr) (database records) bietet eine
 komfortable Schnittstelle zu SQL-Datenbanken. Verglichen mit dem populären
 [sqlx](https://github.com/jmoiron/sqlx) ist sie etwas schneller und speicherfreundlicher, läuft
@@ -32,9 +37,6 @@ erschienen. Es erlaubt 2D und 3D Grafiken und auch die Einbettung von 2D in 3D.
 
 09.04.2020 - [Go 1.14.2 und 1.13.10](https://groups.google.com/forum/#!topic/golang-announce/9UJN3gwMzhY)
 wurden heute freigegeben. Darin wurden kleinere Fehler in Runtime, Libraries und Toolchain behoben.
-
-03.04.2020 - Ein [Blogbeitrag](https://www.bacancytechnology.com/blog/golang-best-programming-language-for-web-development-in-2020)
-analysiert den Erfolg von Go bei der Web-Entwicklung.
 
 [Alle Nachrichten](News)
 
