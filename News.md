@@ -2,6 +2,10 @@
 
 ## 2020
 
+* 20.04.2020 - Heute wurde die
+  [Auswertung der Go-Entwicklerbefragung 2019](https://blog.golang.org/survey2019-results)
+  veröffentlicht. Die Überraschungen halten sich in Grenzen, im wesentlichen werden Trends der
+  Vorjahre bestätigt.
 * 14.04.2020 - Die Bibliothek [dbr](https://github.com/gocraft/dbr) (database records) bietet eine
   komfortable Schnittstelle zu SQL-Datenbanken. Verglichen mit dem populären
   [sqlx](https://github.com/jmoiron/sqlx) ist sie etwas schneller und speicherfreundlicher, läuft
