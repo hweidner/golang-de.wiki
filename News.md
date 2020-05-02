@@ -2,6 +2,11 @@
 
 ## 2020
 
+* 02.05.2020 - Brad Fitzpatrick, ehemaliger Kernentwickler von Go und Autor vieler Packages der
+  Standardbibliothek, weist auf eine mehr als 50%ige Reduktion der Binary-Größe zwischen Go 1.14
+  und 1.15 hin. Zwar gilt die Erkenntnis nur bei einer
+  [bestimmten Kombination importierter Packages](https://groups.google.com/forum/#!topic/golang-dev/OsIaUW3MYg8);
+  dennoch eine gute Leistung der Entwickler!
 * 20.04.2020 - Heute wurde die
   [Auswertung der Go-Entwicklerbefragung 2019](https://blog.golang.org/survey2019-results)
   veröffentlicht. Die Überraschungen halten sich in Grenzen, im wesentlichen werden Trends der
