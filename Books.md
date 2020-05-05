@@ -42,7 +42,7 @@ Buchankündigung
 Andreas Schröpfer:
 [Das Go Praxisbuch: Einstieg und Go und das
 Go-Ökosystem](https://www.dpunkt.de/buecher/13398/9783864907135-das-go-praxisbuch.html).
-dpunkt Verlag, erscheint voraussichtlich am 30. April 2020.
+dpunkt Verlag, erscheint voraussichtlich im Juni 2020.
 
 Sonderhefte
 -----------
