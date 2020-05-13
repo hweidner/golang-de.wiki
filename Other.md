@@ -167,6 +167,8 @@ Javascript
 -   [Moving from NodeJS to Go](https://codequs.com/p/HkeglCh_X/moving-from-nodejs-to-go)
     mit Codebeispielen im Vergleich.
 -   [Switching from JavaScript to Golang](https://dev.to/bjhaid_93/switching-from-javascript-to-golang-15km)
+-   From Javascript to Go [Part 1](https://dev.to/kaleman15/from-javascript-to-go-50ef),
+    [Part 2](https://dev.to/kaleman15/from-javascript-to-go-ii-4cmo)
 
 Kotlin
 ------
