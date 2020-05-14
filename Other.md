@@ -177,6 +177,8 @@ Kotlin
     micro-service](https://blog.travelex.io/blazing-fast-microservice-with-go-and-lambda-d30d95290f28) -
     Go verkürzt die Laufzeit und den Speicherbedarf und spart damit in AWS
     Lambda bares Geld.
+-   [Programmiersprachen für Cloud-native Anwendungen:
+    Golang und Kotlin im Vergleich](https://www.dev-insider.de/golang-und-kotlin-im-vergleich-a-929695/)
 
 Lua
 ---
