@@ -2,6 +2,9 @@
 
 ## 2020
 
+* 15.05.2020 - Heute wurden
+  [Go 1.14.3 und 1.13.11](https://groups.google.com/forum/#!topic/golang-announce/-9KWN-OUSl0)
+  freigegeben. Die neuen Releases beheben kleinere Fehler in allen Bereichen.
 * 12.05.2020 - In der aktuellen Version 5.0 des Monitoring-Systems [Zabbix](https://www.zabbix.com/)
   wird der alte, in C geschriebene [Agent durch einen neuen in Go ersetzt](https://heise.de/-4719486).
 * 02.05.2020 - Brad Fitzpatrick, ehemaliger Kernentwickler von Go und Autor vieler Packages der
