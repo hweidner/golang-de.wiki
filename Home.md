@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+15.05.2020 - Heute wurden
+[Go 1.14.3 und 1.13.11](https://groups.google.com/forum/#!topic/golang-announce/-9KWN-OUSl0)
+freigegeben. Die neuen Releases beheben kleinere Fehler in allen Bereichen.
+
 12.05.2020 - In der aktuellen Version 5.0 des Monitoring-Systems [Zabbix](https://www.zabbix.com/)
 wird der alte, in C geschriebene [Agent durch einen neuen in Go ersetzt](https://heise.de/-4719486).
 
@@ -37,9 +41,6 @@ Vorjahre bestätigt.
 komfortable Schnittstelle zu SQL-Datenbanken. Verglichen mit dem populären
 [sqlx](https://github.com/jmoiron/sqlx) ist sie etwas schneller und speicherfreundlicher, läuft
 allerdings nur mit MySQL/MariaDB, Postgres und SQLite.
-
-13.04.2020 - [Unik](https://git.sr.ht/~eliasnaur/unik) ist ein Uni-Kernel Modul, mit dem man Go-Programme ohne
-einen Kernel (wie Linux) direkt in einer virtuellen Maschine mit KVM laufen lassen kann.
 
 [Alle Nachrichten](News)
 
