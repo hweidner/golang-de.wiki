@@ -51,17 +51,6 @@ Importliste automatisch aktualisieren
 es die Liste der importierten Module automatisch aktualisieren, d.h.
 benötigte Module hinzufügen und nicht genutzte entfernen.
 
-Software für Android erstellen
-------------------------------
-
-Go unterstützt ARM Prozessoren unter Linux, aber offizielle
-Unterstützung für Android gibt es derzeit nicht. Einer der offenen
-Punkte besteht darin, dass Android eine Shared Library (.so Datei)
-erwartet, diese aber mit `gc` noch nicht erstellt werden kann.
-
-Die nötigen Patches und eine Anleitung gibt es bei
-[goandroid](https://github.com/eliasnaur/goandroid).
-
 Testabdeckung bestimmen
 -----------------------
 
