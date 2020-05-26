@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+26.05.2020 - Ein [Artikel](https://lwn.net/Articles/820217/) und ein
+[Vortrag](https://docs.google.com/presentation/d/1veyF0y6Ynr6AFzd9gXi4foaURlgbMxM-tmB4StDrdAM/edit#slide=id.g550f852d27_228_0)
+beschreiben die Neuerungen von Go 1.15.
+
 15.05.2020 - Heute wurden
 [Go 1.14.3 und 1.13.11](https://groups.google.com/forum/#!topic/golang-announce/-9KWN-OUSl0)
 freigegeben. Die neuen Releases beheben kleinere Fehler in allen Bereichen.
@@ -36,11 +40,6 @@ dennoch eine gute Leistung der Entwickler!
 [Auswertung der Go-Entwicklerbefragung 2019](https://blog.golang.org/survey2019-results)
 veröffentlicht. Die Überraschungen halten sich in Grenzen, im wesentlichen werden Trends der
 Vorjahre bestätigt.
-
-14.04.2020 - Die Bibliothek [dbr](https://github.com/gocraft/dbr) (database records) bietet eine
-komfortable Schnittstelle zu SQL-Datenbanken. Verglichen mit dem populären
-[sqlx](https://github.com/jmoiron/sqlx) ist sie etwas schneller und speicherfreundlicher, läuft
-allerdings nur mit MySQL/MariaDB, Postgres und SQLite.
 
 [Alle Nachrichten](News)
 
