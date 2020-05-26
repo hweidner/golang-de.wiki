@@ -2,6 +2,9 @@
 
 ## 2020
 
+* 26.05.2020 - Ein [Artikel](https://lwn.net/Articles/820217/) und ein
+  [Vortrag](https://docs.google.com/presentation/d/1veyF0y6Ynr6AFzd9gXi4foaURlgbMxM-tmB4StDrdAM/edit#slide=id.g550f852d27_228_0)
+  beschreiben die Neuerungen von Go 1.15.
 * 15.05.2020 - Heute wurden
   [Go 1.14.3 und 1.13.11](https://groups.google.com/forum/#!topic/golang-announce/-9KWN-OUSl0)
   freigegeben. Die neuen Releases beheben kleinere Fehler in allen Bereichen.
