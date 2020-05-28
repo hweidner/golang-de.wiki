@@ -21,7 +21,7 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 28.05.2020 - Bei der diesjährigen
 [StackOverflow Entwicklerbefragung](https://insights.stackoverflow.com/survey/2020)
-belegt Go die Plätze 3 und 5 in den Kategorien _most wanted_ und _most loved langiages_.
+belegt Go die Plätze 3 und 5 in den Kategorien _most wanted_ und _most loved languages_.
 Bei der Verbreitung landet Go auf dem 12. Platz.
 
 26.05.2020 - Ein [Artikel](https://lwn.net/Articles/820217/) und ein
