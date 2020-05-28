@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+28.05.2020 - Bei der diesjährigen
+[StackOverflow Entwicklerbefragung](https://insights.stackoverflow.com/survey/2020)
+belegt Go die Plätze 3 und 5 in den Kategorien _most wanted_ und _most loved langiages_.
+Bei der Verbreitung landet Go auf dem 12. Platz.
+
 26.05.2020 - Ein [Artikel](https://lwn.net/Articles/820217/) und ein
 [Vortrag](https://docs.google.com/presentation/d/1veyF0y6Ynr6AFzd9gXi4foaURlgbMxM-tmB4StDrdAM/edit#slide=id.g550f852d27_228_0)
 beschreiben die Neuerungen von Go 1.15.
@@ -35,11 +40,6 @@ Standardbibliothek, weist auf eine mehr als 50%ige Reduktion der Binary-Größe 
 und 1.15 hin. Zwar gilt die Erkenntnis nur bei einer
 [bestimmten Kombination importierter Packages](https://groups.google.com/forum/#!topic/golang-dev/OsIaUW3MYg8);
 dennoch eine gute Leistung der Entwickler!
-
-20.04.2020 - Heute wurde die
-[Auswertung der Go-Entwicklerbefragung 2019](https://blog.golang.org/survey2019-results)
-veröffentlicht. Die Überraschungen halten sich in Grenzen, im wesentlichen werden Trends der
-Vorjahre bestätigt.
 
 [Alle Nachrichten](News)
 
