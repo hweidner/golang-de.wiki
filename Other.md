@@ -179,7 +179,8 @@ Kotlin
     Lambda bares Geld.
 -   [Programmiersprachen für Cloud-native Anwendungen:
     Golang und Kotlin im Vergleich](https://www.dev-insider.de/golang-und-kotlin-im-vergleich-a-929695/)
--   [Golang und Kotlin im Vergleich](https://www.embedded-software-engineering.de/golang-und-kotlin-im-vergleich-a-934642/)
+    (anderer Link mit selbem Text:
+    [Golang und Kotlin im Vergleich](https://www.embedded-software-engineering.de/golang-und-kotlin-im-vergleich-a-934642/))
 
 Lua
 ---
