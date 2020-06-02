@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+02.06.2020 - Heute wurden
+[Go 1.14.4 und 1.13.12](https://groups.google.com/forum/#!topic/golang-announce/R0Ops9_eylQ)
+veröffentlicht. Darin werden kleinere Fehler in der Runtime, Toolchain und Standardbibliothek
+behoben.
+
 28.05.2020 - Bei der diesjährigen
 [StackOverflow Entwicklerbefragung](https://insights.stackoverflow.com/survey/2020)
 belegt Go die Plätze 3 und 5 in den Kategorien _most wanted_ und _most loved languages_.
@@ -35,12 +40,6 @@ freigegeben. Die neuen Releases beheben kleinere Fehler in allen Bereichen.
 
 12.05.2020 - In der aktuellen Version 5.0 des Monitoring-Systems [Zabbix](https://www.zabbix.com/)
 wird der alte, in C geschriebene [Agent durch einen neuen in Go ersetzt](https://heise.de/-4719486).
-
-02.05.2020 - Brad Fitzpatrick, ehemaliger Kernentwickler von Go und Autor vieler Packages der
-Standardbibliothek, weist auf eine mehr als 50%ige Reduktion der Binary-Größe zwischen Go 1.14
-und 1.15 hin. Zwar gilt die Erkenntnis nur bei einer
-[bestimmten Kombination importierter Packages](https://groups.google.com/forum/#!topic/golang-dev/OsIaUW3MYg8);
-dennoch eine gute Leistung der Entwickler!
 
 [Alle Nachrichten](News)
 
