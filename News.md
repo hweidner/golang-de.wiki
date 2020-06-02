@@ -2,6 +2,10 @@
 
 ## 2020
 
+* 02.06.2020 - Heute wurden
+  [Go 1.14.4 und 1.13.12](https://groups.google.com/forum/#!topic/golang-announce/R0Ops9_eylQ)
+  veröffentlicht. Darin werden kleinere Fehler in der Runtime, Toolchain und Standardbibliothek
+  behoben.
 * 28.05.2020 - Bei der diesjährigen
   [StackOverflow Entwicklerbefragung](https://insights.stackoverflow.com/survey/2020)
   belegt Go die Plätze 3 und 5 in den Kategorien _most wanted_ und _most loved languages_.
