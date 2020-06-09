@@ -2,6 +2,9 @@
 
 ## 2020
 
+* 10.06.2020 - Das Go-Team gibt bekannt, dass die [Go-Extension von Visual Studio Code (VSCode)
+  ab sofort offizieller Bestandteil des Go-Projekts wird](https://blog.golang.org/vscode-go).
+  Damit gibt Microsoft die Pflege ab.
 * 02.06.2020 - Heute wurden
   [Go 1.14.4 und 1.13.12](https://groups.google.com/forum/#!topic/golang-announce/R0Ops9_eylQ)
   veröffentlicht. Darin werden kleinere Fehler in der Runtime, Toolchain und Standardbibliothek
