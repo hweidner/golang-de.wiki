@@ -277,6 +277,7 @@ Python
     über die Reimplementierung eines Versionsverwaltungs-Tools von Python nach Go.
 -   [Nine reasons to switch from Python to Go](https://medium.com/datadriveninvestor/nine-reasons-to-switch-from-python-to-go-f1b0cd746974)
 -   [One in two Pythonistas should learn Golang now](https://towardsdatascience.com/one-in-two-pythonistas-should-learn-golang-now-ba8dacaf06e8)
+-   [Python and Go: Part I: gRPC](https://www.ardanlabs.com/blog/2020/06/python-go-grpc.html)
 
 Ruby
 ----
