@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+10.06.2020 - Das Go-Team gibt bekannt, dass die [Go-Extension von Visual Studio Code (VSCode)
+ab sofort offizieller Bestandteil des Go-Projekts wird](https://blog.golang.org/vscode-go).
+Damit gibt Microsoft die Pflege ab.
+
 02.06.2020 - Heute wurden
 [Go 1.14.4 und 1.13.12](https://groups.google.com/forum/#!topic/golang-announce/R0Ops9_eylQ)
 veröffentlicht. Darin werden kleinere Fehler in der Runtime, Toolchain und Standardbibliothek
@@ -37,9 +41,6 @@ beschreiben die Neuerungen von Go 1.15.
 15.05.2020 - Heute wurden
 [Go 1.14.3 und 1.13.11](https://groups.google.com/forum/#!topic/golang-announce/-9KWN-OUSl0)
 freigegeben. Die neuen Releases beheben kleinere Fehler in allen Bereichen.
-
-12.05.2020 - In der aktuellen Version 5.0 des Monitoring-Systems [Zabbix](https://www.zabbix.com/)
-wird der alte, in C geschriebene [Agent durch einen neuen in Go ersetzt](https://heise.de/-4719486).
 
 [Alle Nachrichten](News)
 
