@@ -2,6 +2,8 @@
 
 ## 2020
 
+* 12.06.2020 - Ab sofort gibt es die
+  [erste Betaversion von Go 1.15](https://groups.google.com/forum/#!topic/golang-announce/A0frTIl9W6Y).
 * 10.06.2020 - Das Go-Team gibt bekannt, dass die [Go-Extension von Visual Studio Code (VSCode)
   ab sofort offizieller Bestandteil des Go-Projekts wird](https://blog.golang.org/vscode-go).
   Damit gibt Microsoft die Pflege ab.
