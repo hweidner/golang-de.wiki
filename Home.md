@@ -19,6 +19,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+12.06.2020 - Ab sofort gibt es die
+[erste Betaversion von Go 1.15](https://groups.google.com/forum/#!topic/golang-announce/A0frTIl9W6Y).
+
 10.06.2020 - Das Go-Team gibt bekannt, dass die [Go-Extension von Visual Studio Code (VSCode)
 ab sofort offizieller Bestandteil des Go-Projekts wird](https://blog.golang.org/vscode-go).
 Damit gibt Microsoft die Pflege ab.
@@ -37,10 +40,6 @@ Sprachen Kotlin, Swift, Rust, Dart und Julia.
 26.05.2020 - Ein [Artikel](https://lwn.net/Articles/820217/) und ein
 [Vortrag](https://docs.google.com/presentation/d/1veyF0y6Ynr6AFzd9gXi4foaURlgbMxM-tmB4StDrdAM/edit#slide=id.g550f852d27_228_0)
 beschreiben die Neuerungen von Go 1.15.
-
-15.05.2020 - Heute wurden
-[Go 1.14.3 und 1.13.11](https://groups.google.com/forum/#!topic/golang-announce/-9KWN-OUSl0)
-freigegeben. Die neuen Releases beheben kleinere Fehler in allen Bereichen.
 
 [Alle Nachrichten](News)
 
