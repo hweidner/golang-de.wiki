@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+15.06.2020 - Ein [Paper](https://arxiv.org/abs/2005.11710) und ein dazugehöriger
+[Vortrag](https://www.youtube.com/watch?v=Dq0WFigax_c) beschreiben einen
+alternativen Ansatz für die Implementierung von Generics in Go. Die Autoren nennen ihn
+_Featherweight Go_.
+
 12.06.2020 - Ab sofort gibt es die
 [erste Betaversion von Go 1.15](https://groups.google.com/forum/#!topic/golang-announce/A0frTIl9W6Y).
 
@@ -36,10 +41,6 @@ behoben.
 belegt Go die Plätze 3 und 5 in den Kategorien _most wanted_ und _most loved languages_.
 Bei der Verbreitung landet Go auf dem 12. Platz und liegt damit vor den anderen modernen
 Sprachen Kotlin, Swift, Rust, Dart und Julia.
-
-26.05.2020 - Ein [Artikel](https://lwn.net/Articles/820217/) und ein
-[Vortrag](https://docs.google.com/presentation/d/1veyF0y6Ynr6AFzd9gXi4foaURlgbMxM-tmB4StDrdAM/edit#slide=id.g550f852d27_228_0)
-beschreiben die Neuerungen von Go 1.15.
 
 [Alle Nachrichten](News)
 
