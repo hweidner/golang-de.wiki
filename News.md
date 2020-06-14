@@ -2,6 +2,10 @@
 
 ## 2020
 
+* 15.06.2020 - Ein [Paper](https://arxiv.org/abs/2005.11710) und ein dazugehöriger
+  [Vortrag](https://www.youtube.com/watch?v=Dq0WFigax_c) beschreiben einen
+  alternativen Ansatz für die Implementierung von Generics in Go. Die Autoren nennen ihn
+  _Featherweight Go_.
 * 12.06.2020 - Ab sofort gibt es die
   [erste Betaversion von Go 1.15](https://groups.google.com/forum/#!topic/golang-announce/A0frTIl9W6Y).
 * 10.06.2020 - Das Go-Team gibt bekannt, dass die [Go-Extension von Visual Studio Code (VSCode)
