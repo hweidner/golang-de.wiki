@@ -2,6 +2,12 @@
 
 ## 2020
 
+* 16.06.2020 - Generics gehören zu den Dingen, die Entwickler an Go am meisten vermissen.
+  Nach verschiedenen Ansätzen liegt jetzt ein
+  [neuer, vereinfachter Design Draft](https://blog.golang.org/generics-next-step) vor. Damit
+  verbunden ist eine [Generics-Version des Go-Playground](https://go2goplay.golang.org/),
+  wo jeder generischen Code ausprobieren kann. Auch der Quelltext von Go enthält diese
+  Erweiterung in einem separaten Branch.
 * 16.06.2020 - Das Package-Verzeichnis [pkg.go.dev](https://pkg.go.dev) wurde oft kritisiert, weil
   bekannte Packages dort nicht gelistet waren, mutmaßlich wegen fehlerhafter Lizenzerkennung.
   Jetzt wurde [die Software als Open Source veröffentlicht](https://blog.golang.org/pkgsite), so dass
