@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+16.06.2020 - Das Package-Verzeichnis [pkg.go.dev](https://pkg.go.dev) wurde oft kritisiert, weil
+bekannte Packages dort nicht gelistet waren, mutmaßlich wegen fehlerhafter Lizenzerkennung.
+Jetzt wurde [die Software als Open Source veröffentlicht](https://blog.golang.org/pkgsite), so dass
+jeder die Ursache selber prüfen kann.
+
 15.06.2020 - Ein [Paper](https://arxiv.org/abs/2005.11710) und ein dazugehöriger
 [Vortrag](https://www.youtube.com/watch?v=Dq0WFigax_c) beschreiben einen
 alternativen Ansatz für die Implementierung von Generics in Go. Die Autoren nennen ihn
@@ -35,12 +40,6 @@ Damit gibt Microsoft die Pflege ab.
 [Go 1.14.4 und 1.13.12](https://groups.google.com/forum/#!topic/golang-announce/R0Ops9_eylQ)
 veröffentlicht. Darin werden kleinere Fehler in der Runtime, Toolchain und Standardbibliothek
 behoben.
-
-28.05.2020 - Bei der diesjährigen
-[StackOverflow Entwicklerbefragung](https://insights.stackoverflow.com/survey/2020)
-belegt Go die Plätze 3 und 5 in den Kategorien _most wanted_ und _most loved languages_.
-Bei der Verbreitung landet Go auf dem 12. Platz und liegt damit vor den anderen modernen
-Sprachen Kotlin, Swift, Rust, Dart und Julia.
 
 [Alle Nachrichten](News)
 
