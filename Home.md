@@ -19,6 +19,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+16.06.2020 - Generics gehören zu den Dingen, die Entwickler an Go am meisten vermissen.
+Nach verschiedenen Ansätzen liegt jetzt ein
+[neuer, vereinfachter Design Draft](https://blog.golang.org/generics-next-step) vor. Damit
+verbunden ist eine [Generics-Version des Go-Playground](https://go2goplay.golang.org/),
+wo jeder generischen Code ausprobieren kann. Auch der Quelltext von Go enthält diese
+Erweiterung in einem separaten Branch.
+
 16.06.2020 - Das Package-Verzeichnis [pkg.go.dev](https://pkg.go.dev) wurde oft kritisiert, weil
 bekannte Packages dort nicht gelistet waren, mutmaßlich wegen fehlerhafter Lizenzerkennung.
 Jetzt wurde [die Software als Open Source veröffentlicht](https://blog.golang.org/pkgsite), so dass
@@ -35,11 +42,6 @@ _Featherweight Go_.
 10.06.2020 - Das Go-Team gibt bekannt, dass die [Go-Extension von Visual Studio Code (VSCode)
 ab sofort offizieller Bestandteil des Go-Projekts wird](https://blog.golang.org/vscode-go).
 Damit gibt Microsoft die Pflege ab.
-
-02.06.2020 - Heute wurden
-[Go 1.14.4 und 1.13.12](https://groups.google.com/forum/#!topic/golang-announce/R0Ops9_eylQ)
-veröffentlicht. Darin werden kleinere Fehler in der Runtime, Toolchain und Standardbibliothek
-behoben.
 
 [Alle Nachrichten](News)
 
