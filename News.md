@@ -2,6 +2,10 @@
 
 ## 2020
 
+* 16.06.2020 - Das Package-Verzeichnis [pkg.go.dev](https://pkg.go.dev) wurde oft kritisiert, weil
+  bekannte Packages dort nicht gelistet waren, mutmaßlich wegen fehlerhafter Lizenzerkennung.
+  Jetzt wurde [die Software als Open Source veröffentlicht](https://blog.golang.org/pkgsite), so dass
+  jeder die Ursache selber prüfen kann.
 * 15.06.2020 - Ein [Paper](https://arxiv.org/abs/2005.11710) und ein dazugehöriger
   [Vortrag](https://www.youtube.com/watch?v=Dq0WFigax_c) beschreiben einen
   alternativen Ansatz für die Implementierung von Generics in Go. Die Autoren nennen ihn
