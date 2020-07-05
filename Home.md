@@ -19,6 +19,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+05.07.2020 - Die Programmsprachen-Statistikseite
+[Languish](https://tjpalmer.github.io/languish/) führt aktuell Go auf Platz vier
+bei der Popularität hinter den Platzhirschen Javascript, Python und Java. Andere
+moderne Sprachen in den Top-20 sind Swift (14), Dart (16), Rust (17) und
+Kotlin (18). Julia folgt erst auf Platz 42. Die Datengrundlage sind Contributions
+und andere Aktivitäten auf GitHub.
+
 16.06.2020 - Generics gehören zu den Dingen, die Entwickler an Go am meisten vermissen.
 Nach verschiedenen Ansätzen liegt jetzt ein
 [neuer, vereinfachter Design Draft](https://blog.golang.org/generics-next-step) vor. Damit
@@ -38,10 +45,6 @@ _Featherweight Go_.
 
 12.06.2020 - Ab sofort gibt es die
 [erste Betaversion von Go 1.15](https://groups.google.com/forum/#!topic/golang-announce/A0frTIl9W6Y).
-
-10.06.2020 - Das Go-Team gibt bekannt, dass die [Go-Extension von Visual Studio Code (VSCode)
-ab sofort offizieller Bestandteil des Go-Projekts wird](https://blog.golang.org/vscode-go).
-Damit gibt Microsoft die Pflege ab.
 
 [Alle Nachrichten](News)
 

@@ -2,6 +2,12 @@
 
 ## 2020
 
+* 05.07.2020 - Die Programmsprachen-Statistikseite
+  [Languish](https://tjpalmer.github.io/languish/) führt aktuell Go auf Platz vier
+  bei der Popularität hinter den Platzhirschen Javascript, Python und Java. Andere
+  moderne Sprachen in den Top-20 sind Swift (14), Dart (16), Rust (17) und
+  Kotlin (18). Julia folgt erst auf Platz 42. Die Datengrundlage sind Contributions
+  und andere Aktivitäten auf GitHub.
 * 16.06.2020 - Generics gehören zu den Dingen, die Entwickler an Go am meisten vermissen.
   Nach verschiedenen Ansätzen liegt jetzt ein
   [neuer, vereinfachter Design Draft](https://blog.golang.org/generics-next-step) vor. Damit
