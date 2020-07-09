@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+09.07.2020 - In der aktuellen Ausgabe des [TIOBE-Index](https://tiobe.com/tiobe-index/)
+ist Go auf den 12. Platz geklettert. Andere moderne Programmiersprachen in dem 50 Einträge
+umfassenden Ranking sind Swift (10), Rust (18), Dart (25), D (26), Kotlin (27) und Julia (36).
+
 05.07.2020 - Die Programmsprachen-Statistikseite
 [Languish](https://tjpalmer.github.io/languish/) führt aktuell Go auf Platz vier
 bei der Popularität hinter den Platzhirschen Javascript, Python und Java. Andere
@@ -42,9 +46,6 @@ jeder die Ursache selber prüfen kann.
 [Vortrag](https://www.youtube.com/watch?v=Dq0WFigax_c) beschreiben einen
 alternativen Ansatz für die Implementierung von Generics in Go. Die Autoren nennen ihn
 _Featherweight Go_.
-
-12.06.2020 - Ab sofort gibt es die
-[erste Betaversion von Go 1.15](https://groups.google.com/forum/#!topic/golang-announce/A0frTIl9W6Y).
 
 [Alle Nachrichten](News)
 

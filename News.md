@@ -2,6 +2,9 @@
 
 ## 2020
 
+* 09.07.2020 - In der aktuellen Ausgabe des [TIOBE-Index](https://tiobe.com/tiobe-index/)
+  ist Go auf den 12. Platz geklettert. Andere moderne Programmiersprachen in dem 50 Einträge
+  umfassenden Ranking sind Swift (10), Rust (18), Dart (25), D (26), Kotlin (27) und Julia (36).
 * 05.07.2020 - Die Programmsprachen-Statistikseite
   [Languish](https://tjpalmer.github.io/languish/) führt aktuell Go auf Platz vier
   bei der Popularität hinter den Platzhirschen Javascript, Python und Java. Andere
