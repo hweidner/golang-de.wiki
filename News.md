@@ -2,6 +2,10 @@
 
 ## 2020
 
+* 09.07.2020 - Das Go-Team hat die
+  [Veröffentlichung von Go 1.14.5 und 1.13.13](https://groups.google.com/forum/#!topic/golang-announce/f2c5bqrGH_g)
+  am kommenden Dienstag angekündigt. Die Releases sollen mehrere bisher nicht näher genannte
+  Sicherheitsprobleme beheben.
 * 09.07.2020 - In der aktuellen Ausgabe des [TIOBE-Index](https://tiobe.com/tiobe-index/)
   ist Go auf den 12. Platz geklettert. Andere moderne Programmiersprachen in dem 50 Einträge
   umfassenden Ranking sind Swift (10), Rust (18), Dart (25), D (26), Kotlin (27) und Julia (36).

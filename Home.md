@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+09.07.2020 - Das Go-Team hat die
+[Veröffentlichung von Go 1.14.5 und 1.13.13](https://groups.google.com/forum/#!topic/golang-announce/f2c5bqrGH_g)
+am kommenden Dienstag angekündigt. Die Releases sollen mehrere bisher nicht näher genannte
+Sicherheitsprobleme beheben.
+
 09.07.2020 - In der aktuellen Ausgabe des [TIOBE-Index](https://tiobe.com/tiobe-index/)
 ist Go auf den 12. Platz geklettert. Andere moderne Programmiersprachen in dem 50 Einträge
 umfassenden Ranking sind Swift (10), Rust (18), Dart (25), D (26), Kotlin (27) und Julia (36).
@@ -41,11 +46,6 @@ Erweiterung in einem separaten Branch.
 bekannte Packages dort nicht gelistet waren, mutmaßlich wegen fehlerhafter Lizenzerkennung.
 Jetzt wurde [die Software als Open Source veröffentlicht](https://blog.golang.org/pkgsite), so dass
 jeder die Ursache selber prüfen kann.
-
-15.06.2020 - Ein [Paper](https://arxiv.org/abs/2005.11710) und ein dazugehöriger
-[Vortrag](https://www.youtube.com/watch?v=Dq0WFigax_c) beschreiben einen
-alternativen Ansatz für die Implementierung von Generics in Go. Die Autoren nennen ihn
-_Featherweight Go_.
 
 [Alle Nachrichten](News)
 
