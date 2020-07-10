@@ -338,3 +338,10 @@ Swift
 -----
 
 -   [Go vs. Swift - The Languages of The Modern Tech Giants](http://jakerockland.com/go-vs-swift.pdf)
+
+Typescript
+----------
+
+-   [How we made code navigation twice as fast in Sourcegraph 3.17](https://about.sourcegraph.com/blog/making-code-nav-twice-as-fast),
+    (u.a.) durch den Wechsel wichtiger Services von Typescript zu Go
+
