@@ -2,6 +2,10 @@
 
 ## 2020
 
+* 10.07.2020 - Mit [Go+](https://github.com/goplus/gop) gibt es eine von Go abgeleitete Sprache,
+  die sich an den Bedürfnissen von Data Science orientiert. Die Sprache bietet eine vereinfachte
+  Syntax für Zuweisungen, die aus Python bekannten List Comprehensions, Rationale Zahlen und
+  vieles mehr.
 * 09.07.2020 - Das Go-Team hat die
   [Veröffentlichung von Go 1.14.5 und 1.13.13](https://groups.google.com/forum/#!topic/golang-announce/f2c5bqrGH_g)
   am kommenden Dienstag angekündigt. Die Releases sollen mehrere bisher nicht näher genannte

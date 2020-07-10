@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+10.07.2020 - Mit [Go+](https://github.com/goplus/gop) gibt es eine von Go abgeleitete Sprache,
+die sich an den Bedürfnissen von Data Science orientiert. Die Sprache bietet eine vereinfachte
+Syntax für Zuweisungen, die aus Python bekannten List Comprehensions, Rationale Zahlen und
+vieles mehr.
+
 09.07.2020 - Das Go-Team hat die
 [Veröffentlichung von Go 1.14.5 und 1.13.13](https://groups.google.com/forum/#!topic/golang-announce/f2c5bqrGH_g)
 am kommenden Dienstag angekündigt. Die Releases sollen mehrere bisher nicht näher genannte
@@ -41,11 +46,6 @@ Nach verschiedenen Ansätzen liegt jetzt ein
 verbunden ist eine [Generics-Version des Go-Playground](https://go2goplay.golang.org/),
 wo jeder generischen Code ausprobieren kann. Auch der Quelltext von Go enthält diese
 Erweiterung in einem separaten Branch.
-
-16.06.2020 - Das Package-Verzeichnis [pkg.go.dev](https://pkg.go.dev) wurde oft kritisiert, weil
-bekannte Packages dort nicht gelistet waren, mutmaßlich wegen fehlerhafter Lizenzerkennung.
-Jetzt wurde [die Software als Open Source veröffentlicht](https://blog.golang.org/pkgsite), so dass
-jeder die Ursache selber prüfen kann.
 
 [Alle Nachrichten](News)
 
