@@ -137,6 +137,8 @@ Videos
 - [Dev + Ops = Go: Interview mit Christoph Petrausch](https://www.youtube.com/watch?v=zZSiEqh-0zI)
 - Video [Golang rockt!](https://av.tib.eu/media/32428) (Vortrag auf der
   FrOSCon 2016)
+- Einführung in die Programmiersprache Go [Teil 1](https://www.youtube.com/watch?v=SbotcFRleRA) /
+  [Teil 2](https://www.youtube.com/watch?v=d1JZVzAqwzs), Vorträge auf dem API Summit
 - Playlist: [Golang Tutorial Deutsch](https://www.youtube.com/watch?v=9GAYj92SqOc&list=PLStQc0GqppuXxopO-pCAJWyqP7a5_IwSg)
 
 Wissenschaftliche Arbeiten und Lehre
