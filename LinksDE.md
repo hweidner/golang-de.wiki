@@ -72,20 +72,6 @@ Einführung und Tutorials
   Übersetzung der [Tour of Go](https://tour.golang.org/)
 - [Go lernen an ein paar verregneten Tagen](https://www.innoq.com/de/blog/go-lernen-an-ein-paar-verregneten-Tagen/)
 
-Videos
-------
-
-- [Golang Tutorial - Einführung und Installation](https://www.youtube.com/watch?v=V02OnQmQEks)
-- [Einführung in Go — ein Gopher im Netz](https://jaxenter.de/go-einfuehrung-video-jax-86687)
-  von der Konferenz JAX 2019.
-- [Go als Programmiersprache für Backend und Frontend: Interview mit Frank Müller](https://www.youtube.com/watch?v=LGqlkqqsJO0)
-- [Die Progammiersprache Go](https://media.ccc.de/v/fsacgn.2019.11.go), Vortrag am Freier-Software-Abend Köln 2019
-- [Einführung in Go](https://media.ccc.de/v/camp19-85-einfhrung-in-go), CCC Technik Camp 2019
-- [Go für Programmierer](https://www.youtube.com/watch?v=Bq9zubsyPSg) von der GPN 18
-- [Von Taschenratten und Typen: Die Programmiersprache Go ](https://media.ccc.de/v/cccac-taschenratten),
-  CCC Aachen, 2016
-- [Dev + Ops = Go: Interview mit Christoph Petrausch](https://www.youtube.com/watch?v=zZSiEqh-0zI)
-- Playlist: [Golang Tutorial Deutsch](https://www.youtube.com/watch?v=9GAYj92SqOc&list=PLStQc0GqppuXxopO-pCAJWyqP7a5_IwSg)
 
 Weiterführende Artikel
 ----------------------
@@ -122,21 +108,34 @@ Vorträge auf FLOSS-Events
 - [Should I stay or should I
   Go?](https://entwicklertag.de/karlsruhe/2017/sites/entwicklertag.de.karlsruhe.2017/files/folien/wirdemann-should-i-stay-or-go-reduced.pdf)
   (Vortrag am Entwicklertag in Karlsruhe 2017)
-- [Go für Programmierer](https://www.youtube.com/watch?v=Bq9zubsyPSg)
-  (Video eines Vortrags von der GPN 2018)
 - [Programmieren in Go](/docs/Vortrag_Go/)
   (Vortrag beim SFD und der OpenRheinRuhr 2013)
 - [Die Programmiersprache Go](/docs/Vortrag_Go_FSFE2016/)
   (Vortrag bei der OpenRheinRuhr 2015 und am FSFE Community Meeting Düsseldorf 2016)
 - [Parallelprogrammierung in Go](/docs/Vortrag_Go_ORR2016/)
   (Vortrag bei der OpenRheinRuhr und am FSFE Community Meeting Düsseldorf 2016)
-- Video [Golang rockt!](https://av.tib.eu/media/32428) (Vortrag auf der
-  FrOSCon 2016)
 - [Golang rockt!](https://www.guug.de/veranstaltungen/ffg2017/slides/mancke-go.pdf)
   (Manuskript zu einem Vortrag auf dem GUUG Frühjahrsfachgespräch 2017,
   [Folien](http://smancke.github.io/talks/2017_fgg_golang/#?slide=0) dazu)
 - [Die Programmiersprache Go](http://fuz.su/~fuz/talks/go/go.pdf)
   (Vortrag am Linuxtag 2013)
+
+Videos
+------
+
+- [Golang Tutorial - Einführung und Installation](https://www.youtube.com/watch?v=V02OnQmQEks)
+- [Einführung in Go — ein Gopher im Netz](https://jaxenter.de/go-einfuehrung-video-jax-86687)
+  von der Konferenz JAX 2019.
+- [Go als Programmiersprache für Backend und Frontend: Interview mit Frank Müller](https://www.youtube.com/watch?v=LGqlkqqsJO0)
+- [Die Progammiersprache Go](https://media.ccc.de/v/fsacgn.2019.11.go), Vortrag am Freier-Software-Abend Köln 2019
+- [Einführung in Go](https://media.ccc.de/v/camp19-85-einfhrung-in-go), CCC Technik Camp 2019
+- [Go für Programmierer](https://www.youtube.com/watch?v=Bq9zubsyPSg) von der GPN 18
+- [Von Taschenratten und Typen: Die Programmiersprache Go ](https://media.ccc.de/v/cccac-taschenratten),
+  CCC Aachen, 2016
+- [Dev + Ops = Go: Interview mit Christoph Petrausch](https://www.youtube.com/watch?v=zZSiEqh-0zI)
+- Video [Golang rockt!](https://av.tib.eu/media/32428) (Vortrag auf der
+  FrOSCon 2016)
+- Playlist: [Golang Tutorial Deutsch](https://www.youtube.com/watch?v=9GAYj92SqOc&list=PLStQc0GqppuXxopO-pCAJWyqP7a5_IwSg)
 
 Wissenschaftliche Arbeiten und Lehre
 ------------------------------------
