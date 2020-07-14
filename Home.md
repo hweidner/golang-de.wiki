@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+14.07.2020 - Die angekündigten neuen Releases
+[Go 1.14.5 und 1.13.13](https://groups.google.com/forum/#!topic/golang-announce/XZNfaiwgt2w)
+sind heute erschienen. Sie beheben eine Race Condition im HTTP Server sowie ein
+Zertifikatsproblem unter Windows.
+
 10.07.2020 - Mit [Go+](https://github.com/goplus/gop) gibt es eine von Go abgeleitete Sprache,
 die sich an den Bedürfnissen von Data Science orientiert. Die Sprache bietet eine vereinfachte
 Syntax für Zuweisungen, die aus Python bekannten List Comprehensions, Rationale Zahlen und
@@ -39,13 +44,6 @@ bei der Popularität hinter den Platzhirschen Javascript, Python und Java. Ander
 moderne Sprachen in den Top-20 sind Swift (14), Dart (16), Rust (17) und
 Kotlin (18). Julia folgt erst auf Platz 42. Die Datengrundlage sind Contributions
 und andere Aktivitäten auf GitHub.
-
-16.06.2020 - Generics gehören zu den Dingen, die Entwickler an Go am meisten vermissen.
-Nach verschiedenen Ansätzen liegt jetzt ein
-[neuer, vereinfachter Design Draft](https://blog.golang.org/generics-next-step) vor. Damit
-verbunden ist eine [Generics-Version des Go-Playground](https://go2goplay.golang.org/),
-wo jeder generischen Code ausprobieren kann. Auch der Quelltext von Go enthält diese
-Erweiterung in einem separaten Branch.
 
 [Alle Nachrichten](News)
 

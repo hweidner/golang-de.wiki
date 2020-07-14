@@ -2,6 +2,10 @@
 
 ## 2020
 
+* 14.07.2020 - Die angekündigten neuen Releases
+  [Go 1.14.5 und 1.13.13](https://groups.google.com/forum/#!topic/golang-announce/XZNfaiwgt2w)
+  sind heute erschienen. Sie beheben eine Race Condition im HTTP Server sowie ein
+  Zertifikatsproblem unter Windows.
 * 10.07.2020 - Mit [Go+](https://github.com/goplus/gop) gibt es eine von Go abgeleitete Sprache,
   die sich an den Bedürfnissen von Data Science orientiert. Die Sprache bietet eine vereinfachte
   Syntax für Zuweisungen, die aus Python bekannten List Comprehensions, Rationale Zahlen und
