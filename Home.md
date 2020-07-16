@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+17.07.2020 - In einem [Benchmark von gRPC
+Bibliotheken](https://medium.com/@Rustling_gopher/benchmarking-grpc-in-rust-go-184545e7688a)
+liegt Go bei Durchsatz und Latenzen deutlich vor Rust und Node.js.
+
 16.07.2020 - Eine Präsentation gibt Tipps und Erfahrungswerte zur
 [Strukturierung von Go-Projekten](https://bencane.com/stories/2020/07/06/how-i-structure-go-packages/).
 
@@ -31,11 +35,6 @@ Zertifikatsproblem unter Windows.
 die sich an den Bedürfnissen von Data Science orientiert. Die Sprache bietet eine vereinfachte
 Syntax für Zuweisungen, die aus Python bekannten List Comprehensions, Rationale Zahlen und
 vieles mehr.
-
-09.07.2020 - Das Go-Team hat die
-[Veröffentlichung von Go 1.14.5 und 1.13.13](https://groups.google.com/forum/#!topic/golang-announce/f2c5bqrGH_g)
-am kommenden Dienstag angekündigt. Die Releases sollen mehrere bisher nicht näher genannte
-Sicherheitsprobleme beheben.
 
 09.07.2020 - In der aktuellen Ausgabe des [TIOBE-Index](https://tiobe.com/tiobe-index/)
 ist Go auf den 12. Platz geklettert. Andere moderne Programmiersprachen in dem 50 Einträge

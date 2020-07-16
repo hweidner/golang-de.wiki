@@ -2,6 +2,9 @@
 
 ## 2020
 
+* 17.07.2020 - In einem [Benchmark von gRPC
+  Bibliotheken](https://medium.com/@Rustling_gopher/benchmarking-grpc-in-rust-go-184545e7688a)
+  liegt Go bei Durchsatz und Latenzen deutlich vor Rust und Node.js.
 * 16.07.2020 - Eine Präsentation gibt Tipps und Erfahrungswerte zur
   [Strukturierung von Go-Projekten](https://bencane.com/stories/2020/07/06/how-i-structure-go-packages/).
 * 14.07.2020 - Die angekündigten neuen Releases
