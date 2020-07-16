@@ -30,7 +30,8 @@ Allgemeines
   Exercise](https://medium.com/@alistairisrael/dockerizing-java-ruby-go-elixir-and-crystal-a-comparative-exercise-part-1-4a077ba71e99)
   vergleicht Go, Java, Ruby, Elixir und Crystal bei der Dockerisierung einfacher Anwendungen.
 - [Server-side I/O Performance: Node vs. PHP vs. Java vs. Go](https://www.toptal.com/back-end/server-side-io-performance-node-php-java-go)
-- [A comparison of three programming languages for a full-fledged next-generation sequencing tool](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-2903-5)
+- [A comparison of three programming languages for a full-fledged next-generation sequencing
+  tool](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-2903-5)
   vergleicht Laufzeitverhalten und Speicherverbrauch einer Bio-Informatik-Anwendung zwischen
   C++17, Java und Go.
 
@@ -96,7 +97,8 @@ C++
 - [Quapona Technologies Explores Go
   (Part 1)](http://www.quapona.com/en/news-publications/tech-blog/166-quapona-technologies-explores-go-part-1)
   -- eine Artikelserie über den Wechsel von C++ zu Go im Umfeld von Embedded Systems.
-- [A C++ developer looks at Go](https://www.murrayc.com/permalink/2017/06/26/a-c-developer-looks-at-go-the-programming-language-part-1-simple-features/)
+- [A C++ developer looks at
+  Go](https://www.murrayc.com/permalink/2017/06/26/a-c-developer-looks-at-go-the-programming-language-part-1-simple-features/)
   (dreiteilige Artikelserie).
 - [Migrating Passenger from C++ to Go?](https://blog.phusion.nl/2018/09/18/migrating-passenger-from-cxx-to-go/)
   über die potenzielle Migration des bekannten Ruby Application Servers.
@@ -107,7 +109,8 @@ C#
 - [Go vs. C#](https://medium.com/@alexyakunin/go-vs-c-part-1-goroutines-vs-async-await-ac909c651c11)
   ist eine mehrteilige Artikelserie. In Teil 1 geht um Nebenläufigkeit, in
   Teil 2 um Garbage Collection.
-- [Lessons Learned after 1 year of programming in Go as a C# developer](https://pajak.home.blog/2020/02/28/lessons-learned-after-1-year-of-programming-in-go-as-a-c-developer/)
+- [Lessons Learned after 1 year of programming in Go as a C#
+  developer](https://pajak.home.blog/2020/02/28/lessons-learned-after-1-year-of-programming-in-go-as-a-c-developer/)
 
 Clojure
 -------
@@ -272,13 +275,15 @@ Python
   über die Umstellung innerhalb der Khan Academy von einem Monolithen zu
   Microservices und von Python 2 zu Go.
 - [Why is Golang better than Python for Web Development?](https://www.brsoftech.com/blog/golang-better-than-python-for-web-development/)
-- [Why we’re writing machine learning infrastructure in Go, not Python](https://towardsdatascience.com/why-were-writing-machine-learning-infrastructure-in-go-not-python-38d6a37e2d76)
+- [Why we’re writing machine learning infrastructure in Go, not
+  Python](https://towardsdatascience.com/why-were-writing-machine-learning-infrastructure-in-go-not-python-38d6a37e2d76)
 - [Notes on the Go translation of Reposurgeon](https://gitlab.com/esr/reposurgeon/blob/master/GoNotes.adoc)
   über die Reimplementierung eines Versionsverwaltungs-Tools von Python nach Go.
 - [Nine reasons to switch from Python to Go](https://medium.com/datadriveninvestor/nine-reasons-to-switch-from-python-to-go-f1b0cd746974)
 - [One in two Pythonistas should learn Golang now](https://towardsdatascience.com/one-in-two-pythonistas-should-learn-golang-now-ba8dacaf06e8)
-- [Python and Go: Part I: gRPC](https://www.ardanlabs.com/blog/2020/06/python-go-grpc.html),
-  [Part II: Extending Python With Go](Extending Python With Go)
+- Python and Go:
+  [Part I: gRPC](https://www.ardanlabs.com/blog/2020/06/python-go-grpc.html),
+  [Part II: Extending Python With Go](https://www.ardanlabs.com/blog/2020/07/extending-python-with-go.html)
 
 Ruby
 ----
