@@ -2,6 +2,8 @@
 
 ## 2020
 
+* 16.07.2020 - Eine Präsentation gibt Tipps und Erfahrungswerte zur
+  [Strukturierung von Go-Projekten](https://bencane.com/stories/2020/07/06/how-i-structure-go-packages/).
 * 14.07.2020 - Die angekündigten neuen Releases
   [Go 1.14.5 und 1.13.13](https://groups.google.com/forum/#!topic/golang-announce/XZNfaiwgt2w)
   sind heute erschienen. Sie beheben eine Race Condition im HTTP Server sowie ein

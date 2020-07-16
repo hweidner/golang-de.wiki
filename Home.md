@@ -19,6 +19,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+16.07.2020 - Eine Präsentation gibt Tipps und Erfahrungswerte zur
+[Strukturierung von Go-Projekten](https://bencane.com/stories/2020/07/06/how-i-structure-go-packages/).
+
 14.07.2020 - Die angekündigten neuen Releases
 [Go 1.14.5 und 1.13.13](https://groups.google.com/forum/#!topic/golang-announce/XZNfaiwgt2w)
 sind heute erschienen. Sie beheben eine Race Condition im HTTP Server sowie ein
@@ -37,13 +40,6 @@ Sicherheitsprobleme beheben.
 09.07.2020 - In der aktuellen Ausgabe des [TIOBE-Index](https://tiobe.com/tiobe-index/)
 ist Go auf den 12. Platz geklettert. Andere moderne Programmiersprachen in dem 50 Einträge
 umfassenden Ranking sind Swift (10), Rust (18), Dart (25), D (26), Kotlin (27) und Julia (36).
-
-05.07.2020 - Die Programmsprachen-Statistikseite
-[Languish](https://tjpalmer.github.io/languish/) führt aktuell Go auf Platz vier
-bei der Popularität hinter den Platzhirschen Javascript, Python und Java. Andere
-moderne Sprachen in den Top-20 sind Swift (14), Dart (16), Rust (17) und
-Kotlin (18). Julia folgt erst auf Platz 42. Die Datengrundlage sind Contributions
-und andere Aktivitäten auf GitHub.
 
 [Alle Nachrichten](News)
 
