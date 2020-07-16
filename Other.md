@@ -8,340 +8,339 @@ englisch).
 Allgemeines
 -----------
 
--   [Benchmark Game](https://benchmarksgame-team.pages.debian.net/benchmarksgame/)
-    vergleicht Codegröße, Speicherverbrauch und Geschwindigkeit diverser
-    Programmiersprachen anhand einem Dutzend ausgewählter Benchmarks.
--   [From X to Go](https://github.com/golang/go/wiki/FromXToGo) aus dem
-    offiziellen Go Wiki enthält Erfahrungsberichte bei der Migration von
-    anderen Programmiersprachen nach Go.
--   [Loop Recognition in
-    C++/Java/Go/Scala](https://days2011.scala-lang.org/sites/days2011/files/ws3-1-Hundt.pdf),
-    ein Benchmark eines Graphen-Algorithmus mit C, Java, Scala und Go
-    ([Sourcecode](https://github.com/hundt98847/multi-language-bench)).
--   Russ Cox vom Go Projekt beschreibt in [Profiling Go
-    Programs](http://blog.golang.org/profiling-go-programs), wie man das
-    Programm mittels des Profiles aus der Go Toolchain analysiert,
-    optimiert und dadurch nahezu die Performance des C++
-    Gegenstücks erreicht.
--   [Comparing compilation time of random code in C++, D, Go, Pascal and Rust](http://imgur.com/a/jQUav)
-    vergleicht die Compilierzeiten synthetisch generierter Funktionen von Visual C++, Rust, D, GNU Pascal
-    und Go unter Windows.
--   [Dockerizing Java, Ruby, Go, Elixir, and Crystal: A Comparative
-    Exercise](https://medium.com/@alistairisrael/dockerizing-java-ruby-go-elixir-and-crystal-a-comparative-exercise-part-1-4a077ba71e99)
-    vergleicht Go, Java, Ruby, Elixir und Crystal bei der Dockerisierung einfacher Anwendungen.
--   [Server-side I/O Performance: Node vs. PHP vs. Java vs. Go](https://www.toptal.com/back-end/server-side-io-performance-node-php-java-go)
--   [A comparison of three programming languages for a full-fledged next-generation sequencing tool](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-2903-5)
-    vergleicht Laufzeitverhalten und Speicherverbrauch einer Bio-Informatik-Anwendung zwischen
-    C++17, Java und Go.
+- [Benchmark Game](https://benchmarksgame-team.pages.debian.net/benchmarksgame/)
+  vergleicht Codegröße, Speicherverbrauch und Geschwindigkeit diverser
+  Programmiersprachen anhand einem Dutzend ausgewählter Benchmarks.
+- [From X to Go](https://github.com/golang/go/wiki/FromXToGo) aus dem
+  offiziellen Go Wiki enthält Erfahrungsberichte bei der Migration von
+  anderen Programmiersprachen nach Go.
+- [Loop Recognition in
+  C++/Java/Go/Scala](https://days2011.scala-lang.org/sites/days2011/files/ws3-1-Hundt.pdf),
+  ein Benchmark eines Graphen-Algorithmus mit C, Java, Scala und Go
+  ([Sourcecode](https://github.com/hundt98847/multi-language-bench)).
+- Russ Cox vom Go Projekt beschreibt in [Profiling Go
+  Programs](http://blog.golang.org/profiling-go-programs), wie man das
+  Programm mittels des Profiles aus der Go Toolchain analysiert,
+  optimiert und dadurch nahezu die Performance des C++
+  Gegenstücks erreicht.
+- [Comparing compilation time of random code in C++, D, Go, Pascal and Rust](http://imgur.com/a/jQUav)
+  vergleicht die Compilierzeiten synthetisch generierter Funktionen von Visual C++, Rust, D, GNU Pascal
+  und Go unter Windows.
+- [Dockerizing Java, Ruby, Go, Elixir, and Crystal: A Comparative
+  Exercise](https://medium.com/@alistairisrael/dockerizing-java-ruby-go-elixir-and-crystal-a-comparative-exercise-part-1-4a077ba71e99)
+  vergleicht Go, Java, Ruby, Elixir und Crystal bei der Dockerisierung einfacher Anwendungen.
+- [Server-side I/O Performance: Node vs. PHP vs. Java vs. Go](https://www.toptal.com/back-end/server-side-io-performance-node-php-java-go)
+- [A comparison of three programming languages for a full-fledged next-generation sequencing tool](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-2903-5)
+  vergleicht Laufzeitverhalten und Speicherverbrauch einer Bio-Informatik-Anwendung zwischen
+  C++17, Java und Go.
 
 Algol
 -----
 
--   [On Go](http://cowlark.com/2009-11-15-go/) beschreibt Go in Form
-    eines Vergleichs mit einer Sprache names “Brand X”; gemeint ist
-    ALGOL-68.
+- [On Go](http://cowlark.com/2009-11-15-go/) beschreibt Go in Form
+  eines Vergleichs mit einer Sprache names “Brand X”; gemeint ist
+  ALGOL-68.
 
 Assembler
 ---------
 
--   [A Quick Guide to Go’s Assembler](http://tip.golang.org/doc/asm)
-    behandelt die Einbindung von Assemblercode in Go.
--   [A Foray Into Go Assembly Programming](https://blog.sgmansfield.com/2017/04/a-foray-into-go-assembly-programming/)
-    über Assembler in Go-Programmen
+- [A Quick Guide to Go’s Assembler](http://tip.golang.org/doc/asm)
+  behandelt die Einbindung von Assemblercode in Go.
+- [A Foray Into Go Assembly Programming](https://blog.sgmansfield.com/2017/04/a-foray-into-go-assembly-programming/)
+  über Assembler in Go-Programmen
 
 AWK
 ---
 
--   [GoAWK](https://github.com/benhoyt/goawk) ist ein in Go geschriebener
-    AWK Interpreter
+- [GoAWK](https://github.com/benhoyt/goawk) ist ein in Go geschriebener
+  AWK Interpreter
 
 C
 ---
 
--   [Demonstrating Go’s Easy C
-    Interop](http://dennisforbes.ca/index.php/2013/07/31/demonstrating-gos-easy-c-interop/)
--   [How to include C code in your Go
-    package](http://dave.cheney.net/2013/09/07/how-to-include-c-code-in-your-go-package)
--   [Cross compiling Go and hidden uses of
-    CGO](http://dominik.honnef.co/posts/2013/12/cross_compiling_go_and_hidden_uses_of_cgo/)
--   [Learning Go from the perspective of a C
-    developer](http://senko.silvrback.com/learning-go)
--   [Go vs. C: A Language Comparison of Concurrent Programming
-    Features](http://dead10ck.github.io/2014/12/15/go-vs-c.html)
--   [C, Go - a side by side reference sheet](http://hyperpolyglot.org/c) stellt die Syntax von
-    C und Go tabellarisch nebeneinander dar.
+- [Demonstrating Go’s Easy C
+  Interop](http://dennisforbes.ca/index.php/2013/07/31/demonstrating-gos-easy-c-interop/)
+- [How to include C code in your Go
+  package](http://dave.cheney.net/2013/09/07/how-to-include-c-code-in-your-go-package)
+- [Cross compiling Go and hidden uses of
+  CGO](http://dominik.honnef.co/posts/2013/12/cross_compiling_go_and_hidden_uses_of_cgo/)
+- [Learning Go from the perspective of a C
+  developer](http://senko.silvrback.com/learning-go)
+- [Go vs. C: A Language Comparison of Concurrent Programming
+  Features](http://dead10ck.github.io/2014/12/15/go-vs-c.html)
+- [C, Go - a side by side reference sheet](http://hyperpolyglot.org/c) stellt die Syntax von
+  C und Go tabellarisch nebeneinander dar.
 
 C++
 ---
 
--   [Rewriting a Large Production System in
-    Go](http://matt-welsh.blogspot.de/2013/08/rewriting-large-production-system-in-go.html)
-    über die Neuimplementierung einer großen, in C++ geschriebenen
-    produktiven Anwendung bei Google.
--   Vortrag: [dl.google.com: Powered by
-    Go](http://talks.golang.org/2013/oscon-dl.slide#1) über die
-    Migration von Googles Download-Site von C++ nach Go.
--   [Less is exponentially
-    more](http://commandcenter.blogspot.de/2012/06/less-is-exponentially-more.html?m=1) -
-    Manuskript zu einem Vortrag über die Motivation, von C++ zu Go
-    zu wechseln.
--   [C++ and Go](http://ttmmhe.blogspot.co.uk/2014/02/c-and-go.html)
-    über die Einbindung von C++ Funktionen in Go Programme mit Swig.
--   [Go language from Google, a Ford T with a Ferrari
-    engine](http://www.scriptol.com/programming/go.php) vergleicht die
-    Syntax und die Möglichkeiten von Go mit C++ und anderen Sprachen.
--   [Fulfilling a Pikedream: the ups of downs of porting 50k lines of
-    C++ to
-    Go](https://togototo.wordpress.com/2015/03/07/fulfilling-a-pikedream-the-ups-of-downs-of-porting-50k-lines-of-c-to-go/).
--   [Quapona Technologies Explores Go
-    (Part 1)](http://www.quapona.com/en/news-publications/tech-blog/166-quapona-technologies-explores-go-part-1)
-    -- eine Artikelserie über den Wechsel von C++ zu Go im Umfeld von Embedded Systems.
--   [A C++ developer looks at Go](https://www.murrayc.com/permalink/2017/06/26/a-c-developer-looks-at-go-the-programming-language-part-1-simple-features/)
-    (dreiteilige Artikelserie).
--   [Migrating Passenger from C++ to Go?](https://blog.phusion.nl/2018/09/18/migrating-passenger-from-cxx-to-go/)
-    über die potenzielle Migration des bekannten Ruby Application Servers.
+- [Rewriting a Large Production System in
+  Go](http://matt-welsh.blogspot.de/2013/08/rewriting-large-production-system-in-go.html)
+  über die Neuimplementierung einer großen, in C++ geschriebenen
+  produktiven Anwendung bei Google.
+- Vortrag: [dl.google.com: Powered by
+  Go](http://talks.golang.org/2013/oscon-dl.slide#1) über die
+  Migration von Googles Download-Site von C++ nach Go.
+- [Less is exponentially
+  more](http://commandcenter.blogspot.de/2012/06/less-is-exponentially-more.html?m=1) -
+  Manuskript zu einem Vortrag über die Motivation, von C++ zu Go
+  zu wechseln.
+- [C++ and Go](http://ttmmhe.blogspot.co.uk/2014/02/c-and-go.html)
+  über die Einbindung von C++ Funktionen in Go Programme mit Swig.
+- [Go language from Google, a Ford T with a Ferrari
+  engine](http://www.scriptol.com/programming/go.php) vergleicht die
+  Syntax und die Möglichkeiten von Go mit C++ und anderen Sprachen.
+- [Fulfilling a Pikedream: the ups of downs of porting 50k lines of
+  C++ to
+  Go](https://togototo.wordpress.com/2015/03/07/fulfilling-a-pikedream-the-ups-of-downs-of-porting-50k-lines-of-c-to-go/).
+- [Quapona Technologies Explores Go
+  (Part 1)](http://www.quapona.com/en/news-publications/tech-blog/166-quapona-technologies-explores-go-part-1)
+  -- eine Artikelserie über den Wechsel von C++ zu Go im Umfeld von Embedded Systems.
+- [A C++ developer looks at Go](https://www.murrayc.com/permalink/2017/06/26/a-c-developer-looks-at-go-the-programming-language-part-1-simple-features/)
+  (dreiteilige Artikelserie).
+- [Migrating Passenger from C++ to Go?](https://blog.phusion.nl/2018/09/18/migrating-passenger-from-cxx-to-go/)
+  über die potenzielle Migration des bekannten Ruby Application Servers.
 
 C#
 ---
 
--   [Go vs. C#](https://medium.com/@alexyakunin/go-vs-c-part-1-goroutines-vs-async-await-ac909c651c11)
-    ist eine mehrteilige Artikelserie. In Teil 1 geht um Nebenläufigkeit, in
-    Teil 2 um Garbage Collection.
--   [Lessons Learned after 1 year of programming in Go as a C# developer](https://pajak.home.blog/2020/02/28/lessons-learned-after-1-year-of-programming-in-go-as-a-c-developer/)
+- [Go vs. C#](https://medium.com/@alexyakunin/go-vs-c-part-1-goroutines-vs-async-await-ac909c651c11)
+  ist eine mehrteilige Artikelserie. In Teil 1 geht um Nebenläufigkeit, in
+  Teil 2 um Garbage Collection.
+- [Lessons Learned after 1 year of programming in Go as a C# developer](https://pajak.home.blog/2020/02/28/lessons-learned-after-1-year-of-programming-in-go-as-a-c-developer/)
 
 Clojure
 -------
 
--   [Processing data with Clojure and Go](https://cjohansen.no/processing-data-with-clojure-and-golang/)
--   [Rewriting an API Gateway Service from Clojure to Golang: AppsFlyer Experience
-    Report](https://www.infoq.com/articles/api-gateway-clojure-golang)
+- [Processing data with Clojure and Go](https://cjohansen.no/processing-data-with-clojure-and-golang/)
+- [Rewriting an API Gateway Service from Clojure to Golang: AppsFlyer Experience
+  Report](https://www.infoq.com/articles/api-gateway-clojure-golang)
 
 ColdFusion
 ----------
 
--   [Our Future Stack, or why we love Knockout, Coffeescript, Redis and
-    Go](http://engineroom.teamwork.com/our-future-stack-or-why-we-love-knockout-coffeescript-redis-and-go/)
-    über den Wechsel von ColdFusion zu Go bei
-    [Teamwork](http://www.teamwork.com/).
+- [Our Future Stack, or why we love Knockout, Coffeescript, Redis and
+  Go](http://engineroom.teamwork.com/our-future-stack-or-why-we-love-knockout-coffeescript-redis-and-go/)
+  über den Wechsel von ColdFusion zu Go bei
+  [Teamwork](http://www.teamwork.com/).
 
 Elixir
 ------
 
--    [Comparing Elixir and Go](https://blog.codeship.com/comparing-elixir-go/)
+-  [Comparing Elixir and Go](https://blog.codeship.com/comparing-elixir-go/)
 
 Java
 ----
 
--   [Go for Java Programmers](http://steveperkins.net/go-for-java-programmers/),
-    eine Artikelserie in Arbeit.
--   [Go vs Java: Decoding Billions of Integers Per Second](http://zhen.org/blog/go-vs-java-decoding-billions-of-integers-per-second/)
-    ist ein älterer Artikel aus der Zeit von Go 1.1. Die Zahlen sind nicht mehr gültig, die Methoden der Optimierung aber schon.
--   [Comparing early days of Go and Java](https://medium.freecodecamp.com/comparing-early-days-of-go-and-java-db8163bc6798)
--   [GoJava - Java bindings for Go packages](https://github.com/sridharv/gojava)
--   [A little golang way](https://www.aerofs.com/blog/a-little-golang-way-md/) über den Wechsel von Java zu Go
-    und die damit erzielten Einsparungen an Memory und Codegröße bei AeroFS.
--   [Go für Java-Entwickler](https://jaxenter.de/google-go-golang-java-55356)
-    erklärt die Gemeinsamkeiten und Unterschiede.
+- [Go for Java Programmers](http://steveperkins.net/go-for-java-programmers/),
+  eine Artikelserie in Arbeit.
+- [Go vs Java: Decoding Billions of Integers Per Second](http://zhen.org/blog/go-vs-java-decoding-billions-of-integers-per-second/)
+  ist ein älterer Artikel aus der Zeit von Go 1.1. Die Zahlen sind nicht mehr gültig, die Methoden der Optimierung aber schon.
+- [Comparing early days of Go and Java](https://medium.freecodecamp.com/comparing-early-days-of-go-and-java-db8163bc6798)
+- [GoJava - Java bindings for Go packages](https://github.com/sridharv/gojava)
+- [A little golang way](https://www.aerofs.com/blog/a-little-golang-way-md/) über den Wechsel von Java zu Go
+  und die damit erzielten Einsparungen an Memory und Codegröße bei AeroFS.
+- [Go für Java-Entwickler](https://jaxenter.de/google-go-golang-java-55356)
+  erklärt die Gemeinsamkeiten und Unterschiede.
 
 Javascript
 ----------
 
--   [From Node.js To Go, Why One Startup Made The
-    Switch](http://thenewstack.io/from-node-js-to-go-why-one-startup-made-the-switch/)
-    über einen Wechsel von Javascript zu Go, hauptsächlich wegen
-    Problemen bei der Skalierbarkeit, hohen Latenzen und
-    mühsamer Administration.
--   [Farewell
-    Node.js](https://medium.com/code-adventures/farewell-node-js-4ba9e7f3e52b)
-    und Follow-Up [The March Towards
-    Go](http://zef.me/6191/the-march-towards-go).
--   [GopherJS lets you run your Go code in the
-    browser](http://thechangelog.com/gopherjs-lets-run-go-code-browser/)
-    über [GopherJS](https://github.com/gopherjs/gopherjs),
-    einem Go-nach-Javascript-Compiler.
--   [Two Go Developers Who Switched from JavaScript and
-    Ruby](http://thenewstack.io/two-go-developers-switched-javascript-ruby/).
--   [How We Built Uber Engineering’s Highest Query per Second Service Using Go](https://eng.uber.com/go-geofence/)
-    über den Einsatz von Go in einem Geo-Informationssystem, das bisher node.js-zentriert war.
--   [Making the Switch from Node.js to Golang](https://medium.com/@theflapjack103/the-way-of-the-gopher-6693db15ae1f)
--   [Moving from NodeJS to Go](https://codequs.com/p/HkeglCh_X/moving-from-nodejs-to-go)
-    mit Codebeispielen im Vergleich.
--   [Switching from JavaScript to Golang](https://dev.to/bjhaid_93/switching-from-javascript-to-golang-15km)
--   From Javascript to Go [Part 1](https://dev.to/kaleman15/from-javascript-to-go-50ef),
-    [Part 2](https://dev.to/kaleman15/from-javascript-to-go-ii-4cmo)
+- [From Node.js To Go, Why One Startup Made The
+  Switch](http://thenewstack.io/from-node-js-to-go-why-one-startup-made-the-switch/)
+  über einen Wechsel von Javascript zu Go, hauptsächlich wegen
+  Problemen bei der Skalierbarkeit, hohen Latenzen und
+  mühsamer Administration.
+- [Farewell
+  Node.js](https://medium.com/code-adventures/farewell-node-js-4ba9e7f3e52b)
+  und Follow-Up [The March Towards
+  Go](http://zef.me/6191/the-march-towards-go).
+- [GopherJS lets you run your Go code in the
+  browser](http://thechangelog.com/gopherjs-lets-run-go-code-browser/)
+  über [GopherJS](https://github.com/gopherjs/gopherjs),
+  einem Go-nach-Javascript-Compiler.
+- [Two Go Developers Who Switched from JavaScript and
+  Ruby](http://thenewstack.io/two-go-developers-switched-javascript-ruby/).
+- [How We Built Uber Engineering’s Highest Query per Second Service Using Go](https://eng.uber.com/go-geofence/)
+  über den Einsatz von Go in einem Geo-Informationssystem, das bisher node.js-zentriert war.
+- [Making the Switch from Node.js to Golang](https://medium.com/@theflapjack103/the-way-of-the-gopher-6693db15ae1f)
+- [Moving from NodeJS to Go](https://codequs.com/p/HkeglCh_X/moving-from-nodejs-to-go)
+  mit Codebeispielen im Vergleich.
+- [Switching from JavaScript to Golang](https://dev.to/bjhaid_93/switching-from-javascript-to-golang-15km)
+- From Javascript to Go [Part 1](https://dev.to/kaleman15/from-javascript-to-go-50ef),
+  [Part 2](https://dev.to/kaleman15/from-javascript-to-go-ii-4cmo)
 
 Kotlin
 ------
 
--   [Blazing Fast Microservice with Go and Lambda - From Kotlin to Go: rewriting a
-    micro-service](https://blog.travelex.io/blazing-fast-microservice-with-go-and-lambda-d30d95290f28) -
-    Go verkürzt die Laufzeit und den Speicherbedarf und spart damit in AWS
-    Lambda bares Geld.
--   [Programmiersprachen für Cloud-native Anwendungen:
-    Golang und Kotlin im Vergleich](https://www.dev-insider.de/golang-und-kotlin-im-vergleich-a-929695/)
-    (anderer Link mit selbem Text:
-    [Golang und Kotlin im Vergleich](https://www.embedded-software-engineering.de/golang-und-kotlin-im-vergleich-a-934642/))
+- [Blazing Fast Microservice with Go and Lambda - From Kotlin to Go: rewriting a
+  micro-service](https://blog.travelex.io/blazing-fast-microservice-with-go-and-lambda-d30d95290f28) -
+  Go verkürzt die Laufzeit und den Speicherbedarf und spart damit in AWS
+  Lambda bares Geld.
+- [Programmiersprachen für Cloud-native Anwendungen:
+  Golang und Kotlin im Vergleich](https://www.dev-insider.de/golang-und-kotlin-im-vergleich-a-929695/)
+  (anderer Link mit selbem Text:
+  [Golang und Kotlin im Vergleich](https://www.embedded-software-engineering.de/golang-und-kotlin-im-vergleich-a-934642/))
 
 Lua
 ---
 
--   [Implementing Lua Coroutines in
-    Go](http://0value.com/implementing-lua-coroutines-in-Go)
--   [go-lua](https://github.com/Shopify/go-lua) ist ein LUA Interpreter in Go.
+- [Implementing Lua Coroutines in
+  Go](http://0value.com/implementing-lua-coroutines-in-Go)
+- [go-lua](https://github.com/Shopify/go-lua) ist ein LUA Interpreter in Go.
 
 Perl
 ----
 
--   [DNS Servers in
-    Go](http://news.ntppool.org/2012/10/new-dns-server.html) über die
-    Reimplementierung der in Perl geschriebenen DNS Server aus dem
-    NTP Pool Projekt in Go.
--   Blog [High Order Go](http://higherordergo.blogspot.de/) über die
-    Implementierung von Methoden zur funktionalen Programmierung aus dem
-    Buch [High Order Perl](http://hop.perl.plover.com/) in Go
--   Artikelserie: Scaling Data Ingestion Systems: From Perl to Go -
-    [Teil
-    1](http://devblog.mediamath.com/scaling-data-ingestion-systems-from-perl-to-go-part-1),
-    [Teil
-    2](http://devblog.mediamath.com/scaling-data-ingestion-systems-from-perl-to-go-part-2)
--   [Calling Go Code from Perl](http://perladvent.org/2019/2019-12-04.html)
-    aus dem Perl-Adventskalender 2019.
+- [DNS Servers in
+  Go](http://news.ntppool.org/2012/10/new-dns-server.html) über die
+  Reimplementierung der in Perl geschriebenen DNS Server aus dem
+  NTP Pool Projekt in Go.
+- Blog [High Order Go](http://higherordergo.blogspot.de/) über die
+  Implementierung von Methoden zur funktionalen Programmierung aus dem
+  Buch [High Order Perl](http://hop.perl.plover.com/) in Go
+- Artikelserie: Scaling Data Ingestion Systems: From Perl to Go -
+  [Teil
+  1](http://devblog.mediamath.com/scaling-data-ingestion-systems-from-perl-to-go-part-1),
+  [Teil
+  2](http://devblog.mediamath.com/scaling-data-ingestion-systems-from-perl-to-go-part-2)
+- [Calling Go Code from Perl](http://perladvent.org/2019/2019-12-04.html)
+  aus dem Perl-Adventskalender 2019.
 
 PHP
 ---
 
--   [Moving from PHP to Go](https://dannyvankooten.com/laravel-to-golang/)
--   [PHP-devs anonymous](https://eliasvo.wordpress.com/2017/11/27/php-devs-anonymous/)
-    über den Wechsel von PHP zu Go.
--   [PHP-Golang: A Comparison](https://qwentic.com/blog/php-golang-a-comparison/)
--   [Goro](https://github.com/MagicalTux/goro), ein PHP-Interpreter in Go.
+- [Moving from PHP to Go](https://dannyvankooten.com/laravel-to-golang/)
+- [PHP-devs anonymous](https://eliasvo.wordpress.com/2017/11/27/php-devs-anonymous/)
+  über den Wechsel von PHP zu Go.
+- [PHP-Golang: A Comparison](https://qwentic.com/blog/php-golang-a-comparison/)
+- [Goro](https://github.com/MagicalTux/goro), ein PHP-Interpreter in Go.
 
 Prolog
 ------
 
--   Paket [golog](https://github.com/mndrix/golog), eine Prolog
-    Engine in Go
--   Paket [ut](https://github.com/kuba--/ut) - ein Unifikationsalgorithmus,
-    wie er in der logischen Programmierung verwendet wird, in Go.
+- Paket [golog](https://github.com/mndrix/golog), eine Prolog
+  Engine in Go
+- Paket [ut](https://github.com/kuba--/ut) - ein Unifikationsalgorithmus,
+  wie er in der logischen Programmierung verwendet wird, in Go.
 
 Python
 ------
 
--   [From Python to Go: migrating our entire API](https://www.repustate.com/blog/migrating-entire-api-go-python/)
-    beschreibt die Motivation und Erfahrungen aus einer Migration einer
-    in Python geschriebenen Anwendung der Computerlinguistik nach Go.
--   Vortrag: [Go for
-    Pythonistas](http://talks.golang.org/2013/go4python.slide#1) über
-    den Umstieg von Python zu Go.
--   [Rewriting a Blog in Go](http://de.slideshare.net/hermanschaaf/i-rewrote-my-blog-in-go-25274956)
-    über die Portierung einer selbst geschriebenen Blog-Software von
-    Python+Django nach Go+Revel.
--   [Moving to Go - A Pragmatic Guide](http://blog.gopheracademy.com/moving-to-go)
-    (von Python+Django).
--   [It’s still about realtime, but Go demolished
-    Python](http://highscalability.com/blog/2014/5/7/update-on-disqus-its-still-about-realtime-but-go-demolishes.html)
-    über den Wechsel von Python zu Go beim Kommentar-Dienst Disqus.
--   [Go Space
-    Monkey](https://www.spacemonkey.com/blog/posts/go-space-monkey) über
-    die Migration des gleichnamigen Dienstes von Python nach Go und [Go
-    Open Source](https://www.spacemonkey.com/blog/posts/go-open-source)
-    über die in diesem Kontext portierten und als Open Source
-    freigegebenen Bibliotheken.
--   [PythonJS](http://pythonjs.blogspot.com.es/2014/09/python-to-go.html)
-    ist ein Python-to-Go Übersetzer.
--   [Benchmarking Go and Python](http://weberc2.bitbucket.org/posts/benchmarking-go-and-python.html).
--   [Why I started to use Golang more than Python or Ruby? ](https://www.whitesmith.co/blog/why-i-started-to-use-golang-more-than-python-or-ruby/)
--   [Grumpy](https://github.com/google/grumpy) ist ein Python-2.7-to-Go Übersetzer, der von Google für
-    interne Optimierungen an Youtube entwickelt wurde. Der Fokus liegt auf Nebenläufigkeit und Skalierbarkeit.
-    Die Hintergründe erläutert der Blogartikel
-    [Go running Python](https://opensource.googleblog.com/2017/01/grumpy-go-running-python.html).
--   [See Python, See Python Go, Go Python Go](https://blog.heroku.com/see_python_see_python_go_go_python_go)
-    über die Kombination von Python und Go am Beispiel eines Webservers.
--   [Latency matters](https://blog.bethselamin.de/posts/latency-matters.html) -
-    Python vs. Go beim Rendern eines Shellprompts
--   [Cgo and Python](https://www.datadoghq.com/blog/engineering/cgo-and-python/)
-    beschreibt, wie man (C-)Python in Go-Programme einbindet..
--   [Golang vs Python: Which One To Choose?](https://www.edureka.co/blog/golang-vs-python/)
-    vergleicht die Sprachen und liefert einfache Performancemessungen.
--   [Starlight](https://github.com/starlight-go/starlight) ist ein
-    Interpreter für eingebetteten Python-Code in Go-Programmen.
--   [Einstein Analytics and Go](https://stackoverflow.blog/2019/10/07/how-salesforce-converted-einstein-analytics-to-go/)
-    über die Migration einer Business Intelligence Software von Python nach
-    Go bei Salesforce.
--   [Go + Services = One Goliath Project](https://engineering.khanacademy.org/posts/goliath.htm)
-    über die Umstellung innerhalb der Khan Academy von einem Monolithen zu
-    Microservices und von Python 2 zu Go.
--   [Why is Golang better than Python for Web Development?](https://www.brsoftech.com/blog/golang-better-than-python-for-web-development/)
--   [Why we’re writing machine learning infrastructure in Go, not Python](https://towardsdatascience.com/why-were-writing-machine-learning-infrastructure-in-go-not-python-38d6a37e2d76)
--   [Notes on the Go translation of Reposurgeon](https://gitlab.com/esr/reposurgeon/blob/master/GoNotes.adoc)
-    über die Reimplementierung eines Versionsverwaltungs-Tools von Python nach Go.
--   [Nine reasons to switch from Python to Go](https://medium.com/datadriveninvestor/nine-reasons-to-switch-from-python-to-go-f1b0cd746974)
--   [One in two Pythonistas should learn Golang now](https://towardsdatascience.com/one-in-two-pythonistas-should-learn-golang-now-ba8dacaf06e8)
--   [Python and Go: Part I: gRPC](https://www.ardanlabs.com/blog/2020/06/python-go-grpc.html)
+- [From Python to Go: migrating our entire API](https://www.repustate.com/blog/migrating-entire-api-go-python/)
+  beschreibt die Motivation und Erfahrungen aus einer Migration einer
+  in Python geschriebenen Anwendung der Computerlinguistik nach Go.
+- Vortrag: [Go for
+  Pythonistas](http://talks.golang.org/2013/go4python.slide#1) über
+  den Umstieg von Python zu Go.
+- [Rewriting a Blog in Go](http://de.slideshare.net/hermanschaaf/i-rewrote-my-blog-in-go-25274956)
+  über die Portierung einer selbst geschriebenen Blog-Software von
+  Python+Django nach Go+Revel.
+- [Moving to Go - A Pragmatic Guide](http://blog.gopheracademy.com/moving-to-go)
+  (von Python+Django).
+- [It’s still about realtime, but Go demolished
+  Python](http://highscalability.com/blog/2014/5/7/update-on-disqus-its-still-about-realtime-but-go-demolishes.html)
+  über den Wechsel von Python zu Go beim Kommentar-Dienst Disqus.
+- [Go Space
+  Monkey](https://www.spacemonkey.com/blog/posts/go-space-monkey) über
+  die Migration des gleichnamigen Dienstes von Python nach Go und [Go
+  Open Source](https://www.spacemonkey.com/blog/posts/go-open-source)
+  über die in diesem Kontext portierten und als Open Source
+  freigegebenen Bibliotheken.
+- [PythonJS](http://pythonjs.blogspot.com.es/2014/09/python-to-go.html)
+  ist ein Python-to-Go Übersetzer.
+- [Benchmarking Go and Python](http://weberc2.bitbucket.org/posts/benchmarking-go-and-python.html).
+- [Why I started to use Golang more than Python or Ruby? ](https://www.whitesmith.co/blog/why-i-started-to-use-golang-more-than-python-or-ruby/)
+- [Grumpy](https://github.com/google/grumpy) ist ein Python-2.7-to-Go Übersetzer, der von Google für
+  interne Optimierungen an Youtube entwickelt wurde. Der Fokus liegt auf Nebenläufigkeit und Skalierbarkeit.
+  Die Hintergründe erläutert der Blogartikel
+  [Go running Python](https://opensource.googleblog.com/2017/01/grumpy-go-running-python.html).
+- [See Python, See Python Go, Go Python Go](https://blog.heroku.com/see_python_see_python_go_go_python_go)
+  über die Kombination von Python und Go am Beispiel eines Webservers.
+- [Latency matters](https://blog.bethselamin.de/posts/latency-matters.html) -
+  Python vs. Go beim Rendern eines Shellprompts
+- [Cgo and Python](https://www.datadoghq.com/blog/engineering/cgo-and-python/)
+  beschreibt, wie man (C-)Python in Go-Programme einbindet..
+- [Golang vs Python: Which One To Choose?](https://www.edureka.co/blog/golang-vs-python/)
+  vergleicht die Sprachen und liefert einfache Performancemessungen.
+- [Starlight](https://github.com/starlight-go/starlight) ist ein
+  Interpreter für eingebetteten Python-Code in Go-Programmen.
+- [Einstein Analytics and Go](https://stackoverflow.blog/2019/10/07/how-salesforce-converted-einstein-analytics-to-go/)
+  über die Migration einer Business Intelligence Software von Python nach
+  Go bei Salesforce.
+- [Go + Services = One Goliath Project](https://engineering.khanacademy.org/posts/goliath.htm)
+  über die Umstellung innerhalb der Khan Academy von einem Monolithen zu
+  Microservices und von Python 2 zu Go.
+- [Why is Golang better than Python for Web Development?](https://www.brsoftech.com/blog/golang-better-than-python-for-web-development/)
+- [Why we’re writing machine learning infrastructure in Go, not Python](https://towardsdatascience.com/why-were-writing-machine-learning-infrastructure-in-go-not-python-38d6a37e2d76)
+- [Notes on the Go translation of Reposurgeon](https://gitlab.com/esr/reposurgeon/blob/master/GoNotes.adoc)
+  über die Reimplementierung eines Versionsverwaltungs-Tools von Python nach Go.
+- [Nine reasons to switch from Python to Go](https://medium.com/datadriveninvestor/nine-reasons-to-switch-from-python-to-go-f1b0cd746974)
+- [One in two Pythonistas should learn Golang now](https://towardsdatascience.com/one-in-two-pythonistas-should-learn-golang-now-ba8dacaf06e8)
+- [Python and Go: Part I: gRPC](https://www.ardanlabs.com/blog/2020/06/python-go-grpc.html),
+  [Part II: Extending Python With Go](Extending Python With Go)
 
 Ruby
 ----
 
--   [How we went from 30 servers to
-    2](http://blog.iron.io/2013/03/how-we-went-from-30-servers-to-2-go.html)
-    beim Wechsel von Ruby zu Go, Folgeartikel: [Go after 2 years in
-    production](http://blog.iron.io/2013/08/go-after-2-years-in-production.html)
--   [Go: pay upfront or get a credit
-    line](https://blog.splice.com/golang-improved-simplicity-reduced-maintenance/)
-    beschreibt die Beweggründe für den Wechsel von Ruby zu Go bei
-    [Splice](https://www.splice.com/) hauptsächlich aus einer
-    softwaretechnischen Perspektive.
--   [Our Experience with
-    Golang](http://www.scriptrock.com/blog/our-experience-with-golang)
-    über die Portierung einer 30.000 Zeilen großen Ruby-Anwendung
-    nach Go.
--   [Why Timehop Chose Go to Replace Our Rails
-    App](https://medium.com/building-timehop/why-timehop-chose-go-to-replace-our-rails-app-2855ea1912d)
--   [How We Moved Our API From Ruby to Go and Saved Our
-    Sanity](https://blog.parseplatform.org/learn/how-we-moved-our-api-from-ruby-to-go-and-saved-our-sanity/)
--   [How Go language is making Resource Guru a gazillion times faster](http://blog.resourceguruapp.com/go-language-google-cloud-platform/)
--   [From Ruby to Go: a rewrite for the future](https://scoutapm.com/blog/from-ruby-to-go-a-rewrite-for-the-future)
--   [Learn a New Language: Ruby or Go? ](https://dev.to/m_nevin/learn-a-new-language-ruby-or-go-3ifh)
+- [How we went from 30 servers to
+  2](http://blog.iron.io/2013/03/how-we-went-from-30-servers-to-2-go.html)
+  beim Wechsel von Ruby zu Go, Folgeartikel: [Go after 2 years in
+  production](http://blog.iron.io/2013/08/go-after-2-years-in-production.html)
+- [Go: pay upfront or get a credit
+  line](https://blog.splice.com/golang-improved-simplicity-reduced-maintenance/)
+  beschreibt die Beweggründe für den Wechsel von Ruby zu Go bei
+  [Splice](https://www.splice.com/) hauptsächlich aus einer
+  softwaretechnischen Perspektive.
+- [Our Experience with
+  Golang](http://www.scriptrock.com/blog/our-experience-with-golang)
+  über die Portierung einer 30.000 Zeilen großen Ruby-Anwendung
+  nach Go.
+- [Why Timehop Chose Go to Replace Our Rails
+  App](https://medium.com/building-timehop/why-timehop-chose-go-to-replace-our-rails-app-2855ea1912d)
+- [How We Moved Our API From Ruby to Go and Saved Our
+  Sanity](https://blog.parseplatform.org/learn/how-we-moved-our-api-from-ruby-to-go-and-saved-our-sanity/)
+- [How Go language is making Resource Guru a gazillion times faster](http://blog.resourceguruapp.com/go-language-google-cloud-platform/)
+- [From Ruby to Go: a rewrite for the future](https://scoutapm.com/blog/from-ruby-to-go-a-rewrite-for-the-future)
+- [Learn a New Language: Ruby or Go? ](https://dev.to/m_nevin/learn-a-new-language-ruby-or-go-3ifh)
 
 Rust
 ----
 
--   [Go and Rust - objects without
-    class](https://lwn.net/Articles/548560/).
--   [Evaluation of performance and productivity metrics of potential
-    programming languages in the HPC
-    environment](http://octarineparrot.com/assets/mrfloya-thesis-ba.pdf) (PDF)
-    ist eine Bachelorarbeit an der Uni Hamburg. Sie vergleicht C, Rust
-    und Go in Bezug auf Performance und Softwarequalität beim Einsatz im
-    High Performance Computing.
--   [Rust vs. Go](https://blog.ntpsec.org/2017/01/18/rust-vs-go.html) über die
-    Eignung der Sprachen zur (Re-)Implementierung des sicheren NTP-Servers
-    [NTPsec](https://www.ntpsec.org/).
--   [From Golang to Rust](http://technosophos.com/2018/05/27/the-go-developers-quickstart-guide-to-rust.html)
-    ist eine Artikelserie aus derzeit fünf Artikeln, hier exemplarisch der erste.
--   [The developer’s dilemma: Choosing between Go and Rust](https://sdtimes.com/softwaredev/the-developers-dilemma-choosing-between-go-and-rust/)
--   [Go vs Rust? Choose Go](https://endler.dev/2017/go-vs-rust/)
--   [Should I Rust, or Should I Go](https://codeburst.io/should-i-rust-or-should-i-go-59a298e00ea9)
--   [Rust Versus Go? Why Not Both!](https://thenewstack.io/this-week-in-programming-rust-versus-go-why-not-both/)
--   [Pros and Cons of Rust and Go](https://dmv.myhatchpad.com/insight/choosing-between-rust-or-go/)
--   [Is Golang Better than Rust? Performance Guideline 2020](https://www.bacancytechnology.com/blog/golang-vs-rust)
+- [Go and Rust - objects without class](https://lwn.net/Articles/548560/).
+- [Evaluation of performance and productivity metrics of potential
+  programming languages in the HPC
+  environment](http://octarineparrot.com/assets/mrfloya-thesis-ba.pdf) (PDF)
+  ist eine Bachelorarbeit an der Uni Hamburg. Sie vergleicht C, Rust
+  und Go in Bezug auf Performance und Softwarequalität beim Einsatz im
+  High Performance Computing.
+- [Rust vs. Go](https://blog.ntpsec.org/2017/01/18/rust-vs-go.html) über die
+  Eignung der Sprachen zur (Re-)Implementierung des sicheren NTP-Servers
+  [NTPsec](https://www.ntpsec.org/).
+- [From Golang to Rust](http://technosophos.com/2018/05/27/the-go-developers-quickstart-guide-to-rust.html)
+  ist eine Artikelserie aus derzeit fünf Artikeln, hier exemplarisch der erste.
+- [The developer’s dilemma: Choosing between Go and Rust](https://sdtimes.com/softwaredev/the-developers-dilemma-choosing-between-go-and-rust/)
+- [Go vs Rust? Choose Go](https://endler.dev/2017/go-vs-rust/)
+- [Should I Rust, or Should I Go](https://codeburst.io/should-i-rust-or-should-i-go-59a298e00ea9)
+- [Rust Versus Go? Why Not Both!](https://thenewstack.io/this-week-in-programming-rust-versus-go-why-not-both/)
+- [Pros and Cons of Rust and Go](https://dmv.myhatchpad.com/insight/choosing-between-rust-or-go/)
+- [Is Golang Better than Rust? Performance Guideline 2020](https://www.bacancytechnology.com/blog/golang-vs-rust)
 
 Scala
 -----
 
--   [Scala vs.
-    Go](https://www.quora.com/Scala-vs-Go-Could-people-help-compare-contrast-these-on-relative-merits-demerits)
--   [Making the move from Scala to Go, and why we’re not going back](https://movio.co/blog/migrate-Scala-to-Go/)
--   [Scala or Go: Tastes Great or Less Filling?](https://www.vidyasource.com/blog/2019/03/29/scala-or-go-tastes-great-or-less-filling/)
+- [Scala vs. Go](https://www.quora.com/Scala-vs-Go-Could-people-help-compare-contrast-these-on-relative-merits-demerits)
+- [Making the move from Scala to Go, and why we’re not going back](https://movio.co/blog/migrate-Scala-to-Go/)
+- [Scala or Go: Tastes Great or Less Filling?](https://www.vidyasource.com/blog/2019/03/29/scala-or-go-tastes-great-or-less-filling/)
 
 Swift
 -----
 
--   [Go vs. Swift - The Languages of The Modern Tech Giants](http://jakerockland.com/go-vs-swift.pdf)
+- [Go vs. Swift - The Languages of The Modern Tech Giants](http://jakerockland.com/go-vs-swift.pdf)
 
 Typescript
 ----------
 
--   [How we made code navigation twice as fast in Sourcegraph 3.17](https://about.sourcegraph.com/blog/making-code-nav-twice-as-fast),
-    (u.a.) durch den Wechsel wichtiger Services von Typescript zu Go
+- [How we made code navigation twice as fast in Sourcegraph 3.17](https://about.sourcegraph.com/blog/making-code-nav-twice-as-fast),
+  (u.a.) durch den Wechsel wichtiger Services von Typescript zu Go
 
