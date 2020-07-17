@@ -2,6 +2,9 @@
 
 ## 2020
 
+* 17.07.2020 - Kurz nach dem Security Update folgt das nächste Release von
+  [Go 1.14.6 und 1.13.14](https://groups.google.com/forum/#!topic/golang-announce/9KNZ5g9tv4o).
+  Wie immer werden kleinere Probleme in allen Subsystemen behoben.
 * 17.07.2020 - In einem [Benchmark von gRPC
   Bibliotheken](https://medium.com/@Rustling_gopher/benchmarking-grpc-in-rust-go-184545e7688a)
   liegt Go bei Durchsatz und Latenzen deutlich vor Rust und Node.js.
