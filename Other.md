@@ -330,6 +330,7 @@ Rust
 - [Rust Versus Go? Why Not Both!](https://thenewstack.io/this-week-in-programming-rust-versus-go-why-not-both/)
 - [Pros and Cons of Rust and Go](https://dmv.myhatchpad.com/insight/choosing-between-rust-or-go/)
 - [Is Golang Better than Rust? Performance Guideline 2020](https://www.bacancytechnology.com/blog/golang-vs-rust)
+- [Which Programming Language to Choose Between Go & Rust](https://morioh.com/p/2bf15115d666)
 
 Scala
 -----
