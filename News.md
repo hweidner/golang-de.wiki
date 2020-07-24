@@ -2,6 +2,17 @@
 
 ## 2020
 
+* 24.07.2020 - Heute wurde ein erster
+  [Release Candidate von Go 1.15](https://groups.google.com/forum/#!topic/golang-announce/irEtdvYep-Y)
+  veröffentlicht. Go 1.15 bringt keine eigentliche Änderung an der Sprache, jedoch
+  kündigt eine neue [Warnung von `go vet`](https://groups.google.com/forum/#!topic/golang-announce/irEtdvYep-Y)
+  bei der Konvertierung eines ASCII- oder UTF-8 Codes in einen String ein bevorstehendes
+  Verbot solcher Konvertierungen an. Daneben gibt es wie immer
+  [zahlreiche Verbesserungen in allen Subsystemen](https://tip.golang.org/doc/go1.15).
+* 24.07.2020 - Im aktuellen Ranking der [Top-Programmiersprachen
+  2020](https://spectrum.ieee.org/at-work/tech-careers/top-programming-language-2020)
+  von IEEE belegt Go den achten Platz und erreicht 73,1% des Spitzenreiters
+  Python.
 * 17.07.2020 - Kurz nach dem Security Update folgt das nächste Release von
   [Go 1.14.6 und 1.13.14](https://groups.google.com/forum/#!topic/golang-announce/9KNZ5g9tv4o).
   Wie immer werden kleinere Probleme in allen Subsystemen behoben.

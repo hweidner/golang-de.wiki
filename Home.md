@@ -19,6 +19,19 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+24.07.2020 - Heute wurde ein erster
+[Release Candidate von Go 1.15](https://groups.google.com/forum/#!topic/golang-announce/irEtdvYep-Y)
+veröffentlicht. Go 1.15 bringt keine eigentliche Änderung an der Sprache, jedoch
+kündigt eine neue [Warnung von `go vet`](https://groups.google.com/forum/#!topic/golang-announce/irEtdvYep-Y)
+bei der Konvertierung eines ASCII- oder UTF-8 Codes in einen String ein bevorstehendes
+Verbot solcher Konvertierungen an. Daneben gibt es wie immer
+[zahlreiche Verbesserungen in allen Subsystemen](https://tip.golang.org/doc/go1.15).
+
+24.07.2020 - Im aktuellen Ranking der [Top-Programmiersprachen
+2020](https://spectrum.ieee.org/at-work/tech-careers/top-programming-language-2020)
+von IEEE belegt Go den achten Platz und erreicht 73,1% des Spitzenreiters
+Python.
+
 17.07.2020 - Kurz nach dem Security Update folgt das nächste Release von
 [Go 1.14.6 und 1.13.14](https://groups.google.com/forum/#!topic/golang-announce/9KNZ5g9tv4o).
 Wie immer werden kleinere Probleme in allen Subsystemen behoben.
@@ -39,10 +52,6 @@ Zertifikatsproblem unter Windows.
 die sich an den Bedürfnissen von Data Science orientiert. Die Sprache bietet eine vereinfachte
 Syntax für Zuweisungen, die aus Python bekannten List Comprehensions, Rationale Zahlen und
 vieles mehr.
-
-09.07.2020 - In der aktuellen Ausgabe des [TIOBE-Index](https://tiobe.com/tiobe-index/)
-ist Go auf den 12. Platz geklettert. Andere moderne Programmiersprachen in dem 50 Einträge
-umfassenden Ranking sind Swift (10), Rust (18), Dart (25), D (26), Kotlin (27) und Julia (36).
 
 [Alle Nachrichten](News)
 
