@@ -2,6 +2,8 @@
 
 ## 2020
 
+* 03.08.2020 - Am kommenden Donnerstag sollen Go 1.14.7 und Go 1.13.15 veröffentlicht werden.
+  Darin wird eine bisher nicht näher benannte Sicherheitslücke behoben.
 * 24.07.2020 - Heute wurde ein erster
   [Release Candidate von Go 1.15](https://groups.google.com/forum/#!topic/golang-announce/irEtdvYep-Y)
   veröffentlicht. Go 1.15 bringt keine eigentliche Änderung an der Sprache, jedoch

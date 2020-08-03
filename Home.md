@@ -19,6 +19,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+03.08.2020 - Am kommenden Donnerstag sollen Go 1.14.7 und Go 1.13.15 veröffentlicht werden.
+Darin wird eine bisher nicht näher benannte Sicherheitslücke behoben.
+
 24.07.2020 - Heute wurde ein erster
 [Release Candidate von Go 1.15](https://groups.google.com/forum/#!topic/golang-announce/irEtdvYep-Y)
 veröffentlicht. Go 1.15 bringt keine eigentliche Änderung an der Sprache, jedoch
@@ -39,19 +42,6 @@ Wie immer werden kleinere Probleme in allen Subsystemen behoben.
 17.07.2020 - In einem [Benchmark von gRPC
 Bibliotheken](https://medium.com/@Rustling_gopher/benchmarking-grpc-in-rust-go-184545e7688a)
 liegt Go bei Durchsatz und Latenzen deutlich vor Rust und Node.js.
-
-16.07.2020 - Eine Präsentation gibt Tipps und Erfahrungswerte zur
-[Strukturierung von Go-Projekten](https://bencane.com/stories/2020/07/06/how-i-structure-go-packages/).
-
-14.07.2020 - Die angekündigten neuen Releases
-[Go 1.14.5 und 1.13.13](https://groups.google.com/forum/#!topic/golang-announce/XZNfaiwgt2w)
-sind heute erschienen. Sie beheben eine Race Condition im HTTP Server sowie ein
-Zertifikatsproblem unter Windows.
-
-10.07.2020 - Mit [Go+](https://github.com/goplus/gop) gibt es eine von Go abgeleitete Sprache,
-die sich an den Bedürfnissen von Data Science orientiert. Die Sprache bietet eine vereinfachte
-Syntax für Zuweisungen, die aus Python bekannten List Comprehensions, Rationale Zahlen und
-vieles mehr.
 
 [Alle Nachrichten](News)
 
