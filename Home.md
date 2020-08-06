@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.08.2020 - Die angekündigten Security Releases Go 1.14.7 und 1.13.15
+[sind jetzt verfügbar](https://groups.google.com/forum/#!topic/golang-announce/NyPIaucMgXo).
+Der Fix beseitigt einen potenzielle DoS Schwachstelle im Package encoding/binary.
+
 03.08.2020 - Am kommenden Donnerstag sollen Go 1.14.7 und Go 1.13.15 veröffentlicht werden.
 Darin wird eine bisher nicht näher benannte Sicherheitslücke behoben.
 
@@ -34,14 +38,6 @@ Verbot solcher Konvertierungen an. Daneben gibt es wie immer
 2020](https://spectrum.ieee.org/at-work/tech-careers/top-programming-language-2020)
 von IEEE belegt Go den achten Platz und erreicht 73,1% des Spitzenreiters
 Python.
-
-17.07.2020 - Kurz nach dem Security Update folgt das nächste Release von
-[Go 1.14.6 und 1.13.14](https://groups.google.com/forum/#!topic/golang-announce/9KNZ5g9tv4o).
-Wie immer werden kleinere Probleme in allen Subsystemen behoben.
-
-17.07.2020 - In einem [Benchmark von gRPC
-Bibliotheken](https://medium.com/@Rustling_gopher/benchmarking-grpc-in-rust-go-184545e7688a)
-liegt Go bei Durchsatz und Latenzen deutlich vor Rust und Node.js.
 
 [Alle Nachrichten](News)
 
