@@ -19,12 +19,14 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+12.08.2020 - Heute wurde wie geplant
+[Go 1.15 freigegeben](https://groups.google.com/forum/#!topic/golang-announce/Z-cY6ZdGdEU).
+Neue Go-Releases erscheinen immer im August und Februar. Mit der Freigabe des neuen
+Release wird Go 1.13 nicht mehr mit Security Fixes versorgt.
+
 06.08.2020 - Die angekündigten Security Releases Go 1.14.7 und 1.13.15
 [sind jetzt verfügbar](https://groups.google.com/forum/#!topic/golang-announce/NyPIaucMgXo).
 Der Fix beseitigt einen potenzielle DoS Schwachstelle im Package encoding/binary.
-
-03.08.2020 - Am kommenden Donnerstag sollen Go 1.14.7 und Go 1.13.15 veröffentlicht werden.
-Darin wird eine bisher nicht näher benannte Sicherheitslücke behoben.
 
 24.07.2020 - Heute wurde ein erster
 [Release Candidate von Go 1.15](https://groups.google.com/forum/#!topic/golang-announce/irEtdvYep-Y)
