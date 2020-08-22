@@ -1,6 +1,11 @@
 Bücher über Go
 ==============
 
+Andreas Schröpfer:
+[Das Go Praxisbuch: Einstieg und Go und das
+Go-Ökosystem](https://www.dpunkt.de/buecher/13398/9783864907135-das-go-praxisbuch.html).
+dpunkt Verlag, Juni 2020.
+
 Christian Maurer:
 [Nichtsequentielle und Verteilte Programmierung mit Go](https://www.springer.com/de/book/9783658262891).
 Synchronisation nebenläufiger Prozesse: Kommunikation – Kooperation – Konkurrenz.
@@ -35,14 +40,6 @@ Rainer Feike, Steffen Blass: Programmierung in Go. Addison-Wesley, November 2010
 Das Buch ist nicht mehr gedruckt oder als E-Book lieferbar, kann aber bei
 [Google Books](http://books.google.de/books?id=E4IL5dT1yLsC&printsec=frontcover&hl=de#v=onepage&q&f=false)
 online gelesen werden.
-
-Buchankündigung
----------------
-
-Andreas Schröpfer:
-[Das Go Praxisbuch: Einstieg und Go und das
-Go-Ökosystem](https://www.dpunkt.de/buecher/13398/9783864907135-das-go-praxisbuch.html).
-dpunkt Verlag, erscheint voraussichtlich im Juni 2020.
 
 Sonderhefte
 -----------

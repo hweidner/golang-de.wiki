@@ -63,8 +63,8 @@ Python.
 
 ## Externe Links
 
-- [Deutschsprachige Artikel, Vorträge, Community](LinksDE)
-- [Deutschsprachige Bücher und eBooks](Books)
+- [Artikel, Vorträge, Community](LinksDE)
+- [Bücher und eBooks](Books)
 
 ## Internationale Links
 
