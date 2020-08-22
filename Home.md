@@ -19,7 +19,7 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
-22.08.2020 - Auch Gauner nutzen Go: Das Die Malware hinter dem Botnetz "FritzFog"
+22.08.2020 - Auch Gauner nutzen Go: Die Malware hinter dem Botnetz "FritzFog"
 [wurde in Go geschrieben](https://www.btc-echo.de/neuartiges-botnetzwerk-fritzfrog-befaellt-zahlreiche-server/).
 
 12.08.2020 - Heute wurde wie geplant

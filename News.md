@@ -2,7 +2,7 @@
 
 ## 2020
 
-* 22.08.2020 - Auch Gauner nutzen Go: Das Die Malware hinter dem Botnetz "FritzFog"
+* 22.08.2020 - Auch Gauner nutzen Go: Die Malware hinter dem Botnetz "FritzFog"
   [wurde in Go geschrieben](https://www.btc-echo.de/neuartiges-botnetzwerk-fritzfrog-befaellt-zahlreiche-server/).
 * 12.08.2020 - Heute wurde wie geplant
   [Go 1.15 freigegeben](https://groups.google.com/forum/#!topic/golang-announce/Z-cY6ZdGdEU).
