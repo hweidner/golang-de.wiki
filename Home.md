@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+28.08.2020 - Für den kommenden Dienstag (1. September) sind neue Versionen Go
+1.15.1 und 1.14.8 angekündigt. Sie beheben verschiedene Fehler, darunter ein
+noch nicht näher benanntes Sicherheitsproblem.
+
 22.08.2020 - Auch Gauner nutzen Go: Die Malware hinter dem Botnetz "FritzFog"
 [wurde in Go geschrieben](https://www.btc-echo.de/neuartiges-botnetzwerk-fritzfrog-befaellt-zahlreiche-server/).
 
@@ -26,18 +30,6 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 [Go 1.15 freigegeben](https://groups.google.com/forum/#!topic/golang-announce/Z-cY6ZdGdEU).
 Neue Go-Releases erscheinen immer im August und Februar. Mit der Freigabe des neuen
 Release wird Go 1.13 nicht mehr mit Security Fixes versorgt.
-
-06.08.2020 - Die angekündigten Security Releases Go 1.14.7 und 1.13.15
-[sind jetzt verfügbar](https://groups.google.com/forum/#!topic/golang-announce/NyPIaucMgXo).
-Der Fix beseitigt einen potenzielle DoS Schwachstelle im Package encoding/binary.
-
-24.07.2020 - Heute wurde ein erster
-[Release Candidate von Go 1.15](https://groups.google.com/forum/#!topic/golang-announce/irEtdvYep-Y)
-veröffentlicht. Go 1.15 bringt keine eigentliche Änderung an der Sprache, jedoch
-kündigt eine neue [Warnung von `go vet`](https://groups.google.com/forum/#!topic/golang-announce/irEtdvYep-Y)
-bei der Konvertierung eines ASCII- oder UTF-8 Codes in einen String ein bevorstehendes
-Verbot solcher Konvertierungen an. Daneben gibt es wie immer
-[zahlreiche Verbesserungen in allen Subsystemen](https://tip.golang.org/doc/go1.15).
 
 24.07.2020 - Im aktuellen Ranking der [Top-Programmiersprachen
 2020](https://spectrum.ieee.org/at-work/tech-careers/top-programming-language-2020)

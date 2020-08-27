@@ -2,6 +2,9 @@
 
 ## 2020
 
+* 28.08.2020 - Für den kommenden Dienstag (1. September) sind neue Versionen Go
+  1.15.1 und 1.14.8 angekündigt. Sie beheben verschiedene Fehler, darunter ein
+  noch nicht näher benanntes Sicherheitsproblem.
 * 22.08.2020 - Auch Gauner nutzen Go: Die Malware hinter dem Botnetz "FritzFog"
   [wurde in Go geschrieben](https://www.btc-echo.de/neuartiges-botnetzwerk-fritzfrog-befaellt-zahlreiche-server/).
 * 12.08.2020 - Heute wurde wie geplant
