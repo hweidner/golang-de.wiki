@@ -146,8 +146,8 @@ Java
 - [Go für Java-Entwickler](https://jaxenter.de/google-go-golang-java-55356)
   erklärt die Gemeinsamkeiten und Unterschiede.
 
-Javascript
-----------
+Javascript / Node
+-----------------
 
 - [From Node.js To Go, Why One Startup Made The
   Switch](http://thenewstack.io/from-node-js-to-go-why-one-startup-made-the-switch/)
@@ -172,6 +172,8 @@ Javascript
 - [Switching from JavaScript to Golang](https://dev.to/bjhaid_93/switching-from-javascript-to-golang-15km)
 - From Javascript to Go [Part 1](https://dev.to/kaleman15/from-javascript-to-go-50ef),
   [Part 2](https://dev.to/kaleman15/from-javascript-to-go-ii-4cmo)
+- [Moving From NodeJs To Go – Doing More, Faster For
+  Less](https://similarweb.engineering/moving-from-nodejs-to-go-doing-more-faster-for-less/)
 
 Kotlin
 ------
