@@ -2,6 +2,9 @@
 
 ## 2020
 
+* 01.09.2020 - Die angekündigten Go Updates 1.15.1 und 1.14.8 wurden heute veröffentlicht.
+  Die Sicherheitslücke betrifft den gesetzten Content Type bei HTTP-Antworten, wodurch es
+  zu Cross Site Scripting Angriffen kommen kann.
 * 28.08.2020 - Für den kommenden Dienstag (1. September) sind neue Versionen Go
   1.15.1 und 1.14.8 angekündigt. Sie beheben verschiedene Fehler, darunter ein
   noch nicht näher benanntes Sicherheitsproblem.
