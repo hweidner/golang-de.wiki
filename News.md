@@ -2,6 +2,11 @@
 
 ## 2020
 
+* 12.09.2020 - Ein [Blogartikel](https://donatstudios.com/Go-v2-Modules) diskutiert die etwas
+  obskur anmutende Regel der Go-Modulunterstützung für Packages, die die Version 2 oder höher
+  erreicht haben. Es werden zwei Wege aufgezeigt, mit denen diese Regel erfüllt werden kann.
+  Der Beitrag schließt mit der Forderung, die Regel entweder optional zu machen oder
+  alternativ bereits mit den Versionen 0 und 1 zu erzwingen.
 * 10.09.2020 - Gestern wurde Go 1.15.2 und 1.14.9 veröffentlicht. Das Release behebt kleinere
   Fehler in allen Subsystemen.
 * 01.09.2020 - Die angekündigten Go Updates 1.15.1 und 1.14.8 wurden heute veröffentlicht.
