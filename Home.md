@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+17.09.2020 - Die Cloud Native Foundation erhebt mit [KubeEdge](https://kubeedge.io/)
+ein weiteres in Go geschriebenes Projekt
+[in den Inkubator-Status](https://www.cncf.io/blog/2020/09/16/toc-approves-kubeedge-as-incubating-project/).
+KubeEdge unterstützt die Orchestrierung von Anwendungen im Edge Computing.
+
 12.09.2020 - Ein [Blogartikel](https://donatstudios.com/Go-v2-Modules) diskutiert die etwas
 obskur anmutende Regel der Go-Modulunterstützung für Packages, die die Version 2 oder höher
 erreicht haben. Es werden zwei Wege aufgezeigt, mit denen diese Regel erfüllt werden kann.
