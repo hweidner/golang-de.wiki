@@ -2,6 +2,9 @@
 
 ## 2020
 
+* 18.09.2020 - GitHub hat die Version 1.0 seines in Go geschriebenen
+  [CLI Tools veröffentlicht](https://github.blog/2020-09-17-github-cli-1-0-is-now-available/).
+  Damit lassen sich viele Abläufe auf der GitHub Plattform automatisieren.
 * 17.09.2020 - Die Cloud Native Foundation erhebt mit [KubeEdge](https://kubeedge.io/)
   ein weiteres in Go geschriebenes Projekt
   [in den Inkubator-Status](https://www.cncf.io/blog/2020/09/16/toc-approves-kubeedge-as-incubating-project/).

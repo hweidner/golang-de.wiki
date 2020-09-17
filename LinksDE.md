@@ -11,6 +11,7 @@ Externe Links zu Go
   im Wiki von “Schockwellenreiter” Jörg Kantel.
 - [Hinweise zu Go](https://maurer-berlin.eu/go/) von Dr. Christian Maurer
   mit Installationshinweisen, Literaturliste und Linksammlung.
+- [Golang: Die einfache Programmiersprache aus dem Hause Google](https://www.ionos.de/digitalguide/server/knowhow/golang/)
 
 Ressourcen und Community
 ------------------------
