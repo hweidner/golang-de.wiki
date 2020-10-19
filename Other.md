@@ -287,6 +287,7 @@ Python
   [Part I: gRPC](https://www.ardanlabs.com/blog/2020/06/python-go-grpc.html),
   [Part II: Extending Python With Go](https://www.ardanlabs.com/blog/2020/07/extending-python-with-go.html)
 - [Golang vs Python: Which One is Better?](https://medium.com/@priyapatil2020/golang-vs-python-which-one-is-better-d2c4405eff99)
+- [Go vs Python](https://bitfieldconsulting.com/golang/go-vs-python)
 
 Ruby
 ----

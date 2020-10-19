@@ -2,6 +2,10 @@
 
 ## 2020
 
+* 19.10.2020 - In der Oktober-Ausgabe des [TIOBE Index](https://tiobe.com/tiobe-index/)
+  belegt Go den 14. Platz und setzt die steigende Tendenz beim Rating fort. Unter den
+  modernen Sprachen ist nur noch Swift (Platz 16) in den Top 20 vertreten, weiter hinten
+  folgen Rust (25), Dart (26), Julia, Kotlin und D (32-34).
 * 18.09.2020 - GitHub hat die Version 1.0 seines in Go geschriebenen
   [CLI Tools veröffentlicht](https://github.blog/2020-09-17-github-cli-1-0-is-now-available/).
   Damit lassen sich viele Abläufe auf der GitHub Plattform automatisieren.
