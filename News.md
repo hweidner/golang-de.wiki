@@ -2,6 +2,9 @@
 
 ## 2020
 
+* 20.10.2020 - [ko](https://github.com/google/ko) ist ein Tool zur nahtlosen Integration
+  in Go geschriebener Tools in eine Kubernetes-Umgebung. Go-Projekte können direkt über
+  ihren Import-Path in Kubernetes Deployments eingebunden werden.
 * 19.10.2020 - In der Oktober-Ausgabe des [TIOBE Index](https://tiobe.com/tiobe-index/)
   belegt Go den 14. Platz und setzt die steigende Tendenz beim Rating fort. Unter den
   modernen Sprachen ist nur noch Swift (Platz 16) in den Top 20 vertreten, weiter hinten
