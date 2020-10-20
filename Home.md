@@ -43,16 +43,6 @@ erreicht haben. Es werden zwei Wege aufgezeigt, mit denen diese Regel erfüllt w
 Der Beitrag schließt mit der Forderung, die Regel entweder optional zu machen oder
 alternativ bereits mit den Versionen 0 und 1 zu erzwingen.
 
-10.09.2020 - Gestern wurde Go 1.15.2 und 1.14.9 veröffentlicht. Das Release behebt kleinere
-Fehler in allen Subsystemen.
-
-01.09.2020 - Die angekündigten Go Updates 1.15.1 und 1.14.8 wurden heute veröffentlicht.
-Die Sicherheitslücke betrifft den gesetzten Content Type bei HTTP-Antworten, wodurch es
-zu Cross Site Scripting Angriffen kommen kann.
-
-22.08.2020 - Auch Gauner nutzen Go: Die Malware hinter dem Botnetz "FritzFog"
-[wurde in Go geschrieben](https://www.btc-echo.de/neuartiges-botnetzwerk-fritzfrog-befaellt-zahlreiche-server/).
-
 [Alle Nachrichten](News)
 
 ## Infrastruktur

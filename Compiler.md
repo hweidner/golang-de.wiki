@@ -58,41 +58,43 @@ Weitere Compiler
 Neben den beiden oben genannten Compilern gibt es weitere
 Implementierungen von Go.
 
--   [LLGo](https://github.com/go-llvm/llgo) ist ein Compiler Go, der auf
-    der LLVM (Low Level Virtual Machine) Infrastruktur basiert. Es gibt
-    [Überlegungen](http://www.golem.de/news/llgo-go-compiler-auf-basis-von-llvm-1411-110789.html),
-    ihn in den Standard-Lieferumfang von LLVM zu integrieren.
--   [gollvm](https://go.googlesource.com/gollvm/) ist ein weiterer Go Compiler auf Basis
-    von LLVM. Das Projekt ist relativ jung und wird von Google vorangetrieben.
+- [LLGo](https://github.com/go-llvm/llgo) ist ein Compiler Go, der auf
+  der LLVM (Low Level Virtual Machine) Infrastruktur basiert. Es gibt
+  [Überlegungen](http://www.golem.de/news/llgo-go-compiler-auf-basis-von-llvm-1411-110789.html),
+  ihn in den Standard-Lieferumfang von LLVM zu integrieren.
+- [gollvm](https://go.googlesource.com/gollvm/) ist ein weiterer Go Compiler auf Basis
+  von LLVM. Das Projekt ist relativ jung und wird von Google vorangetrieben.
 
 Interpreter
 -----------
 
--   Der [SSA
-    Interpreter](https://godoc.org/golang.org/x/tools/go/ssa/interp)
-    ist ein Interpreter, der Go Quelltext parst und direkt ausführt.
--   [gomacro](https://github.com/cosmos72/gomacro) ist ein interaktiver Go
-    Interpreter und Debugger.
--   [Yaegi](https://github.com/containous/yaegi), ein anderer Go-Interpreter.
+- Der [SSA
+  Interpreter](https://godoc.org/golang.org/x/tools/go/ssa/interp)
+  ist ein Interpreter, der Go Quelltext parst und direkt ausführt.
+- [gomacro](https://github.com/cosmos72/gomacro) ist ein interaktiver Go
+  Interpreter und Debugger.
+- [Yaegi](https://github.com/containous/yaegi), ein anderer Go-Interpreter.
 
 Transpiler
 ----------
 
--   [GopherJS](https://github.com/gopherjs/gopherjs) übersetzt Go-Quelltext
-    nach Javascript, das im Browser ausgeführt werden kann. Damit lassen
-    sich moderne Web-Anwendungen vollständig in Go implementieren.
--   [Joy](https://mat.tm/joy/) ist ein anderer Go-to-Javascript Compiler.
-    Die Entwicklung ist noch nicht so weit wie bei GopherJS, dafür soll der
-    erzeugte Javascript-Code schneller, schlanker und besser lesbar sein.
--   [Gomoku](https://github.com/lpereira/gomoku) übersetzt Go-Programme nach
-    C oder C++.
+- [GopherJS](https://github.com/gopherjs/gopherjs) übersetzt Go-Quelltext
+  nach Javascript, das im Browser ausgeführt werden kann. Damit lassen
+  sich moderne Web-Anwendungen vollständig in Go implementieren.
+- [Joy](https://mat.tm/joy/) ist ein anderer Go-to-Javascript Compiler.
+  Die Entwicklung ist noch nicht so weit wie bei GopherJS, dafür soll der
+  erzeugte Javascript-Code schneller, schlanker und besser lesbar sein.
+- [Gomoku](https://github.com/lpereira/gomoku) übersetzt Go-Programme nach
+  C oder C++.
 
 
 Embedded Systems
 ----------------
 
--   [EmGo](https://github.com/ziutek/emgo) ist ein (Cross-)Compiler für
-    Embedded Systems auf Basis von ARM Cotrex-M Prozessoren.
--   [TinyGo](https://github.com/aykevl/tinygo) ist ein Go-Compiler für
-    Embedded Systems auf Basis von LLVM. Derzeit werden ARM und
-    AVR-Plattformen sowie WebAssembly unterstützt.
+- [EmGo](https://github.com/ziutek/emgo) ist ein (Cross-)Compiler für
+  Embedded Systems auf Basis von ARM Cotrex-M Prozessoren.
+- [TinyGo](https://github.com/aykevl/tinygo) ist ein Go-Compiler für
+  Embedded Systems auf Basis von LLVM. Derzeit werden ARM und
+  AVR-Plattformen sowie WebAssembly unterstützt.
+- [TamaGo](https://github.com/f-secure-foundry/tamago) - Go auf Bare Metal
+  ARM Systemen
