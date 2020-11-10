@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+10.11.2020 - Am kommenden Donnerstag (12. Nov.) werden zwei neue Go-Versionen 1.15.5
+und 1.14.12 veröffentlicht. Darin werden bisher nicht näher genannte Sicherheitsprobleme
+beseitigt.
+
 20.10.2020 - [ko](https://github.com/google/ko) ist ein Tool zur nahtlosen Integration
 in Go geschriebener Tools in eine Kubernetes-Umgebung. Go-Projekte können direkt über
 ihren Import-Path in Kubernetes Deployments eingebunden werden.
@@ -31,17 +35,6 @@ folgen Rust (25), Dart (26), Julia, Kotlin und D (32-34).
 18.09.2020 - GitHub hat die Version 1.0 seines in Go geschriebenen
 [CLI Tools veröffentlicht](https://github.blog/2020-09-17-github-cli-1-0-is-now-available/).
 Damit lassen sich viele Abläufe auf der GitHub Plattform automatisieren.
-
-17.09.2020 - Die Cloud Native Foundation erhebt mit [KubeEdge](https://kubeedge.io/)
-ein weiteres in Go geschriebenes Projekt
-[in den Inkubator-Status](https://www.cncf.io/blog/2020/09/16/toc-approves-kubeedge-as-incubating-project/).
-KubeEdge unterstützt die Orchestrierung von Anwendungen im Edge Computing.
-
-12.09.2020 - Ein [Blogartikel](https://donatstudios.com/Go-v2-Modules) diskutiert die etwas
-obskur anmutende Regel der Go-Modulunterstützung für Packages, die die Version 2 oder höher
-erreicht haben. Es werden zwei Wege aufgezeigt, mit denen diese Regel erfüllt werden kann.
-Der Beitrag schließt mit der Forderung, die Regel entweder optional zu machen oder
-alternativ bereits mit den Versionen 0 und 1 zu erzwingen.
 
 [Alle Nachrichten](News)
 

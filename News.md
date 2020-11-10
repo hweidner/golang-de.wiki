@@ -2,6 +2,9 @@
 
 ## 2020
 
+* 10.11.2020 - Am kommenden Donnerstag (12. Nov.) werden zwei neue Go-Versionen 1.15.5
+  und 1.14.12 veröffentlicht. Darin werden bisher nicht näher genannte Sicherheitsprobleme
+  beseitigt.
 * 20.10.2020 - [ko](https://github.com/google/ko) ist ein Tool zur nahtlosen Integration
   in Go geschriebener Tools in eine Kubernetes-Umgebung. Go-Projekte können direkt über
   ihren Import-Path in Kubernetes Deployments eingebunden werden.
