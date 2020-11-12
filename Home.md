@@ -26,6 +26,11 @@ Langzahlarithmetik-Bibliothek math/big. Betroffen sind indirekt auch Public Key
 Verfahren wie crypto/rsa, crypto/dsa und crypto/ecdsa sowie das
 Zertifikatshandling mit crypto/x509.
 
+12.11.2020 - Anlässlich des 11. Geburtstags von Go beleuchtet ein
+[Artikel im Go-Blog](https://blog.golang.org/11years) die Neuerungen der letzten
+12 Monate. Hauptsächlich geht es um Go modules, aber auch die Arbeiten an Generics
+und andere Aktivitäten werden beleuchtet.
+
 10.11.2020 - Am kommenden Donnerstag (12. Nov.) werden zwei neue Go-Versionen 1.15.5
 und 1.14.12 veröffentlicht. Darin werden bisher nicht näher genannte Sicherheitsprobleme
 beseitigt.
