@@ -19,6 +19,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+22.11.2020 - Das Ausflösen von Abhängigkeiten mit `go get` sollte theoretisch
+Code herunterladen und compilieren, ohne ihn auszuführen. In der Praxis fanden
+sich jedoch immer wieder Methoden, um doch etwas auszuführen, und entsprechende
+Sicherheitslücken. Ein [Artikel auf
+Medium](https://medium.com/tempus-ex/gos-recurring-security-problem-2b5339f19216)
+gibt einen Überblick.
+
 12.11.2020 - Das angekündigte [Security Update Go 1.15.5 und
 1.14.12](https://groups.google.com/g/golang-announce/c/NpBGTTmKzpM)
 wurde veröffentlicht. Es behebt einen sicherheitsrelevanten Fehler in der
@@ -34,15 +41,6 @@ und andere Aktivitäten werden beleuchtet.
 10.11.2020 - Am kommenden Donnerstag (12. Nov.) werden zwei neue Go-Versionen 1.15.5
 und 1.14.12 veröffentlicht. Darin werden bisher nicht näher genannte Sicherheitsprobleme
 beseitigt.
-
-20.10.2020 - [ko](https://github.com/google/ko) ist ein Tool zur nahtlosen Integration
-in Go geschriebener Tools in eine Kubernetes-Umgebung. Go-Projekte können direkt über
-ihren Import-Path in Kubernetes Deployments eingebunden werden.
-
-19.10.2020 - In der Oktober-Ausgabe des [TIOBE Index](https://tiobe.com/tiobe-index/)
-belegt Go den 14. Platz und setzt die steigende Tendenz beim Rating fort. Unter den
-modernen Sprachen ist nur noch Swift (Platz 16) in den Top 20 vertreten, weiter hinten
-folgen Rust (25), Dart (26), Julia, Kotlin und D (32-34).
 
 [Alle Nachrichten](News)
 

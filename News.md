@@ -2,6 +2,12 @@
 
 ## 2020
 
+* 22.11.2020 - Das Ausflösen von Abhängigkeiten mit `go get` sollte theoretisch
+  Code herunterladen und compilieren, ohne ihn auszuführen. In der Praxis fanden
+  sich jedoch immer wieder Methoden, um doch etwas auszuführen, und entsprechende
+  Sicherheitslücken. Ein [Artikel auf
+  Medium](https://medium.com/tempus-ex/gos-recurring-security-problem-2b5339f19216)
+  gibt einen Überblick.
 * 12.11.2020 - Das angekündigte [Security Update Go 1.15.5 und
   1.14.12](https://groups.google.com/g/golang-announce/c/NpBGTTmKzpM)
   wurde veröffentlicht. Es behebt einen sicherheitsrelevanten Fehler in der
