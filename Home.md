@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+25.11.2020 - Das in Go geschriebene Mailserver-Monitoring-Tool
+[Lightmeter](https://gitlab.com/lightmeter/controlcenter)
+wurde in Version 1.0 veröffentlicht. 
+
 22.11.2020 - Das Ausflösen von Abhängigkeiten mit `go get` sollte theoretisch
 Code herunterladen und compilieren, ohne ihn auszuführen. In der Praxis fanden
 sich jedoch immer wieder Methoden, um doch etwas auszuführen, und entsprechende
@@ -37,10 +41,6 @@ Zertifikatshandling mit crypto/x509.
 [Artikel im Go-Blog](https://blog.golang.org/11years) die Neuerungen der letzten
 12 Monate. Hauptsächlich geht es um Go modules, aber auch die Arbeiten an Generics
 und andere Aktivitäten werden beleuchtet.
-
-10.11.2020 - Am kommenden Donnerstag (12. Nov.) werden zwei neue Go-Versionen 1.15.5
-und 1.14.12 veröffentlicht. Darin werden bisher nicht näher genannte Sicherheitsprobleme
-beseitigt.
 
 [Alle Nachrichten](News)
 

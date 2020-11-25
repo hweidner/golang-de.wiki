@@ -2,6 +2,9 @@
 
 ## 2020
 
+* 25.11.2020 - Das in Go geschriebene Mailserver-Monitoring-Tool
+  [Lightmeter](https://gitlab.com/lightmeter/controlcenter)
+  wurde in Version 1.0 veröffentlicht. 
 * 22.11.2020 - Das Ausflösen von Abhängigkeiten mit `go get` sollte theoretisch
   Code herunterladen und compilieren, ohne ihn auszuführen. In der Praxis fanden
   sich jedoch immer wieder Methoden, um doch etwas auszuführen, und entsprechende
