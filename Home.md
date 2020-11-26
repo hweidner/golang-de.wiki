@@ -19,23 +19,25 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+27.11.2020 - Nach aktueller Planung erscheinen Generics (type parameters)
+voraussichtlich erstmals in Go 1.18; gemäß des üblichen Zyklus mit zwei
+Releases pro Jahr also im Februar 2022.
+
+26.11.2020 - Am 3. Dezember 2020 findet die ganztägige
+[San Francisco Go Systems Conference](https://systemsconf.io/) als
+Online-Event statt. Die Teilnahme ist kostenlos. Die angegebenen Zeiten
+sind Pacific Time, neun Stunden nach der mitteleuropäischen Zeit.
+
 25.11.2020 - Das in Go geschriebene Mailserver-Monitoring-Tool
 [Lightmeter](https://gitlab.com/lightmeter/controlcenter)
 wurde in Version 1.0 veröffentlicht. 
 
-22.11.2020 - Das Ausflösen von Abhängigkeiten mit `go get` sollte theoretisch
+22.11.2020 - Das Auflösen von Abhängigkeiten mit `go get` sollte theoretisch
 Code herunterladen und compilieren, ohne ihn auszuführen. In der Praxis fanden
 sich jedoch immer wieder Methoden, um doch etwas auszuführen, und entsprechende
 Sicherheitslücken. Ein [Artikel auf
 Medium](https://medium.com/tempus-ex/gos-recurring-security-problem-2b5339f19216)
 gibt einen Überblick.
-
-12.11.2020 - Das angekündigte [Security Update Go 1.15.5 und
-1.14.12](https://groups.google.com/g/golang-announce/c/NpBGTTmKzpM)
-wurde veröffentlicht. Es behebt einen sicherheitsrelevanten Fehler in der
-Langzahlarithmetik-Bibliothek math/big. Betroffen sind indirekt auch Public Key
-Verfahren wie crypto/rsa, crypto/dsa und crypto/ecdsa sowie das
-Zertifikatshandling mit crypto/x509.
 
 12.11.2020 - Anlässlich des 11. Geburtstags von Go beleuchtet ein
 [Artikel im Go-Blog](https://blog.golang.org/11years) die Neuerungen der letzten
