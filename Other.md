@@ -312,6 +312,8 @@ Ruby
 - [How Go language is making Resource Guru a gazillion times faster](http://blog.resourceguruapp.com/go-language-google-cloud-platform/)
 - [From Ruby to Go: a rewrite for the future](https://scoutapm.com/blog/from-ruby-to-go-a-rewrite-for-the-future)
 - [Learn a New Language: Ruby or Go? ](https://dev.to/m_nevin/learn-a-new-language-ruby-or-go-3ifh)
+- Video: [Why GitHub's CLI team switched from Ruby to Go](https://www.youtube.com/watch?v=fuYwyQllMpE) -
+  `hub` ist das GitHub CLI Tool.
 
 Rust
 ----
