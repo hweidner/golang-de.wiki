@@ -2,6 +2,9 @@
 
 ## 2020
 
+*08.12.2020 - Das aktuelle [Humble Bundle "Hacking
+  101"](https://www.humblebundle.com/books/hacking-101-no-starch-press-books)
+  enthält 18 Bücher zum Thema Security, darunter auch _Black Hat Go_.
 * 26.11.2020 - Am 3. Dezember 2020 findet die ganztägige
   [San Francisco Go Systems Conference](https://systemsconf.io/) als
   Online-Event statt. Die Teilnahme ist kostenlos. Die angegebenen Zeiten

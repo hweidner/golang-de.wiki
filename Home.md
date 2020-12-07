@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+08.12.2020 - Das aktuelle [Humble Bundle "Hacking
+101"](https://www.humblebundle.com/books/hacking-101-no-starch-press-books)
+enthält 18 Bücher zum Thema Security, darunter auch _Black Hat Go_.
+
 27.11.2020 - Nach aktueller Planung erscheinen Generics (type parameters)
 voraussichtlich erstmals in Go 1.18; gemäß des üblichen Zyklus mit zwei
 Releases pro Jahr also im Februar 2022.
@@ -38,11 +42,6 @@ sich jedoch immer wieder Methoden, um doch etwas auszuführen, und entsprechende
 Sicherheitslücken. Ein [Artikel auf
 Medium](https://medium.com/tempus-ex/gos-recurring-security-problem-2b5339f19216)
 gibt einen Überblick.
-
-12.11.2020 - Anlässlich des 11. Geburtstags von Go beleuchtet ein
-[Artikel im Go-Blog](https://blog.golang.org/11years) die Neuerungen der letzten
-12 Monate. Hauptsächlich geht es um Go modules, aber auch die Arbeiten an Generics
-und andere Aktivitäten werden beleuchtet.
 
 [Alle Nachrichten](News)
 
