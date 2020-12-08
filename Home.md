@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+08.12.2020 - Im Februar 2021 findet die [FOSDEM](https://fosdem.org/) erstmals
+als reine Online-Konferenz statt. Für den Go Developer Room gibt es jetzt einen
+[Call for Papers](https://github.com/go-devroom/cfp).
+
 08.12.2020 - Das aktuelle [Humble Bundle "Hacking
 101"](https://www.humblebundle.com/books/hacking-101-no-starch-press-books)
 enthält 18 Bücher zum Thema Security, darunter auch _Black Hat Go_.
