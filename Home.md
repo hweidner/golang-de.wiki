@@ -19,6 +19,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+12.12.2020 - Am kommenden Mittwoch (16.12.2020) soll ein sicherheitskritischer
+Fehler in der Bibliothek `golang.org/x/crypto/ssh` beseitigt werden.
+
 08.12.2020 - Im Februar 2021 findet die [FOSDEM](https://fosdem.org/) erstmals
 als reine Online-Konferenz statt. Für den Go Developer Room gibt es jetzt einen
 [Call for Papers](https://github.com/go-devroom/cfp).
@@ -39,13 +42,6 @@ sind Pacific Time, neun Stunden nach der mitteleuropäischen Zeit.
 25.11.2020 - Das in Go geschriebene Mailserver-Monitoring-Tool
 [Lightmeter](https://gitlab.com/lightmeter/controlcenter)
 wurde in Version 1.0 veröffentlicht. 
-
-22.11.2020 - Das Auflösen von Abhängigkeiten mit `go get` sollte theoretisch
-Code herunterladen und compilieren, ohne ihn auszuführen. In der Praxis fanden
-sich jedoch immer wieder Methoden, um doch etwas auszuführen, und entsprechende
-Sicherheitslücken. Ein [Artikel auf
-Medium](https://medium.com/tempus-ex/gos-recurring-security-problem-2b5339f19216)
-gibt einen Überblick.
 
 [Alle Nachrichten](News)
 

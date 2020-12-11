@@ -2,6 +2,8 @@
 
 ## 2020
 
+* 12.12.2020 - Am kommenden Mittwoch (16.12.2020) soll ein sicherheitskritischer
+  Fehler in der Bibliothek `golang.org/x/crypto/ssh` beseitigt werden.
 * 08.12.2020 - Im Februar 2021 findet die [FOSDEM](https://fosdem.org/) erstmals
   als reine Online-Konferenz statt. Für den Go Developer Room gibt es jetzt einen
   [Call for Papers](https://github.com/go-devroom/cfp).
