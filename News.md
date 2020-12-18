@@ -2,6 +2,14 @@
 
 ## 2020
 
+* 18.12.2020 - In einem
+  [Blogartikel](https://mattermost.com/blog/coordinated-disclosure-go-xml-vulnerabilities/)
+  bei Mattermost wird eine Schwachstelle im XML Handling von Go und geeignete
+  Gegenmaßnahmen diskutiert. Mattermost ist eine Open Source Teamchat Software,
+  vergleicbar zu Slack.
+* 18.12.2020 - Es gibt eine erste Betaversion von Go 1.16. Somit sind auch die
+  [vorläufigen Release Notes zu Go 1.16](https://tip.golang.org/doc/go1.16)
+  verfügbar.
 * 12.12.2020 - Am kommenden Mittwoch (16.12.2020) soll ein sicherheitskritischer
   Fehler in der Bibliothek `golang.org/x/crypto/ssh` beseitigt werden.
 * 08.12.2020 - Im Februar 2021 findet die [FOSDEM](https://fosdem.org/) erstmals

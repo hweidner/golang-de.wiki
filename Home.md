@@ -19,6 +19,16 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+18.12.2020 - In einem
+[Blogartikel](https://mattermost.com/blog/coordinated-disclosure-go-xml-vulnerabilities/)
+bei Mattermost wird eine Schwachstelle im XML Handling von Go und geeignete
+Gegenmaßnahmen diskutiert. Mattermost ist eine Open Source Teamchat Software,
+vergleicbar zu Slack.
+
+18.12.2020 - Es gibt eine erste Betaversion von Go 1.16. Somit sind auch die
+[vorläufigen Release Notes zu Go 1.16](https://tip.golang.org/doc/go1.16)
+verfügbar.
+
 12.12.2020 - Am kommenden Mittwoch (16.12.2020) soll ein sicherheitskritischer
 Fehler in der Bibliothek `golang.org/x/crypto/ssh` beseitigt werden.
 
@@ -33,15 +43,6 @@ enthält 18 Bücher zum Thema Security, darunter auch _Black Hat Go_.
 27.11.2020 - Nach aktueller Planung erscheinen Generics (type parameters)
 voraussichtlich erstmals in Go 1.18; gemäß des üblichen Zyklus mit zwei
 Releases pro Jahr also im Februar 2022.
-
-26.11.2020 - Am 3. Dezember 2020 findet die ganztägige
-[San Francisco Go Systems Conference](https://systemsconf.io/) als
-Online-Event statt. Die Teilnahme ist kostenlos. Die angegebenen Zeiten
-sind Pacific Time, neun Stunden nach der mitteleuropäischen Zeit.
-
-25.11.2020 - Das in Go geschriebene Mailserver-Monitoring-Tool
-[Lightmeter](https://gitlab.com/lightmeter/controlcenter)
-wurde in Version 1.0 veröffentlicht. 
 
 [Alle Nachrichten](News)
 
