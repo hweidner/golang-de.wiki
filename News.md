@@ -2,6 +2,14 @@
 
 ## 2020
 
+* 20.12.2020 - Gemäß Ankündigung auf der Seite [godoc.org](https://godoc.org/) wird
+  diese im Frühjahr 2021 abgeschaltet und alle Zugriffe auf [pkg.go.dev](https://pkg.go.dev/)
+  umgeleitet. Diese Seite hat jedoch weiterhin konzeptionelle und technische Mängel und ist
+  kein vollwertiger Ersatz für godoc.org. Als Konsequenz wurde nun die Seite
+  [godocs.io](https://godocs.io/) ins Leben gerufen, die mit einer Version der godoc.org
+  Software von kurz vor der Veröffentlichung von pkg.go.dev arbeitet. Ein
+  [Blogartikel](https://drewdevault.com/2020/12/18/godocs.io.html) erläutert die
+  Hintergründe.
 * 18.12.2020 - In einem
   [Blogartikel](https://mattermost.com/blog/coordinated-disclosure-go-xml-vulnerabilities/)
   bei Mattermost wird eine Schwachstelle im XML Handling von Go und geeignete

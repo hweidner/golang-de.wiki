@@ -19,6 +19,15 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+20.12.2020 - Gemäß Ankündigung auf der Seite [godoc.org](https://godoc.org/) wird
+diese im Frühjahr 2021 abgeschaltet und alle Zugriffe auf [pkg.go.dev](https://pkg.go.dev/)
+umgeleitet. Diese Seite hat jedoch weiterhin konzeptionelle und technische Mängel und ist
+kein vollwertiger Ersatz für godoc.org. Als Konsequenz wurde nun die Seite
+[godocs.io](https://godocs.io/) ins Leben gerufen, die mit einer Version der godoc.org
+Software von kurz vor der Veröffentlichung von pkg.go.dev arbeitet. Ein
+[Blogartikel](https://drewdevault.com/2020/12/18/godocs.io.html) erläutert die
+Hintergründe.
+
 18.12.2020 - In einem
 [Blogartikel](https://mattermost.com/blog/coordinated-disclosure-go-xml-vulnerabilities/)
 bei Mattermost wird eine Schwachstelle im XML Handling von Go und geeignete
@@ -39,10 +48,6 @@ als reine Online-Konferenz statt. Für den Go Developer Room gibt es jetzt einen
 08.12.2020 - Das aktuelle [Humble Bundle "Hacking
 101"](https://www.humblebundle.com/books/hacking-101-no-starch-press-books)
 enthält 18 Bücher zum Thema Security, darunter auch _Black Hat Go_.
-
-27.11.2020 - Nach aktueller Planung erscheinen Generics (type parameters)
-voraussichtlich erstmals in Go 1.18; gemäß des üblichen Zyklus mit zwei
-Releases pro Jahr also im Februar 2022.
 
 [Alle Nachrichten](News)
 
