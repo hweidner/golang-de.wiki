@@ -19,6 +19,15 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+28.12.2020 - Eine der auffälligsten Neuerungen von Go 1.16 ist das Tool
+"go embed" zum Einbetten von Dateien in Go Builds. Ein
+[Tutorial](https://golangtutorial.dev/tips/embed-files-in-go/) zeigt, wie
+es gemacht wird.
+
+27.12.2020 - Für lange Winterabende: die [Playlist der Gophercon
+2020](https://www.youtube.com/playlist?list=PL2ntRZ1ySWBfUint2hCE1JRxRWChloasB)
+auf Youtube.
+
 20.12.2020 - Gemäß Ankündigung auf der Seite [godoc.org](https://godoc.org/) wird
 diese im Frühjahr 2021 abgeschaltet und alle Zugriffe auf [pkg.go.dev](https://pkg.go.dev/)
 umgeleitet. Diese Seite hat jedoch weiterhin konzeptionelle und technische Mängel und ist
@@ -38,16 +47,10 @@ vergleicbar zu Slack.
 [vorläufigen Release Notes zu Go 1.16](https://tip.golang.org/doc/go1.16)
 verfügbar.
 
-12.12.2020 - Am kommenden Mittwoch (16.12.2020) soll ein sicherheitskritischer
-Fehler in der Bibliothek `golang.org/x/crypto/ssh` beseitigt werden.
-
 08.12.2020 - Im Februar 2021 findet die [FOSDEM](https://fosdem.org/) erstmals
 als reine Online-Konferenz statt. Für den Go Developer Room gibt es jetzt einen
 [Call for Papers](https://github.com/go-devroom/cfp).
 
-08.12.2020 - Das aktuelle [Humble Bundle "Hacking
-101"](https://www.humblebundle.com/books/hacking-101-no-starch-press-books)
-enthält 18 Bücher zum Thema Security, darunter auch _Black Hat Go_.
 
 [Alle Nachrichten](News)
 

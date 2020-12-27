@@ -2,6 +2,13 @@
 
 ## 2020
 
+* 28.12.2020 - Eine der auffälligsten Neuerungen von Go 1.16 ist das Tool
+  "go embed" zum Einbetten von Dateien in Go Builds. Ein
+  [Tutorial](https://golangtutorial.dev/tips/embed-files-in-go/) zeigt, wie
+  es gemacht wird.
+* 27.12.2020 - Für lange Winterabende: die [Playlist der Gophercon
+  2020](https://www.youtube.com/playlist?list=PL2ntRZ1ySWBfUint2hCE1JRxRWChloasB)
+  auf Youtube.
 * 20.12.2020 - Gemäß Ankündigung auf der Seite [godoc.org](https://godoc.org/) wird
   diese im Frühjahr 2021 abgeschaltet und alle Zugriffe auf [pkg.go.dev](https://pkg.go.dev/)
   umgeleitet. Diese Seite hat jedoch weiterhin konzeptionelle und technische Mängel und ist
