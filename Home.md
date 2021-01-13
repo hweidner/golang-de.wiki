@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+13.01.2021 - Am kommenden Dienstag wird es zwei neue Go Minor-Releases 1.15.7
+und 1.14.14 geben. Darin werden bisher nicht näher benannte Sicherheitsprobleme
+behoben.
+
 12.01.2021 - Generics in Go werden konkret. Das Go Team hat ein formales
 [Proposal für generics in Go](https://blog.golang.org/generics-proposal)
 eingereicht. Im günstigsten Fall könnten Generics bereits in Go 1.18
