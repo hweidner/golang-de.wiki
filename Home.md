@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+12.01.2021 - Generics in Go werden konkret. Das Go Team hat ein formales
+[Proposal für generics in Go](https://blog.golang.org/generics-proposal)
+eingereicht. Im günstigsten Fall könnten Generics bereits in Go 1.18
+aufgenommen sein.
+
 28.12.2020 - Eine der auffälligsten Neuerungen von Go 1.16 ist das Tool
 "go embed" zum Einbetten von Dateien in Go Builds. Ein
 [Tutorial](https://golangtutorial.dev/tips/embed-files-in-go/) zeigt, wie
@@ -36,21 +41,6 @@ kein vollwertiger Ersatz für godoc.org. Als Konsequenz wurde nun die Seite
 Software von kurz vor der Veröffentlichung von pkg.go.dev arbeitet. Ein
 [Blogartikel](https://drewdevault.com/2020/12/18/godocs.io.html) erläutert die
 Hintergründe.
-
-18.12.2020 - In einem
-[Blogartikel](https://mattermost.com/blog/coordinated-disclosure-go-xml-vulnerabilities/)
-bei Mattermost wird eine Schwachstelle im XML Handling von Go und geeignete
-Gegenmaßnahmen diskutiert. Mattermost ist eine Open Source Teamchat Software,
-vergleicbar zu Slack.
-
-18.12.2020 - Es gibt eine erste Betaversion von Go 1.16. Somit sind auch die
-[vorläufigen Release Notes zu Go 1.16](https://tip.golang.org/doc/go1.16)
-verfügbar.
-
-08.12.2020 - Im Februar 2021 findet die [FOSDEM](https://fosdem.org/) erstmals
-als reine Online-Konferenz statt. Für den Go Developer Room gibt es jetzt einen
-[Call for Papers](https://github.com/go-devroom/cfp).
-
 
 [Alle Nachrichten](News)
 

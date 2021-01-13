@@ -2,6 +2,10 @@
 
 ## 2020
 
+* 12.01.2021 - Generics in Go werden konkret. Das Go Team hat ein formales
+  [Proposal für generics in Go](https://blog.golang.org/generics-proposal)
+  eingereicht. Im günstigsten Fall könnten Generics bereits in Go 1.18
+  aufgenommen sein.
 * 28.12.2020 - Eine der auffälligsten Neuerungen von Go 1.16 ist das Tool
   "go embed" zum Einbetten von Dateien in Go Builds. Ein
   [Tutorial](https://golangtutorial.dev/tips/embed-files-in-go/) zeigt, wie
