@@ -2,6 +2,10 @@
 
 ## 2021
 
+* 19.01.2021 - Die angekündigten Sicherheitsupdates Go 1.15.7 und 1.14.14 wurden
+  freigegeben. Darin wurde ein Fehler behoben, der dazu führte, dass beim Kommando
+  `go get` möglicherweise fremder Programmcode ausgeführt wurde. Das Problem
+  betrifft hauptsächlich Windows, unter speziellen Umständen aber auch Linux.
 * 13.01.2021 - Am kommenden Dienstag wird es zwei neue Go Minor-Releases 1.15.7
   und 1.14.14 geben. Darin werden bisher nicht näher benannte Sicherheitsprobleme
   behoben.

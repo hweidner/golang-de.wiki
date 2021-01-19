@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+19.01.2021 - Die angekündigten Sicherheitsupdates Go 1.15.7 und 1.14.14 wurden
+freigegeben. Darin wurde ein Fehler behoben, der dazu führte, dass beim Kommando
+`go get` möglicherweise fremder Programmcode ausgeführt wurde. Das Problem
+betrifft hauptsächlich Windows, unter speziellen Umständen aber auch Linux.
+
 13.01.2021 - Am kommenden Dienstag wird es zwei neue Go Minor-Releases 1.15.7
 und 1.14.14 geben. Darin werden bisher nicht näher benannte Sicherheitsprobleme
 behoben.
@@ -36,15 +41,6 @@ es gemacht wird.
 27.12.2020 - Für lange Winterabende: die [Playlist der Gophercon
 2020](https://www.youtube.com/playlist?list=PL2ntRZ1ySWBfUint2hCE1JRxRWChloasB)
 auf Youtube.
-
-20.12.2020 - Gemäß Ankündigung auf der Seite [godoc.org](https://godoc.org/) wird
-diese im Frühjahr 2021 abgeschaltet und alle Zugriffe auf [pkg.go.dev](https://pkg.go.dev/)
-umgeleitet. Diese Seite hat jedoch weiterhin konzeptionelle und technische Mängel und ist
-kein vollwertiger Ersatz für godoc.org. Als Konsequenz wurde nun die Seite
-[godocs.io](https://godocs.io/) ins Leben gerufen, die mit einer Version der godoc.org
-Software von kurz vor der Veröffentlichung von pkg.go.dev arbeitet. Ein
-[Blogartikel](https://drewdevault.com/2020/12/18/godocs.io.html) erläutert die
-Hintergründe.
 
 [Alle Nachrichten](News)
 
