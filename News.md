@@ -13,7 +13,7 @@
   Existenz war die Vermeidung zyklischer Abhängigkeiten zwischen den Packages
   `io` und `os`. Es hat sich aber gezeigt, dass keine Abhängigkeiten zu `os`
   mehr nötig sind und alle Funktionen nach `io` verschoben werden können.
-* 21.01.2021 - In einem [log-Artikel](https://blog.golang.org/path-security)
+* 21.01.2021 - In einem [Blog-Artikel](https://blog.golang.org/path-security)
   beschreibt das Go-Team die gestern geschlossene Sicherheitslücke im Zusammenhang
   mit `go get`.
 * 19.01.2021 - Die angekündigten Sicherheitsupdates Go 1.15.7 und 1.14.14 wurden
