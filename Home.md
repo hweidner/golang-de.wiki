@@ -19,6 +19,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+21.01.2021 - [ownCloud](https://owncloud.com/) hat eine erste Demoversion
+seines neuen Produktes
+[ownCloud Infinite Scale veröffentlicht](https://heise.de/-5029244).
+Im Gegensatz zum klassischen ownCloud wurde OCIS in Go statt PHP
+geschrieben, basiert auf Microservices und einer skaliarbaren Infrastruktur.
+Die Abhängigkeit von einer externen Datenbank wurde entfernt.
+
 21.01.2021 - Russ Cox vom Go-Team [schlägt vor, das Package `io/ioutil`
 abzukündigen](https://github.com/golang/go/issues/40025). Der Grund für seine
 Existenz war die Vermeidung zyklischer Abhängigkeiten zwischen den Packages
@@ -42,11 +49,6 @@ behoben.
 [Proposal für generics in Go](https://blog.golang.org/generics-proposal)
 eingereicht. Im günstigsten Fall könnten Generics bereits in Go 1.18
 aufgenommen sein.
-
-28.12.2020 - Eine der auffälligsten Neuerungen von Go 1.16 ist das Tool
-"go embed" zum Einbetten von Dateien in Go Builds. Ein
-[Tutorial](https://golangtutorial.dev/tips/embed-files-in-go/) zeigt, wie
-es gemacht wird.
 
 [Alle Nachrichten](News)
 

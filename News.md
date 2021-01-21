@@ -2,6 +2,12 @@
 
 ## 2021
 
+* 21.01.2021 - [ownCloud](https://owncloud.com/) hat eine erste Demoversion
+  seines neuen Produktes
+  [ownCloud Infinite Scale veröffentlicht](https://heise.de/-5029244).
+  Im Gegensatz zum klassischen ownCloud wurde OCIS in Go statt PHP
+  geschrieben, basiert auf Microservices und einer skaliarbaren Infrastruktur.
+  Die Abhängigkeit von einer externen Datenbank wurde entfernt.
 * 21.01.2021 - Russ Cox vom Go-Team [schlägt vor, das Package `io/ioutil`
   abzukündigen](https://github.com/golang/go/issues/40025). Der Grund für seine
   Existenz war die Vermeidung zyklischer Abhängigkeiten zwischen den Packages
