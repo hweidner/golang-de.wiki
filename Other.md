@@ -34,6 +34,8 @@ Allgemeines
   tool](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-2903-5)
   vergleicht Laufzeitverhalten und Speicherverbrauch einer Bio-Informatik-Anwendung zwischen
   C++17, Java und Go.
+- [Web Framework Benchmarks](https://www.techempower.com/benchmarks/) vergleicht Web Frameworks
+  in verschiedenen Programmiersprachen miteinander.
 
 Algol
 -----
