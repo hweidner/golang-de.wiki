@@ -19,6 +19,16 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+21.01.2021 - Russ Cox vom Go-Team [schlägt vor, das Package `io/ioutil`
+abzukündigen](https://github.com/golang/go/issues/40025). Der Grund für seine
+Existenz war die Vermeidung zyklischer Abhängigkeiten zwischen den Packages
+`io` und `os`. Es hat sich aber gezeigt, dass keine Abhängigkeiten zu `os`
+mehr nötig sind und alle Funktionen nach `io` verschoben werden können.
+
+21.01.2021 - In einem [log-Artikel](https://blog.golang.org/path-security)
+beschreibt das Go-Team die gestern geschlossene Sicherheitslücke im Zusammenhang
+mit `go get`.
+
 19.01.2021 - Die angekündigten Sicherheitsupdates Go 1.15.7 und 1.14.14 wurden
 freigegeben. Darin wurde ein Fehler behoben, der dazu führte, dass beim Kommando
 `go get` möglicherweise fremder Programmcode ausgeführt wurde. Das Problem
@@ -37,10 +47,6 @@ aufgenommen sein.
 "go embed" zum Einbetten von Dateien in Go Builds. Ein
 [Tutorial](https://golangtutorial.dev/tips/embed-files-in-go/) zeigt, wie
 es gemacht wird.
-
-27.12.2020 - Für lange Winterabende: die [Playlist der Gophercon
-2020](https://www.youtube.com/playlist?list=PL2ntRZ1ySWBfUint2hCE1JRxRWChloasB)
-auf Youtube.
 
 [Alle Nachrichten](News)
 

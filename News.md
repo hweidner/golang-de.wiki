@@ -2,6 +2,14 @@
 
 ## 2021
 
+* 21.01.2021 - Russ Cox vom Go-Team [schlägt vor, das Package `io/ioutil`
+  abzukündigen](https://github.com/golang/go/issues/40025). Der Grund für seine
+  Existenz war die Vermeidung zyklischer Abhängigkeiten zwischen den Packages
+  `io` und `os`. Es hat sich aber gezeigt, dass keine Abhängigkeiten zu `os`
+  mehr nötig sind und alle Funktionen nach `io` verschoben werden können.
+* 21.01.2021 - In einem [log-Artikel](https://blog.golang.org/path-security)
+  beschreibt das Go-Team die gestern geschlossene Sicherheitslücke im Zusammenhang
+  mit `go get`.
 * 19.01.2021 - Die angekündigten Sicherheitsupdates Go 1.15.7 und 1.14.14 wurden
   freigegeben. Darin wurde ein Fehler behoben, der dazu führte, dass beim Kommando
   `go get` möglicherweise fremder Programmcode ausgeführt wurde. Das Problem
