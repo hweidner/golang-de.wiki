@@ -13,51 +13,6 @@ Externe Links zu Go
   mit Installationshinweisen, Literaturliste und Linksammlung.
 - [Golang: Die einfache Programmiersprache aus dem Hause Google](https://www.ionos.de/digitalguide/server/knowhow/golang/)
 
-Ressourcen und Community
-------------------------
-
-- Diskussionsforum
-  [Die Programmiersprache Go](https://mewe.com/group/5c4b0dcb1c1ea52d0c45b6b0)
-  ([Einladung](https://mewe.com/join/golang-de))
-  im sozialen Netzwerk [MeWe](https://mewe.com/)
-  (Teilnahme erfordert eine kostenlose Mitgliedschaft).
-- Diskussionsgruppe
-  [Go Programmiersprache](https://www.xing.com/net/pri8236eex/go-sprache/)
-  auf [Xing](https://www.xing.com/) (Teilnahme erfordert eine
-  kostenlose Mitgliedschaft).
-
-Presseartikel
--------------
-
-- [Go-Channel von Golem](https://www.golem.de/specials/go/)
-- [Mit Go getaggte Artikel beim Linux-Magazin](http://www.linux-magazin.de/tag/go/)
-- [Go-Channel von JAXenter](https://jaxenter.de/tag/go)
-
-Usergroups / Meetups
---------------------
-
-- [Aachen](https://www.meetup.com/de-DE/Gophers-Aachen/)
-  ([Google Plus](https://plus.google.com/communities/116272759718686417490))
-- [Aschaffenburg](https://www.meetup.com/de-DE/Gophers-Aschaffenburg/)
-- [Berlin](http://www.meetup.com/golang-users-berlin/)
-  ([Google Plus](https://plus.google.com/114206505697282885347))
-- [Bochum/Ruhrgebiet](https://www.meetup.com/de-DE/Golang-Ruhr/)
-- [Darmstadt](https://www.meetup.com/de-DE/Gophers-Darmstadt/)
-- [Dresden](https://www.meetup.com/de-DE/Dresden-Go-Programming-Language-Meetup/)
-- [Düsseldorf/Rhein-Ruhr)](https://www.meetup.com/de-DE/Go-Usergroup-Rhein-Ruhr/)
-  ([eigene Homepage](https://go-rr.org/))
-- [Frankfurt](https://www.meetup.com/de-DE/gophers-frm/)
-- [Hamburg](http://www.meetup.com/Go-User-Group-Hamburg/)
-- [Hannover](https://www.meetup.com/de-DE/Hannover-Gophers/)
-- [Karlsruhe](https://www.meetup.com/de-DE/Karlsruhe-Golang-Meetup/)
-- [Köln/Bonn](http://www.meetup.com/de/Golang-Cologne/)
-- [München](http://www.meetup.com/Munich-Gophers-Go-User-Group/)
-- [Münster](https://www.meetup.com/de-DE/Munster-Gophers/)
-- [Nürnberg](https://www.meetup.com/de-DE/Golang-Nuernberg/)
-- [Stuttgart](https://www.meetup.com/de-DE/Stuttgart-Gophers/)
-- [Wolfsburg](https://www.meetup.com/de-DE/Wolfsburg-Gophers/)
-- [Zürich](http://www.meetup.com/Zurich-Gophers/)
-
 Einführung und Tutorials
 ------------------------
 
@@ -74,7 +29,6 @@ Einführung und Tutorials
 - [Go-Tour](https://go-tour-de.appspot.com/welcome/1), die deutsche
   Übersetzung der [Tour of Go](https://tour.golang.org/)
 - [Go lernen an ein paar verregneten Tagen](https://www.innoq.com/de/blog/go-lernen-an-ein-paar-verregneten-Tagen/)
-
 
 Weiterführende Artikel
 ----------------------
@@ -99,6 +53,7 @@ Weiterführende Artikel
 - [Vorteile und Nachteile von
   Golang](https://www.yuhiro.de/vorteile-und-nachteile-von-golang-go-die-google-programmiersprache/)
 - [Hidden Champion - SQLite Datenbanken in Go](https://www.innoq.com/de/blog/sqlite-and-go/)
+- [Interfaces in Go: reine Typsache](https://heise.de/-5027258)
 
 Vorträge auf FLOSS-Events
 -------------------------
@@ -161,4 +116,48 @@ Wissenschaftliche Arbeiten und Lehre
 - [Einführung in die Programmierung mit Go](http://www.sepl.informatik.uni-frankfurt.de/2014-ws/b-ps2/skriptum.pdf),
   Vorlesungsskript an der Uni Frankfurt, 2015
   ([Folien dazu](http://www.sepl.informatik.uni-frankfurt.de/2014-ws/b-ps2/folien-01.pdf))
+
+Presseartikel
+-------------
+
+- [Go-Channel von Golem](https://www.golem.de/specials/go/)
+- [Mit Go getaggte Artikel beim Linux-Magazin](http://www.linux-magazin.de/tag/go/)
+- [Go-Channel von JAXenter](https://jaxenter.de/tag/go)
+
+Communities
+-----------
+
+- Diskussionsforum
+  [Die Programmiersprache Go](https://mewe.com/group/5c4b0dcb1c1ea52d0c45b6b0)
+  ([Einladung](https://mewe.com/join/golang-de))
+  im sozialen Netzwerk [MeWe](https://mewe.com/)
+  (Teilnahme erfordert eine kostenlose Mitgliedschaft).
+- Diskussionsgruppe
+  [Go Programmiersprache](https://www.xing.com/net/pri8236eex/go-sprache/)
+  auf [Xing](https://www.xing.com/) (Teilnahme erfordert eine
+  kostenlose Mitgliedschaft).
+- [Online-Ressourcen über Go](https://geekflare.com/de/learn-golang/)
+
+Usergroups / Meetups
+--------------------
+
+- [Aachen](https://www.meetup.com/de-DE/Gophers-Aachen/)
+- [Aschaffenburg](https://www.meetup.com/de-DE/Gophers-Aschaffenburg/)
+- [Berlin](http://www.meetup.com/golang-users-berlin/)
+- [Bochum/Ruhrgebiet](https://www.meetup.com/de-DE/Golang-Ruhr/)
+- [Darmstadt](https://www.meetup.com/de-DE/Gophers-Darmstadt/)
+- [Dresden](https://www.meetup.com/de-DE/Dresden-Go-Programming-Language-Meetup/)
+- [Düsseldorf/Rhein-Ruhr)](https://www.meetup.com/de-DE/Go-Usergroup-Rhein-Ruhr/)
+  ([eigene Homepage](https://go-rr.org/))
+- [Frankfurt](https://www.meetup.com/de-DE/gophers-frm/)
+- [Hamburg](http://www.meetup.com/Go-User-Group-Hamburg/)
+- [Hannover](https://www.meetup.com/de-DE/Hannover-Gophers/)
+- [Karlsruhe](https://www.meetup.com/de-DE/Karlsruhe-Golang-Meetup/)
+- [Köln/Bonn](http://www.meetup.com/de/Golang-Cologne/)
+- [München](http://www.meetup.com/Munich-Gophers-Go-User-Group/)
+- [Münster](https://www.meetup.com/de-DE/Munster-Gophers/)
+- [Nürnberg](https://www.meetup.com/de-DE/Golang-Nuernberg/)
+- [Stuttgart](https://www.meetup.com/de-DE/Stuttgart-Gophers/)
+- [Wolfsburg](https://www.meetup.com/de-DE/Wolfsburg-Gophers/)
+- [Zürich](http://www.meetup.com/Zurich-Gophers/)
 
