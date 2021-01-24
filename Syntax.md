@@ -35,14 +35,14 @@ Anhand dieses Programms sieht man einige Eigenschaften von Go:
 -   **Kommentare** werden, wie in C++, entweder zeilenweise mit //
     eingeleitet oder zeilenübergreifend mit /\* begonnen und
     \*/ beendet.
--   Jede Quelltextdatei gehört zu einem **Modul (Package)**. Ein Modul
+-   Jede Quelltextdatei gehört zu einem **Package**. Ein Package
     kann aus einer oder mehrerer Dateien bestehen. Die erste Zeile einer
-    Quelltextdatei gibt an, zu welchem Modul die Datei gehört. Ein
-    Programm (command) muss mindestens das Modul `main` definieren, und
+    Quelltextdatei gibt an, zu welchem Package die Datei gehört. Ein
+    Programm (command) muss mindestens das Package `main` definieren, und
     darin muss es eine Funktion `main` geben. Eine Bibliothek (library)
-    hat kein Modul `main`.
--   In einer Quelltextdatei können **andere Module importiert** werden,
-    um auf deren Funktionen zuzugreifen. Hier wird das Modul
+    hat kein Package `main`.
+-   In einer Quelltextdatei können **andere Packages importiert** werden,
+    um auf deren Funktionen zuzugreifen. Hier wird das Package
     [**`fmt`**](https://golang.org/pkg/fmt/)
     (formatted I/O) importiert; es beinhaltet Funktion für die
     formatierte Ein- und Ausgabe.
@@ -50,7 +50,7 @@ Anhand dieses Programms sieht man einige Eigenschaften von Go:
     Hauptfunktion `main` wird zu Beginn eines Programmes aufgerufen. Der
     Inhalt der Funktion wird, wie in C/C++ oder Java, in geschweifte
     Klammern { } eingeschlossen.
--   Beim **Zugriff auf Funktionen eines Moduls** wird der Modulname
+-   Beim **Zugriff auf Funktionen eines Package** wird der Package-Name
     (hier: `fmt`) dem Funktionsnamen (hier: `Println`) vorangestellt. Die
     Funktion wird für die Ausgabe beliebiger Daten auf der
     Standardausgabe verwendet; sie setzt automatisch einen Zeilenumbruch
@@ -59,34 +59,39 @@ Anhand dieses Programms sieht man einige Eigenschaften von Go:
     Anweisungen können aber in einer Zeile geschrieben werden; sie
     werden dann durch das Semikolon getrennt.
 
-Module
-------
+Packages
+--------
 
-Ein Go-Programm kann in mehrere Module (Packages) unterteilt werden.
-Bei einem ausführbaren Programm (command) muss mindestens das Modul
+Ein Go-Programm kann in mehrere Packages unterteilt werden.
+Bei einem ausführbaren Programm (command) muss mindestens das Package
 `main` vorhanden sein. Eine Bibliothek besteht i.d.R. aus einem
-Modul, kann aber auch mehrere (interne) Module beinhalten.
+package, kann aber auch mehrere (interne) Packages beinhalten.
 
-Innerhalb eines Moduls werden Variablen, Konstanten, Funktionen, Typen,
+Innerhalb eines Package werden Variablen, Konstanten, Funktionen, Typen,
 Methoden und Interfaces definiert. Nur wenn deren Name mit einem
 Großbuchstaben beginnt, sind sie "exportiert", d.h. von außen (in anderen
-Modulen, die dieses Modul importieren) sichtbar. Ansonsten können die
-Bezeichner nur innerhalb des Moduls verwendet werden.
+Packages, die dieses Package importieren) sichtbar. Ansonsten können die
+Bezeichner nur innerhalb des Package verwendet werden.
 
-Andere Module werden mit `import "Modul"` eingebunden. Es dürfen nur
-Module eingebunden werden, die auch tatsächlich benutzt werden. Ein
+Andere Package werden mit `import "Package"` eingebunden. Es dürfen nur
+Packages eingebunden werden, die auch tatsächlich benutzt werden. Ein
 zyklisches Einbinden ist nicht erlaubt; wenn also Package A ein Package
 B importiert, darf B weder direkt noch indirekt A importieren.
 
-Ein Modul kann aus einer oder mehrerer Dateien bestehen. Üblicherweise
+Ein Package kann aus einer oder mehrerer Dateien bestehen. Üblicherweise
 befinden sich diese im selben Verzeichnis, und der Name des
-Verzeichnisses entspricht dem Modulnamen.
+Verzeichnisses entspricht dem Package-Namen.
 
-Module werden mit vollem Pfadnamen importiert, z.B. `import "net/http"`.
-Bei der Benutzung der Funktion wird nur der Modulname angegeben, z.B.
+Packages werden mit vollem Pfadnamen importiert, z.B. `import "net/http"`.
+Bei der Benutzung der Funktion wird nur der Package-Name angegeben, z.B.
 `http.ListenAndServe()`. Bei Mehrdeutigkeiten ist es möglich, den
 Namespace lokal umzuschreiben, z.B. durch `import rnd crypto/rand`. Die
 Funktionen der Bibliothek sind nun mit `rnd.Name()` erreichbar.
+
+Seit Go 1.11 gibt es das Konzept der **Module**. Ein Modul besteht aus einem
+oder mehreren Packages. Zudem enthält die Modulspezifikation eine Angabe der
+vorausgesetzten Go-Version sowie Versionsbezeichnungen der abhängigen
+Module. Zu Modulen wird es hier demnächst einen eigenen Artikel geben.
 
 Skalare Datentypen
 ------------------
@@ -190,8 +195,8 @@ definiert die Konstanten Sonntag, Montag, …, Samstag zu den Zahlenwerten
     wiederholt sich die Zuweisung der letzten Zeile. Somit werden in
     diesem Beispiel die Wochentage aufsteigend durchnummeriert.
 -   Nur Konstantennamen, die mit einem Großbuchstaben beginnen, sind
-    außerhalb des Moduls sichtbar. Andere können nur innerhalb des
-    selben Moduls benutzt werden. Das gleiche gilt für Variablen,
+    außerhalb des Packages sichtbar. Andere können nur innerhalb des
+    selben Packages benutzt werden. Das gleiche gilt für Variablen,
     Funktionen und selbstdefinierte Typen.
 
 ### Zeiger
