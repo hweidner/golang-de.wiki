@@ -2,6 +2,9 @@
 
 ## 2021
 
+* 28.01.2021 - Das
+  [Progamm für den Go Devroom](https://fosdem.org/2021/schedule/track/go/)
+  bei der [FOSDEM 2021](https://fosdem.org/2021/) ist nun online.
 * 28.01.2021 - Es gibt einen ersten Release Candidate für Go 1.16. Die
   [vorläufigen Release Notes](https://tip.golang.org/doc/go1.16) beschreiben
   die Neuerungen.
