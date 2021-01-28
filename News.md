@@ -2,6 +2,9 @@
 
 ## 2021
 
+* 28.01.2021 - Es gibt einen ersten Release Candidate für Go 1.16. Die
+  [vorläufigen Release Notes](https://tip.golang.org/doc/go1.16) beschreiben
+  die Neuerungen.
 * 21.01.2021 - [ownCloud](https://owncloud.com/) hat eine erste Demoversion
   seines neuen Produktes
   [ownCloud Infinite Scale veröffentlicht](https://heise.de/-5029244).

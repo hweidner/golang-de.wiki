@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+28.01.2021 - Es gibt einen ersten Release Candidate für Go 1.16. Die
+[vorläufigen Release Notes](https://tip.golang.org/doc/go1.16) beschreiben
+die Neuerungen.
+
 21.01.2021 - [ownCloud](https://owncloud.com/) hat eine erste Demoversion
 seines neuen Produktes
 [ownCloud Infinite Scale veröffentlicht](https://heise.de/-5029244).
@@ -40,15 +44,6 @@ mit `go get`.
 freigegeben. Darin wurde ein Fehler behoben, der dazu führte, dass beim Kommando
 `go get` möglicherweise fremder Programmcode ausgeführt wurde. Das Problem
 betrifft hauptsächlich Windows, unter speziellen Umständen aber auch Linux.
-
-13.01.2021 - Am kommenden Dienstag wird es zwei neue Go Minor-Releases 1.15.7
-und 1.14.14 geben. Darin werden bisher nicht näher benannte Sicherheitsprobleme
-behoben.
-
-12.01.2021 - Generics in Go werden konkret. Das Go Team hat ein formales
-[Proposal für generics in Go](https://blog.golang.org/generics-proposal)
-eingereicht. Im günstigsten Fall könnten Generics bereits in Go 1.18
-aufgenommen sein.
 
 [Alle Nachrichten](News)
 
