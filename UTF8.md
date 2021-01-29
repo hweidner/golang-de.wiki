@@ -1,9 +1,13 @@
 Unicode, UTF-8, Strings und Byte Slices
 =======================================
 
-Go-Quelltexte sind [per Definition](https://golang.org/ref/spec#Source_code_representation)
-in UTF-8. Damit sind auch String-Literale, wie sie in Quelltexten vorkommen,
-UTF-8.
+## String-Literale und UTF-8
+
+Go-Quelltexte sind
+[per Definition](https://golang.org/ref/spec#Source_code_representation) in
+[UTF-8](https://de.wikipedia.org/wiki/UTF-8), einer weit verbreiteten Kodierung
+des [Unicode](https://de.wikipedia.org/wiki/UTF-8) Zeichenvorrats.
+Damit sind auch String-Literale, wie sie in Quelltexten vorkommen, UTF-8.
 
 	text := "aö世界."
 
@@ -34,6 +38,8 @@ Der ```range``` Operator iteriert also über die Unicode Codepunkte des UTF-8
 Strings und gibt jeweils die Byte-Position des Zeichens (als Variable vom
 Typ ```int```) und das Zeichen als Unicode (Typ ```rune``` bzw. ```int32```) zurück.
 
+## Unicode-Codepunkte
+
 Wenn man lieber direkt mit Unicode arbeiten möchte, bietet Go die
 Möglichkeit, einen String von UTF-8 nach Unicode zu konvertieren:
 
@@ -55,9 +61,11 @@ ergibt die Ausgabe:
 In Unicode ist der Text also nur noch fünf Zeichen lang, und der ```range```
 Operator iteriert über die die fünf Elemente des ```[]rune``` Slice. Als
 Unicode belegt der Text allerdings intern 20 Bytes (fünf Codepunkte zu je
-vier Bytes), während der String in UTF-8 nur zehn Bytes lang ist. Die Konvertierung
-von ```string``` nach ```[]rune``` erfordert intern immer ein Umkopieren
-der Daten.
+vier Bytes), während der String in UTF-8 nur zehn Bytes lang ist.
+Die Konvertierung von ```string``` nach ```[]rune``` erfordert intern immer
+ein Umkopieren der Daten.
+
+## Byte Slices
 
 Ebenso lässt sich ein String in seine Byte-Repräsentation umwandeln:
 
@@ -85,3 +93,9 @@ Der Slice ist also, wie der String, 10 Zeichen lang. Der ```range```
 Operator iteriert aber über jedes einzelne Zeichen; diese sind u.U.
 nicht-druckbare Zeichen, daher werden sie in diesem Beispiel als
 Dezimalzahl ausgegeben.
+
+## Weitere Informationen
+
+  * [Was man über Unicode wissen sollte](https://heise.de/-5029776)
+  * [The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets (No Excuses!)](https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/)
+
