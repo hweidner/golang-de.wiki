@@ -19,6 +19,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+29.01.2021 - Neben dem Einbetten von Dateien ist das neue
+Package [`io/fs`](https://tip.golang.org/pkg/io/fs/) eine der auffälligsten
+Änderungen in Go 1.16. Ein
+[Blogartikel](https://benjamincongdon.me/blog/2021/01/21/A-Tour-of-Go-116s-iofs-package)
+erläutert die Anwendung.
+
 29.01.2021 - Die [Tour of Go](https://tour.golang.org/) ist ein
 niederschwelliger Einstieg in Go, muss aber, da sie im Go Playground
 stattfindet, viele Themen auslassen: Arbeit mit Dateien, Projektstruktur
