@@ -147,7 +147,7 @@ Usergroups / Meetups
 - [Bochum/Ruhrgebiet](https://www.meetup.com/de-DE/Golang-Ruhr/)
 - [Darmstadt](https://www.meetup.com/de-DE/Gophers-Darmstadt/)
 - [Dresden](https://www.meetup.com/de-DE/Dresden-Go-Programming-Language-Meetup/)
-- [Düsseldorf/Rhein-Ruhr)](https://www.meetup.com/de-DE/Go-Usergroup-Rhein-Ruhr/)
+- [Düsseldorf/Rhein-Ruhr](https://www.meetup.com/de-DE/Go-Usergroup-Rhein-Ruhr/)
   ([eigene Homepage](https://go-rr.org/))
 - [Frankfurt](https://www.meetup.com/de-DE/gophers-frm/)
 - [Hamburg](http://www.meetup.com/Go-User-Group-Hamburg/)

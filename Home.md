@@ -19,6 +19,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+29.01.2021 - Die "Tour of Go" ist ein niederschwelliger Einstieg in Go, muss
+aber, da sie im Go Playground stattfindet, viele Themen auslassen: Arbeit mit
+Dateien, Projektstruktur und die vielen Kommandos der Go Toolchain.
+Ein alternativer Einstieg ist
+[Learn Go in ~5mins](https://gist.github.com/prologic/5f6afe9c1b98016ca278f4d507e65510)
+mit Beispielen auf dem eigenen Rechner.
+
 28.01.2021 - Das
 [Progamm für den Go Devroom](https://fosdem.org/2021/schedule/track/go/)
 bei der [FOSDEM 2021](https://fosdem.org/2021/) ist nun online.
@@ -43,11 +50,6 @@ mehr nötig sind und alle Funktionen nach `io` verschoben werden können.
 21.01.2021 - In einem [Blog-Artikel](https://blog.golang.org/path-security)
 beschreibt das Go-Team die gestern geschlossene Sicherheitslücke im Zusammenhang
 mit `go get`.
-
-19.01.2021 - Die angekündigten Sicherheitsupdates Go 1.15.7 und 1.14.14 wurden
-freigegeben. Darin wurde ein Fehler behoben, der dazu führte, dass beim Kommando
-`go get` möglicherweise fremder Programmcode ausgeführt wurde. Das Problem
-betrifft hauptsächlich Windows, unter speziellen Umständen aber auch Linux.
 
 [Alle Nachrichten](News)
 

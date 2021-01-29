@@ -2,6 +2,12 @@
 
 ## 2021
 
+* 29.01.2021 - Die "Tour of Go" ist ein niederschwelliger Einstieg in Go, muss
+  aber, da sie im Go Playground stattfindet, viele Themen auslassen: Arbeit mit
+  Dateien, Projektstruktur und die vielen Kommandos der Go Toolchain.
+  Ein alternativer Einstieg ist
+  [Learn Go in ~5mins](https://gist.github.com/prologic/5f6afe9c1b98016ca278f4d507e65510)
+  mit Beispielen auf dem eigenen Rechner.
 * 28.01.2021 - Das
   [Progamm für den Go Devroom](https://fosdem.org/2021/schedule/track/go/)
   bei der [FOSDEM 2021](https://fosdem.org/2021/) ist nun online.
