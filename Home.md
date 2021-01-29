@@ -19,10 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
-29.01.2021 - Die "Tour of Go" ist ein niederschwelliger Einstieg in Go, muss
-aber, da sie im Go Playground stattfindet, viele Themen auslassen: Arbeit mit
-Dateien, Projektstruktur und die vielen Kommandos der Go Toolchain.
-Ein alternativer Einstieg ist
+29.01.2021 - Die [Tour of Go](https://tour.golang.org/) ist ein
+niederschwelliger Einstieg in Go, muss aber, da sie im Go Playground
+stattfindet, viele Themen auslassen: Arbeit mit Dateien, Projektstruktur
+und die vielen Kommandos der Go Toolchain. Ein alternativer Einstieg ist
 [Learn Go in ~5mins](https://gist.github.com/prologic/5f6afe9c1b98016ca278f4d507e65510)
 mit Beispielen auf dem eigenen Rechner.
 
