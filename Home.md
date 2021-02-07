@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+07.02.2021 - Die bekannte, auf BSD Unix basierende Firewall-Distribution
+[pfSense](https://www.pfsense.org/) hat angekündigt, [ihr webbasiertes GUI von PHP nach Go zu
+migrieren](https://www.netgate.com/blog/pfsense-plus-pfsense-ce-dev-insights-direction.html).
+
 29.01.2021 - Neben dem Einbetten von Dateien ist das neue
 Package [`io/fs`](https://tip.golang.org/pkg/io/fs/) eine der auffälligsten
 Änderungen in Go 1.16. Ein
@@ -46,16 +50,6 @@ seines neuen Produktes
 Im Gegensatz zum klassischen ownCloud wurde OCIS in Go statt PHP
 geschrieben, basiert auf Microservices und einer skaliarbaren Infrastruktur.
 Die Abhängigkeit von einer externen Datenbank wurde entfernt.
-
-21.01.2021 - Russ Cox vom Go-Team [schlägt vor, das Package `io/ioutil`
-abzukündigen](https://github.com/golang/go/issues/40025). Der Grund für seine
-Existenz war die Vermeidung zyklischer Abhängigkeiten zwischen den Packages
-`io` und `os`. Es hat sich aber gezeigt, dass keine Abhängigkeiten zu `os`
-mehr nötig sind und alle Funktionen nach `io` verschoben werden können.
-
-21.01.2021 - In einem [Blog-Artikel](https://blog.golang.org/path-security)
-beschreibt das Go-Team die gestern geschlossene Sicherheitslücke im Zusammenhang
-mit `go get`.
 
 [Alle Nachrichten](News)
 

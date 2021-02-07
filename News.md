@@ -2,6 +2,9 @@
 
 ## 2021
 
+* 07.02.2021 - Die bekannte, auf BSD Unix basierende Firewall-Distribution
+  [pfSense](https://www.pfsense.org/) hat angekündigt, [ihr webbasiertes GUI von PHP nach Go zu
+  migrieren](https://www.netgate.com/blog/pfsense-plus-pfsense-ce-dev-insights-direction.html).
 * 29.01.2021 - Neben dem Einbetten von Dateien ist das neue
   Package [`io/fs`](https://tip.golang.org/pkg/io/fs/) eine der auffälligsten
   Änderungen in Go 1.16. Ein
