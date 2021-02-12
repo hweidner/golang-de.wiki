@@ -2,6 +2,10 @@
 
 ## 2021
 
+* 12.02.2021 - Der
+  [Designvorschlag für Generics in Go](https://github.com/golang/go/issues/43651)
+  wurde nun in GitHub mit dem Tag "Proposal-Accepted" versehen. Gemäß Planung sind
+  Generics frühestens Go 1.18 zu erwarten.
 * 07.02.2021 - Die bekannte, auf BSD Unix basierende Firewall-Distribution
   [pfSense](https://www.pfsense.org/) hat angekündigt, [ihr webbasiertes GUI von PHP nach Go zu
   migrieren](https://www.netgate.com/blog/pfsense-plus-pfsense-ce-dev-insights-direction.html).

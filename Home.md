@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+12.02.2021 - Der
+[Designvorschlag für Generics in Go](https://github.com/golang/go/issues/43651)
+wurde nun in GitHub mit dem Tag "Proposal-Accepted" versehen. Gemäß Planung sind
+Generics frühestens Go 1.18 zu erwarten.
+
 07.02.2021 - Die bekannte, auf BSD Unix basierende Firewall-Distribution
 [pfSense](https://www.pfsense.org/) hat angekündigt, [ihr webbasiertes GUI von PHP nach Go zu
 migrieren](https://www.netgate.com/blog/pfsense-plus-pfsense-ce-dev-insights-direction.html).
@@ -36,20 +41,9 @@ und die vielen Kommandos der Go Toolchain. Ein alternativer Einstieg ist
 [Learn Go in ~5mins](https://gist.github.com/prologic/5f6afe9c1b98016ca278f4d507e65510)
 mit Beispielen auf dem eigenen Rechner.
 
-28.01.2021 - Das
-[Progamm für den Go Devroom](https://fosdem.org/2021/schedule/track/go/)
-bei der [FOSDEM 2021](https://fosdem.org/2021/) ist nun online.
-
 28.01.2021 - Es gibt einen ersten Release Candidate für Go 1.16. Die
 [vorläufigen Release Notes](https://tip.golang.org/doc/go1.16) beschreiben
 die Neuerungen.
-
-21.01.2021 - [ownCloud](https://owncloud.com/) hat eine erste Demoversion
-seines neuen Produktes
-[ownCloud Infinite Scale veröffentlicht](https://heise.de/-5029244).
-Im Gegensatz zum klassischen ownCloud wurde OCIS in Go statt PHP
-geschrieben, basiert auf Microservices und einer skaliarbaren Infrastruktur.
-Die Abhängigkeit von einer externen Datenbank wurde entfernt.
 
 [Alle Nachrichten](News)
 
