@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+16.02.2021 - Heute wurde [Go 1.16 veröffentlicht](https://blog.golang.org/go1.16).
+Das Release bietet viele kleine Verbesserungen, aber kaum auffällige Neuerungen.
+Die sichtbarste Änderung dürfte `go embed` sein, mit dem sich Dateien in Go
+Binaries einbetten lassen.
+
 12.02.2021 - Der
 [Designvorschlag für Generics in Go](https://github.com/golang/go/issues/43651)
 wurde nun in GitHub mit dem Tag "Proposal-Accepted" versehen. Gemäß Planung sind
@@ -40,10 +45,6 @@ stattfindet, viele Themen auslassen: Arbeit mit Dateien, Projektstruktur
 und die vielen Kommandos der Go Toolchain. Ein alternativer Einstieg ist
 [Learn Go in ~5mins](https://gist.github.com/prologic/5f6afe9c1b98016ca278f4d507e65510)
 mit Beispielen auf dem eigenen Rechner.
-
-28.01.2021 - Es gibt einen ersten Release Candidate für Go 1.16. Die
-[vorläufigen Release Notes](https://tip.golang.org/doc/go1.16) beschreiben
-die Neuerungen.
 
 [Alle Nachrichten](News)
 
