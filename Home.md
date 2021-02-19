@@ -19,6 +19,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+19.02.2021 - Ein Artikel im Go-Blog informiert über die [Weiterentwicklung der
+Modulunterstützung](https://blog.golang.org/go116-module-changes) in Go 1.16
+
 16.02.2021 - Heute wurde [Go 1.16 veröffentlicht](https://blog.golang.org/go1.16).
 Das Release bietet viele kleine Verbesserungen, aber kaum auffällige Neuerungen.
 Die sichtbarste Änderung dürfte `go embed` sein, mit dem sich Dateien in Go
