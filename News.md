@@ -2,6 +2,10 @@
 
 ## 2021
 
+* 03.03.2021 - Laut WinFuture ist Go in den letzten vier Jahren zum
+  [Lieblings-Tools der Malware-Entwickler](https://winfuture.de/news,121508.html)
+  geworden. Als Gründe werden die gute Portabilität von Go-Code und die Schwierigkeiten
+  beim Reverse Engineering eines Go-Binaries genannt.
 * 19.02.2021 - Ein Artikel im Go-Blog informiert über die [Weiterentwicklung der
   Modulunterstützung](https://blog.golang.org/go116-module-changes) in Go 1.16
 * 16.02.2021 - Heute wurde [Go 1.16 veröffentlicht](https://blog.golang.org/go1.16).

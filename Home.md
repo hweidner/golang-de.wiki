@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+03.03.2021 - Laut WinFuture ist Go in den letzten vier Jahren zum
+[Lieblings-Tools der Malware-Entwickler](https://winfuture.de/news,121508.html)
+geworden. Als Gründe werden die gute Portabilität von Go-Code und die Schwierigkeiten
+beim Reverse Engineering eines Go-Binaries genannt.
+
 19.02.2021 - Ein Artikel im Go-Blog informiert über die [Weiterentwicklung der
 Modulunterstützung](https://blog.golang.org/go116-module-changes) in Go 1.16
 
@@ -35,19 +40,6 @@ Generics frühestens Go 1.18 zu erwarten.
 07.02.2021 - Die bekannte, auf BSD Unix basierende Firewall-Distribution
 [pfSense](https://www.pfsense.org/) hat angekündigt, [ihr webbasiertes GUI von PHP nach Go zu
 migrieren](https://www.netgate.com/blog/pfsense-plus-pfsense-ce-dev-insights-direction.html).
-
-29.01.2021 - Neben dem Einbetten von Dateien ist das neue
-Package [`io/fs`](https://tip.golang.org/pkg/io/fs/) eine der auffälligsten
-Änderungen in Go 1.16. Ein
-[Blogartikel](https://benjamincongdon.me/blog/2021/01/21/A-Tour-of-Go-116s-iofs-package)
-erläutert die Anwendung.
-
-29.01.2021 - Die [Tour of Go](https://tour.golang.org/) ist ein
-niederschwelliger Einstieg in Go, muss aber, da sie im Go Playground
-stattfindet, viele Themen auslassen: Arbeit mit Dateien, Projektstruktur
-und die vielen Kommandos der Go Toolchain. Ein alternativer Einstieg ist
-[Learn Go in ~5mins](https://gist.github.com/prologic/5f6afe9c1b98016ca278f4d507e65510)
-mit Beispielen auf dem eigenen Rechner.
 
 [Alle Nachrichten](News)
 
