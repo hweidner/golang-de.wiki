@@ -2,6 +2,9 @@
 
 ## 2021
 
+* 05.03.2021 - Am kommenden Mittwoch werden die Go Releases 1.16.1 und 1.15.9
+  veröffentlicht. Darin sollen bisher nicht benannte sicherheitskritische Fehler
+  behoben werden.
 * 03.03.2021 - Laut WinFuture ist Go in den letzten vier Jahren zum
   [Lieblings-Tools der Malware-Entwickler](https://winfuture.de/news,121508.html)
   geworden. Als Gründe werden die gute Portabilität von Go-Code und die Schwierigkeiten

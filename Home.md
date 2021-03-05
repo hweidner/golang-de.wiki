@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+05.03.2021 - Am kommenden Mittwoch werden die Go Releases 1.16.1 und 1.15.9
+veröffentlicht. Darin sollen bisher nicht benannte sicherheitskritische Fehler
+behoben werden.
+
 03.03.2021 - Laut WinFuture ist Go in den letzten vier Jahren zum
 [Lieblings-Tools der Malware-Entwickler](https://winfuture.de/news,121508.html)
 geworden. Als Gründe werden die gute Portabilität von Go-Code und die Schwierigkeiten
@@ -36,10 +40,6 @@ Binaries einbetten lassen.
 [Designvorschlag für Generics in Go](https://github.com/golang/go/issues/43651)
 wurde nun in GitHub mit dem Tag "Proposal-Accepted" versehen. Gemäß Planung sind
 Generics frühestens Go 1.18 zu erwarten.
-
-07.02.2021 - Die bekannte, auf BSD Unix basierende Firewall-Distribution
-[pfSense](https://www.pfsense.org/) hat angekündigt, [ihr webbasiertes GUI von PHP nach Go zu
-migrieren](https://www.netgate.com/blog/pfsense-plus-pfsense-ce-dev-insights-direction.html).
 
 [Alle Nachrichten](News)
 
