@@ -2,6 +2,10 @@
 
 ## 2021
 
+* 10.03.2021 - Die angekündigten Security Releases Go 1.16.1 und 1.15.9 sind jetzt
+  verfügbar. Darin sind zwei Probleme in der Standard Library behoben:
+  `encoding/xml` konnte unter bestimmten Umständen beim Decodieren von XML
+  Strukturen geraten, `archive/zip` mit einer Panic abstürzen.
 * 05.03.2021 - Am kommenden Mittwoch werden die Go Releases 1.16.1 und 1.15.9
   veröffentlicht. Darin sollen bisher nicht benannte sicherheitskritische Fehler
   behoben werden.

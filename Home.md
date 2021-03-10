@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+10.03.2021 - Die angekündigten Security Releases Go 1.16.1 und 1.15.9 sind jetzt
+verfügbar. Darin sind zwei Probleme in der Standard Library behoben:
+`encoding/xml` konnte unter bestimmten Umständen beim Decodieren von XML
+Strukturen geraten, `archive/zip` mit einer Panic abstürzen.
+
 05.03.2021 - Am kommenden Mittwoch werden die Go Releases 1.16.1 und 1.15.9
 veröffentlicht. Darin sollen bisher nicht benannte sicherheitskritische Fehler
 behoben werden.
@@ -35,11 +40,6 @@ Modulunterstützung](https://blog.golang.org/go116-module-changes) in Go 1.16
 Das Release bietet viele kleine Verbesserungen, aber kaum auffällige Neuerungen.
 Die sichtbarste Änderung dürfte `go embed` sein, mit dem sich Dateien in Go
 Binaries einbetten lassen.
-
-12.02.2021 - Der
-[Designvorschlag für Generics in Go](https://github.com/golang/go/issues/43651)
-wurde nun in GitHub mit dem Tag "Proposal-Accepted" versehen. Gemäß Planung sind
-Generics frühestens Go 1.18 zu erwarten.
 
 [Alle Nachrichten](News)
 
