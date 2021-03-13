@@ -19,6 +19,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+14.03.2021 - Im Blog von Tailscale beschreibt Brad Fitzpatrick den für
+Tailscale geschriebenen
+[Datentyp für IP-Adressen](https://tailscale.com/blog/netaddr-new-ip-type-for-go/)
+in Go. Das Posting erklärt nicht nur den Zweck und die Vorteile des neuen
+Typs, sondern liefert ganz generell eine Checkliste für gutes Design von
+Datentypen.
+
 10.03.2021 - Die angekündigten Security Releases Go 1.16.1 und 1.15.9 sind jetzt
 verfügbar. Darin sind zwei Probleme in der Standard Library behoben:
 `encoding/xml` konnte unter bestimmten Umständen beim Decodieren von XML
