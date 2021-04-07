@@ -19,6 +19,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+08.04.2021 - Go und Rust werden oft als Konkurrenten angesehen. Tatsächlich
+überschneiden sich die Einsatzbereiche nur wenig. Der Artikel
+[Rust vs. Go: Why They’re Better
+Together](https://thenewstack.io/rust-vs-go-why-theyre-better-together/)
+zeigt die Einsatzbereiche auf.
+
 14.03.2021 - Im Blog von Tailscale beschreibt Brad Fitzpatrick den für
 Tailscale geschriebenen
 [Datentyp für IP-Adressen](https://tailscale.com/blog/netaddr-new-ip-type-for-go/)
@@ -30,23 +36,6 @@ Datentypen.
 verfügbar. Darin sind zwei Probleme in der Standard Library behoben:
 `encoding/xml` konnte unter bestimmten Umständen beim Decodieren von XML
 Strukturen geraten, `archive/zip` mit einer Panic abstürzen.
-
-05.03.2021 - Am kommenden Mittwoch werden die Go Releases 1.16.1 und 1.15.9
-veröffentlicht. Darin sollen bisher nicht benannte sicherheitskritische Fehler
-behoben werden.
-
-03.03.2021 - Laut WinFuture ist Go in den letzten vier Jahren zum
-[Lieblings-Tools der Malware-Entwickler](https://winfuture.de/news,121508.html)
-geworden. Als Gründe werden die gute Portabilität von Go-Code und die Schwierigkeiten
-beim Reverse Engineering eines Go-Binaries genannt.
-
-19.02.2021 - Ein Artikel im Go-Blog informiert über die [Weiterentwicklung der
-Modulunterstützung](https://blog.golang.org/go116-module-changes) in Go 1.16
-
-16.02.2021 - Heute wurde [Go 1.16 veröffentlicht](https://blog.golang.org/go1.16).
-Das Release bietet viele kleine Verbesserungen, aber kaum auffällige Neuerungen.
-Die sichtbarste Änderung dürfte `go embed` sein, mit dem sich Dateien in Go
-Binaries einbetten lassen.
 
 [Alle Nachrichten](News)
 

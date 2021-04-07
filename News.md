@@ -2,6 +2,11 @@
 
 ## 2021
 
+* 08.04.2021 - Go und Rust werden oft als Konkurrenten angesehen. Tatsächlich
+  überschneiden sich die Einsatzbereiche nur wenig. Der Artikel
+  [Rust vs. Go: Why They’re Better
+  Together](https://thenewstack.io/rust-vs-go-why-theyre-better-together/)
+  zeigt die Einsatzbereiche auf.
 * 14.03.2021 - Im Blog von Tailscale beschreibt Brad Fitzpatrick den für
   Tailscale geschriebenen
   [Datentyp für IP-Adressen](https://tailscale.com/blog/netaddr-new-ip-type-for-go/)
