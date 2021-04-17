@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+17.04.2021 - Ein immer wiederkehrendes Thema ist die Größe compilierter
+Go-Programme. [Eine Analyse von
+CockroachDB](https://www.cockroachlabs.com/blog/go-file-size-update/)
+zeigt den aktuellen Stand und einige Merkwürdigkeiten auf.
+
 08.04.2021 - Go und Rust werden oft als Konkurrenten angesehen. Tatsächlich
 überschneiden sich die Einsatzbereiche nur wenig. Der Artikel
 [Rust vs. Go: Why They’re Better
@@ -31,11 +36,6 @@ Tailscale geschriebenen
 in Go. Das Posting erklärt nicht nur den Zweck und die Vorteile des neuen
 Typs, sondern liefert ganz generell eine Checkliste für gutes Design von
 Datentypen.
-
-10.03.2021 - Die angekündigten Security Releases Go 1.16.1 und 1.15.9 sind jetzt
-verfügbar. Darin sind zwei Probleme in der Standard Library behoben:
-`encoding/xml` konnte unter bestimmten Umständen beim Decodieren von XML
-Strukturen geraten, `archive/zip` mit einer Panic abstürzen.
 
 [Alle Nachrichten](News)
 

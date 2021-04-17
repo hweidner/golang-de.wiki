@@ -291,6 +291,7 @@ Python
 - [Golang vs Python: Which One is Better?](https://medium.com/@priyapatil2020/golang-vs-python-which-one-is-better-d2c4405eff99)
 - [Go vs Python](https://bitfieldconsulting.com/golang/go-vs-python)
 - [Golang vs Python: Complete Comparison with their Top Frameworks](https://www.brsoftech.com/blog/golang-vs-python-with-frameworks/)
+- [Faster Python with Go shared objects (the easy way)](https://blog.kchung.co/faster-python-with-go-shared-objects/)
 
 Ruby
 ----

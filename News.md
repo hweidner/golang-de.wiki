@@ -2,6 +2,10 @@
 
 ## 2021
 
+* 17.04.2021 - Ein immer wiederkehrendes Thema ist die Größe compilierter
+  Go-Programme. [Eine Analyse von
+  CockroachDB](https://www.cockroachlabs.com/blog/go-file-size-update/)
+  zeigt den aktuellen Stand und einige Merkwürdigkeiten auf.
 * 08.04.2021 - Go und Rust werden oft als Konkurrenten angesehen. Tatsächlich
   überschneiden sich die Einsatzbereiche nur wenig. Der Artikel
   [Rust vs. Go: Why They’re Better
