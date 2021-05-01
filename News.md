@@ -2,6 +2,12 @@
 
 ## 2021
 
+* 01.05.2021 - Zu den zu erwartenden Änderungen in Go 1.17 gehört die Umstellung
+  auf eine
+  [registerbasierte Parameterübergabe](https://github.com/golang/go/issues/40724)
+  bei Funktionsaufrufen, vorerst nur auf der amd64 Plattform. Der erste Prototyp
+  verspricht eine mittlere Verbesserung der Performance von 6,5%. Einige Projekte
+  kommen auf deutlich höhere Werte.
 * 17.04.2021 - Ein immer wiederkehrendes Thema ist die Größe compilierter
   Go-Programme. [Eine Analyse von
   CockroachDB](https://www.cockroachlabs.com/blog/go-file-size-update/)
