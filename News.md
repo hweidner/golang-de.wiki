@@ -2,6 +2,11 @@
 
 ## 2021
 
+* 06.05.2021 - Heute wurden Go 1.16.4 und 1.15.12 veröffentlicht.
+  Die Releases beheben verschiedene Fehler, darunter auch
+  [einen sicherheitsrelevanten](https://golang.org/issue/45710).
+  Entsprechend der neuen [Security Policy](https://golang.org/issue/44918)
+  wurde das Release nicht mehr, wie bisher, eine Woche vorher angekündigt.
 * 01.05.2021 - Zu den zu erwartenden Änderungen in Go 1.17 gehört die Umstellung
   auf eine
   [registerbasierte Parameterübergabe](https://github.com/golang/go/issues/40724)

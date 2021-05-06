@@ -19,6 +19,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.05.2021 - Heute wurden Go 1.16.4 und 1.15.12 veröffentlicht.
+Die Releases beheben verschiedene Fehler, darunter auch
+[einen sicherheitsrelevanten](https://golang.org/issue/45710).
+Entsprechend der neuen [Security Policy](https://golang.org/issue/44918)
+wurde das Release nicht mehr, wie bisher, eine Woche vorher angekündigt.
+
 01.05.2021 - Zu den zu erwartenden Änderungen in Go 1.17 gehört die Umstellung
 auf eine
 [registerbasierte Parameterübergabe](https://github.com/golang/go/issues/40724)
@@ -36,13 +42,6 @@ zeigt den aktuellen Stand und einige Merkwürdigkeiten auf.
 [Rust vs. Go: Why They’re Better
 Together](https://thenewstack.io/rust-vs-go-why-theyre-better-together/)
 zeigt die Einsatzbereiche auf.
-
-14.03.2021 - Im Blog von Tailscale beschreibt Brad Fitzpatrick den für
-Tailscale geschriebenen
-[Datentyp für IP-Adressen](https://tailscale.com/blog/netaddr-new-ip-type-for-go/)
-in Go. Das Posting erklärt nicht nur den Zweck und die Vorteile des neuen
-Typs, sondern liefert ganz generell eine Checkliste für gutes Design von
-Datentypen.
 
 [Alle Nachrichten](News)
 
