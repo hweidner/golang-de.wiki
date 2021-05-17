@@ -19,6 +19,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+18.05.2021 - Eine (bisher) sechsteilige Artikelserie beschreibt das Erstellen von
+[REST Servers in Go](https://eli.thegreenplace.net/2021/rest-servers-in-go-part-1-standard-library/).
+
+18.05.2021 - Ein kurzes [Go Modules Cheat Sheet](https://encore.dev/guide/go.mod)
+enthält das Wichtigste zur Arbeit mit Go Modules.
+
 06.05.2021 - Heute wurden Go 1.16.4 und 1.15.12 veröffentlicht.
 Die Releases beheben verschiedene Fehler, darunter auch
 [einen sicherheitsrelevanten](https://golang.org/issue/45710).
@@ -36,12 +42,6 @@ kommen auf deutlich höhere Werte.
 Go-Programme. [Eine Analyse von
 CockroachDB](https://www.cockroachlabs.com/blog/go-file-size-update/)
 zeigt den aktuellen Stand und einige Merkwürdigkeiten auf.
-
-08.04.2021 - Go und Rust werden oft als Konkurrenten angesehen. Tatsächlich
-überschneiden sich die Einsatzbereiche nur wenig. Der Artikel
-[Rust vs. Go: Why They’re Better
-Together](https://thenewstack.io/rust-vs-go-why-theyre-better-together/)
-zeigt die Einsatzbereiche auf.
 
 [Alle Nachrichten](News)
 

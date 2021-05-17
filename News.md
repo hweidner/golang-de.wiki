@@ -2,6 +2,10 @@
 
 ## 2021
 
+* 18.05.2021 - Eine (bisher) sechsteilige Artikelserie beschreibt das Erstellen von
+  [REST Servers in Go](https://eli.thegreenplace.net/2021/rest-servers-in-go-part-1-standard-library/).
+* 18.05.2021 - Ein kurzes [Go Modules Cheat Sheet](https://encore.dev/guide/go.mod)
+  enthält das Wichtigste zur Arbeit mit Go Modules.
 * 06.05.2021 - Heute wurden Go 1.16.4 und 1.15.12 veröffentlicht.
   Die Releases beheben verschiedene Fehler, darunter auch
   [einen sicherheitsrelevanten](https://golang.org/issue/45710).
