@@ -2,6 +2,9 @@
 
 ## 2021
 
+* 21.05.2021 - [godocs.io six months later](https://drewdevault.com/2021/05/07/godocs.io-six-months-later.html)
+  beschreibt die Neuerungen von [godocs.io](https://godocs.io/) im ersten halben
+  Jahr nach dem Fork von godoc.org. U.a. werden jetzt auch Go Moduls unterstützt.
 * 18.05.2021 - Eine (bisher) sechsteilige Artikelserie beschreibt das Erstellen von
   [REST Servers in Go](https://eli.thegreenplace.net/2021/rest-servers-in-go-part-1-standard-library/).
 * 18.05.2021 - Ein kurzes [Go Modules Cheat Sheet](https://encore.dev/guide/go.mod)
