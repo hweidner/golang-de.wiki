@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+03.06.2021 - Heute wurden Go 1.16.5 und 1.15.13 veröffentlicht. Die Releases beheben
+mehrere kleinere Sicherheitsschwäche in den Bibliotheken für Langzahlen, Netzwerkfunktionen
+und der Behandlung von ZIP-Dateien.
+
 21.05.2021 - [godocs.io six months later](https://drewdevault.com/2021/05/07/godocs.io-six-months-later.html)
 beschreibt die Neuerungen von [godocs.io](https://godocs.io/) im ersten halben
 Jahr nach dem Fork von godoc.org. U.a. werden jetzt auch Go Moduls unterstützt.
@@ -34,18 +38,6 @@ Die Releases beheben verschiedene Fehler, darunter auch
 [einen sicherheitsrelevanten](https://golang.org/issue/45710).
 Entsprechend der neuen [Security Policy](https://golang.org/issue/44918)
 wurde das Release nicht mehr, wie bisher, eine Woche vorher angekündigt.
-
-01.05.2021 - Zu den zu erwartenden Änderungen in Go 1.17 gehört die Umstellung
-auf eine
-[registerbasierte Parameterübergabe](https://github.com/golang/go/issues/40724)
-bei Funktionsaufrufen, vorerst nur auf der amd64 Plattform. Der erste Prototyp
-verspricht eine mittlere Verbesserung der Performance von 6,5%. Einige Projekte
-kommen auf deutlich höhere Werte.
-
-17.04.2021 - Ein immer wiederkehrendes Thema ist die Größe compilierter
-Go-Programme. [Eine Analyse von
-CockroachDB](https://www.cockroachlabs.com/blog/go-file-size-update/)
-zeigt den aktuellen Stand und einige Merkwürdigkeiten auf.
 
 [Alle Nachrichten](News)
 

@@ -2,6 +2,9 @@
 
 ## 2021
 
+* 03.06.2021 - Heute wurden Go 1.16.5 und 1.15.13 veröffentlicht. Die Releases beheben
+  mehrere kleinere Sicherheitsschwäche in den Bibliotheken für Langzahlen, Netzwerkfunktionen
+  und der Behandlung von ZIP-Dateien.
 * 21.05.2021 - [godocs.io six months later](https://drewdevault.com/2021/05/07/godocs.io-six-months-later.html)
   beschreibt die Neuerungen von [godocs.io](https://godocs.io/) im ersten halben
   Jahr nach dem Fork von godoc.org. U.a. werden jetzt auch Go Moduls unterstützt.
