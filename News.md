@@ -2,6 +2,9 @@
 
 ## 2021
 
+* 05.06.2021 - Für das kürzlich offiziell standardisiere neue Internet-Transportprotokoll
+  [Quic](https://heise.de/-6058718) gibt es mit [Quiwi](https://github.com/goburrow/quic)
+  bereits eine Implementierung in Go.
 * 05.06.2021 - Das
   [Go Performance Tools Cheat Sheet](https://steveazz.xyz/blog/go-performance-tools-cheat-sheet/)
   gibt einen schnellen Überblick über die Möglichkeiten zum Performance Tuning in Go
