@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+05.06.2021 - Das
+[Go Performance Tools Cheat Sheet](https://steveazz.xyz/blog/go-performance-tools-cheat-sheet/)
+gibt einen schnellen Überblick über die Möglichkeiten zum Performance Tuning in Go
+Entwicklungsprojekten.
+
 03.06.2021 - Heute wurden Go 1.16.5 und 1.15.13 veröffentlicht. Die Releases beheben
 mehrere kleinere Sicherheitsschwäche in den Bibliotheken für Langzahlen, Netzwerkfunktionen
 und der Behandlung von ZIP-Dateien.
@@ -32,12 +37,6 @@ Jahr nach dem Fork von godoc.org. U.a. werden jetzt auch Go Moduls unterstützt.
 
 18.05.2021 - Ein kurzes [Go Modules Cheat Sheet](https://encore.dev/guide/go.mod)
 enthält das Wichtigste zur Arbeit mit Go Modules.
-
-06.05.2021 - Heute wurden Go 1.16.4 und 1.15.12 veröffentlicht.
-Die Releases beheben verschiedene Fehler, darunter auch
-[einen sicherheitsrelevanten](https://golang.org/issue/45710).
-Entsprechend der neuen [Security Policy](https://golang.org/issue/44918)
-wurde das Release nicht mehr, wie bisher, eine Woche vorher angekündigt.
 
 [Alle Nachrichten](News)
 

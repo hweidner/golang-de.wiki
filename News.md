@@ -2,6 +2,10 @@
 
 ## 2021
 
+* 05.06.2021 - Das
+  [Go Performance Tools Cheat Sheet](https://steveazz.xyz/blog/go-performance-tools-cheat-sheet/)
+  gibt einen schnellen Überblick über die Möglichkeiten zum Performance Tuning in Go
+  Entwicklungsprojekten.
 * 03.06.2021 - Heute wurden Go 1.16.5 und 1.15.13 veröffentlicht. Die Releases beheben
   mehrere kleinere Sicherheitsschwäche in den Bibliotheken für Langzahlen, Netzwerkfunktionen
   und der Behandlung von ZIP-Dateien.
