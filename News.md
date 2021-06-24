@@ -2,6 +2,9 @@
 
 ## 2021
 
+* 24.06.2021 - Das Go Blog kündigt die Einführung des [Go Collective auf
+  Stackoverflow](https://blog.golang.org/stackoverflow) an. Dabei handelt es sich
+  um eine Einstiegsseite für Fragen und Antworten zu Go.
 * 05.06.2021 - Für das kürzlich offiziell standardisiere neue Internet-Transportprotokoll
   [Quic](https://heise.de/-6058718) gibt es mit [Quiwi](https://github.com/goburrow/quic)
   bereits eine Implementierung in Go.

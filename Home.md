@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+24.06.2021 - Das Go Blog kündigt die Einführung des [Go Collective auf
+Stackoverflow](https://blog.golang.org/stackoverflow) an. Dabei handelt es sich
+um eine Einstiegsseite für Fragen und Antworten zu Go.
+
 05.06.2021 - Für das kürzlich offiziell standardisiere neue Internet-Transportprotokoll
 [QUIC](https://heise.de/-6058718) gibt es mit [Quiwi](https://github.com/goburrow/quic)
 bereits eine Implementierung in Go.
@@ -31,16 +35,6 @@ Entwicklungsprojekten.
 03.06.2021 - Heute wurden Go 1.16.5 und 1.15.13 veröffentlicht. Die Releases beheben
 mehrere kleinere Sicherheitsschwäche in den Bibliotheken für Langzahlen, Netzwerkfunktionen
 und der Behandlung von ZIP-Dateien.
-
-21.05.2021 - [godocs.io six months later](https://drewdevault.com/2021/05/07/godocs.io-six-months-later.html)
-beschreibt die Neuerungen von [godocs.io](https://godocs.io/) im ersten halben
-Jahr nach dem Fork von godoc.org. U.a. werden jetzt auch Go Moduls unterstützt.
-
-18.05.2021 - Eine (bisher) sechsteilige Artikelserie beschreibt das Erstellen von
-[REST Servers in Go](https://eli.thegreenplace.net/2021/rest-servers-in-go-part-1-standard-library/).
-
-18.05.2021 - Ein kurzes [Go Modules Cheat Sheet](https://encore.dev/guide/go.mod)
-enthält das Wichtigste zur Arbeit mit Go Modules.
 
 [Alle Nachrichten](News)
 
