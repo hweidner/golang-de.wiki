@@ -2,6 +2,10 @@
 
 ## 2021
 
+* 30.06.2021 - In seinem Blog [research!rsc](https://research.swtch.com/hwmm) diskutiert
+  Russ Cox aus dem Go Kernteam die unterschiedlichen Garantien von CPU-Architekturen in
+  Bezug auf parallele Speicherzugriffe (hardware memory models). Im zweiten Teil soll es
+  um andere Programmiersprachen, im dritten Teil dann speziell um Go gehen.
 * 24.06.2021 - Das Go Blog kündigt die Einführung des [Go Collective auf
   Stackoverflow](https://blog.golang.org/stackoverflow) an. Dabei handelt es sich
   um eine Einstiegsseite für Fragen und Antworten zu Go.
