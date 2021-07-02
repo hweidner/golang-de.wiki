@@ -36,6 +36,7 @@ Allgemeines
   C++17, Java und Go.
 - [Web Framework Benchmarks](https://www.techempower.com/benchmarks/) vergleicht Web Frameworks
   in verschiedenen Programmiersprachen miteinander.
+- [Performance comparison: counting words in Python, Go, C++, C, AWK, Forth, and Rust](https://benhoyt.com/writings/count-words/)
 
 Algol
 -----
