@@ -345,6 +345,7 @@ Rust
 - [Which Programming Language to Choose Between Go & Rust](https://morioh.com/p/2bf15115d666)
 - [Go vs Rust Web Development : Which One to Choose?](https://codism.io/go-vs-rust-web-development-which-one-to-choose)
 - [Rust vs. Go: Why They’re Better Together](https://thenewstack.io/rust-vs-go-why-theyre-better-together/)
+- [Why Go and not Rust?](https://medium.com/khanakia/why-go-and-not-rust-a8baeb3c55b)
 
 Scala
 -----
