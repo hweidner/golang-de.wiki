@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+13.07.2021 - Heute wurden
+[Go 1.16.6 und 1.15.14](https://groups.google.com/g/golang-announce/c/n9FxMelZGAQ)
+veröffentlicht. Die Releases beheben ein
+[Sicherheitsproblem im Umgang mit TLS-Zertifikaten](https://github.com/golang/go/issues/47143).
+
 30.06.2021 - In seinem Blog [research!rsc](https://research.swtch.com/hwmm) diskutiert
 Russ Cox aus dem Go Kernteam die unterschiedlichen Garantien von CPU-Architekturen in
 Bezug auf parallele Speicherzugriffe (hardware memory models). Im zweiten Teil soll es
@@ -36,10 +41,6 @@ bereits eine Implementierung in Go.
 [Go Performance Tools Cheat Sheet](https://steveazz.xyz/blog/go-performance-tools-cheat-sheet/)
 gibt einen schnellen Überblick über die Möglichkeiten zum Performance Tuning in Go
 Entwicklungsprojekten.
-
-03.06.2021 - Heute wurden Go 1.16.5 und 1.15.13 veröffentlicht. Die Releases beheben
-mehrere kleinere Sicherheitsschwäche in den Bibliotheken für Langzahlen, Netzwerkfunktionen
-und der Behandlung von ZIP-Dateien.
 
 [Alle Nachrichten](News)
 
