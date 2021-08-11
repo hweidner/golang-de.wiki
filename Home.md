@@ -19,6 +19,15 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+11.08.2021 - Bei der diesjährigen
+[Entwicklerbefragung](https://insights.stackoverflow.com/survey/2021)
+von Stackoverflow belegt Go hinter Python, Java- und Typescript den vierten Platz in
+der Kategorie "Most wanted technologies" sowie den zehnten Platz bei den "Most loved
+technologies".
+
+06.08.2021 - Die neuen Go Releases 1.16.7 und 1.15.15 beinhalten neben kleinen Bugfixes
+einen Security-relevanten Patch in der Bibliothek net/http/httputil.
+
 13.07.2021 - Heute wurden
 [Go 1.16.6 und 1.15.14](https://groups.google.com/g/golang-announce/c/n9FxMelZGAQ)
 veröffentlicht. Die Releases beheben ein
@@ -32,15 +41,6 @@ um andere Programmiersprachen, im dritten Teil dann speziell um Go gehen.
 24.06.2021 - Das Go Blog kündigt die Einführung des [Go Collective auf
 Stackoverflow](https://blog.golang.org/stackoverflow) an. Dabei handelt es sich
 um eine Einstiegsseite für Fragen und Antworten zu Go.
-
-05.06.2021 - Für das kürzlich offiziell standardisiere neue Internet-Transportprotokoll
-[QUIC](https://heise.de/-6058718) gibt es mit [Quiwi](https://github.com/goburrow/quic)
-bereits eine Implementierung in Go.
-
-05.06.2021 - Das
-[Go Performance Tools Cheat Sheet](https://steveazz.xyz/blog/go-performance-tools-cheat-sheet/)
-gibt einen schnellen Überblick über die Möglichkeiten zum Performance Tuning in Go
-Entwicklungsprojekten.
 
 [Alle Nachrichten](News)
 
