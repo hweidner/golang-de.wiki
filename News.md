@@ -2,6 +2,7 @@
 
 ## 2021
 
+* 16.08.2021 - Soeben wurde [Go 1.17](https://golang.org/doc/go1.17) veröffentlicht.
 * 11.08.2021 - Bei der diesjährigen
   [Entwicklerbefragung](https://insights.stackoverflow.com/survey/2021)
   von Stackoverflow belegt Go hinter Python, Java- und Typescript den vierten Platz in

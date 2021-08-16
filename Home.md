@@ -19,6 +19,8 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+16.08.2021 - Soeben wurde [Go 1.17](https://golang.org/doc/go1.17) veröffentlicht.
+
 11.08.2021 - Bei der diesjährigen
 [Entwicklerbefragung](https://insights.stackoverflow.com/survey/2021)
 von Stackoverflow belegt Go hinter Python, Java- und Typescript den vierten Platz in
@@ -32,15 +34,6 @@ einen Security-relevanten Patch in der Bibliothek net/http/httputil.
 [Go 1.16.6 und 1.15.14](https://groups.google.com/g/golang-announce/c/n9FxMelZGAQ)
 veröffentlicht. Die Releases beheben ein
 [Sicherheitsproblem im Umgang mit TLS-Zertifikaten](https://github.com/golang/go/issues/47143).
-
-30.06.2021 - In seinem Blog [research!rsc](https://research.swtch.com/hwmm) diskutiert
-Russ Cox aus dem Go Kernteam die unterschiedlichen Garantien von CPU-Architekturen in
-Bezug auf parallele Speicherzugriffe (hardware memory models). Im zweiten Teil soll es
-um andere Programmiersprachen, im dritten Teil dann speziell um Go gehen.
-
-24.06.2021 - Das Go Blog kündigt die Einführung des [Go Collective auf
-Stackoverflow](https://blog.golang.org/stackoverflow) an. Dabei handelt es sich
-um eine Einstiegsseite für Fragen und Antworten zu Go.
 
 [Alle Nachrichten](News)
 
