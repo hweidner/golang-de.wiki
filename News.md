@@ -2,6 +2,10 @@
 
 ## 2021
 
+* 28.08.2021 - Trotz der Startschwierigkeiten der Seite [go.dev](https://go.dev) und
+  der Kritik an der verfrühten Abschaltung der Paketsuche unter godoc.org hält das
+  Go Kernteam weiter an go.dev fest. Jetzt wurden das [Go Blog und die offizielle
+  Standard Library Package Dokumentation dorthin umgezogen](https://go.dev/blog/tidy-web).
 * 16.08.2021 - Soeben wurde [Go 1.17](https://golang.org/doc/go1.17) veröffentlicht.
 * 11.08.2021 - Bei der diesjährigen
   [Entwicklerbefragung](https://insights.stackoverflow.com/survey/2021)
