@@ -19,6 +19,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+09.09.2021 - Heute wurden Go 1.17.1 und 1.16.8 veröffentlicht. Die Releases beheben
+einen sicherheitsrelevanten Fehler in der Biblithek archive/zip.
+
 28.08.2021 - Trotz der Startschwierigkeiten der Seite [go.dev](https://go.dev) und
 der Kritik an der verfrühten Abschaltung der Paketsuche unter godoc.org hält das
 Go Kernteam weiter an go.dev fest. Jetzt wurden das [Go Blog und die offizielle
