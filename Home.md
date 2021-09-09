@@ -35,14 +35,6 @@ von Stackoverflow belegt Go hinter Python, Java- und Typescript den vierten Plat
 der Kategorie "Most wanted technologies" sowie den zehnten Platz bei den "Most loved
 technologies".
 
-06.08.2021 - Die neuen Go Releases 1.16.7 und 1.15.15 beinhalten neben kleinen Bugfixes
-einen Security-relevanten Patch in der Bibliothek net/http/httputil.
-
-13.07.2021 - Heute wurden
-[Go 1.16.6 und 1.15.14](https://groups.google.com/g/golang-announce/c/n9FxMelZGAQ)
-veröffentlicht. Die Releases beheben ein
-[Sicherheitsproblem im Umgang mit TLS-Zertifikaten](https://github.com/golang/go/issues/47143).
-
 [Alle Nachrichten](News)
 
 ## Infrastruktur
