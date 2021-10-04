@@ -2,6 +2,9 @@
 
 ## 2021
 
+* 04.10.2021 - Das Go Team kündigt die Veröffentlichung von Go 1.17.2 und 1.16.9
+  am kommenden Dienstag (7. Oktober) an. Darin sollten nicht näher benannte
+  Security-Probleme behoben werden.
 * 09.09.2021 - Heute wurden Go 1.17.1 und 1.16.8 veröffentlicht. Die Releases beheben
   einen sicherheitsrelevanten Fehler in der Biblithek archive/zip.
 * 28.08.2021 - Trotz der Startschwierigkeiten der Seite [go.dev](https://go.dev) und

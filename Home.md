@@ -19,21 +19,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+04.10.2021 - Das Go Team kündigt die Veröffentlichung von Go 1.17.2 und 1.16.9
+am kommenden Dienstag (7. Oktober) an. Darin sollten nicht näher benannte
+Security-Probleme behoben werden.
+
 09.09.2021 - Heute wurden Go 1.17.1 und 1.16.8 veröffentlicht. Die Releases beheben
 einen sicherheitsrelevanten Fehler in der Biblithek archive/zip.
-
-28.08.2021 - Trotz der Startschwierigkeiten der Seite [go.dev](https://go.dev) und
-der Kritik an der verfrühten Abschaltung der Paketsuche unter godoc.org hält das
-Go Kernteam weiter an go.dev fest. Jetzt wurden das [Go Blog und die offizielle
-Standard Library Package Dokumentation dorthin umgezogen](https://go.dev/blog/tidy-web).
-
-16.08.2021 - Soeben wurde [Go 1.17](https://golang.org/doc/go1.17) veröffentlicht.
-
-11.08.2021 - Bei der diesjährigen
-[Entwicklerbefragung](https://insights.stackoverflow.com/survey/2021)
-von Stackoverflow belegt Go hinter Python, Java- und Typescript den vierten Platz in
-der Kategorie "Most wanted technologies" sowie den zehnten Platz bei den "Most loved
-technologies".
 
 [Alle Nachrichten](News)
 
