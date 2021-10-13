@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+13.10.2021 - Im [TIOBE Index](https://www.tiobe.com/tiobe-index/) vom
+Oktober 2021 belegt Go den 12. Platz. Unter den Top 20 befinden sich mit
+Groovy (15) und Swift (17) nur drei Programmiersprachen, die jünger als
+20 Jahre sind.
+
 07.10.2021 - Die Security Updates wurden heute veröffentlicht. Die behobene
 [Schwachstelle](https://github.com/golang/go/issues/48797) ermöglichte es,
 Teile von WASM Modulen beim Aufruf zu überschreiben, wenn übergroße Argumente
