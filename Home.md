@@ -18,6 +18,8 @@ Informationquellen. Wenn ihr Vorschläge oder Informationen habt, die hier publi
 sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://t.me/hweidner).
 
 ## News
+26.10.2021 - Auch 2021 gibt es wieder eine
+[Go-Entwicklerbefragung](https://go.dev/blog/survey2021).
 
 13.10.2021 - Im [TIOBE Index](https://www.tiobe.com/tiobe-index/) vom
 Oktober 2021 belegt Go den 12. Platz. Unter den Top 20 befinden sich mit
