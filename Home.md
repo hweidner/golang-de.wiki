@@ -18,6 +18,10 @@ Informationquellen. Wenn ihr Vorschläge oder Informationen habt, die hier publi
 sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://t.me/hweidner).
 
 ## News
+
+10.11.2021 - Das Go-Team blickt zurück auf
+[12 Jahre Go](https://go.dev/blog/12years).
+
 26.10.2021 - Auch 2021 gibt es wieder eine
 [Go-Entwicklerbefragung](https://go.dev/blog/survey2021).
 
@@ -30,10 +34,6 @@ Groovy (15) und Swift (17) nur drei Programmiersprachen, die jünger als
 [Schwachstelle](https://github.com/golang/go/issues/48797) ermöglichte es,
 Teile von WASM Modulen beim Aufruf zu überschreiben, wenn übergroße Argumente
 angegeben wurden.
-
-04.10.2021 - Das Go Team kündigt die Veröffentlichung von Go 1.17.2 und 1.16.9
-am kommenden Donnerstag (7. Oktober) an. Darin sollten nicht näher benannte
-Security-Probleme behoben werden.
 
 [Alle Nachrichten](News)
 

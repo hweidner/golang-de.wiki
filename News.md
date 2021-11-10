@@ -2,6 +2,8 @@
 
 ## 2021
 
+* 10.11.2021 - Das Go-Team blickt zurück auf
+  [12 Jahre Go](https://go.dev/blog/12years).
 * 26.10.2021 - Auch 2021 gibt es wieder eine
   [Go-Entwicklerbefragung](https://go.dev/blog/survey2021).
 * 13.10.2021 - Im [TIOBE Index](https://www.tiobe.com/tiobe-index/) vom
