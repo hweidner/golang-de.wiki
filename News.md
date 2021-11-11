@@ -5,7 +5,7 @@
 * 11.11.2021 - Ein Blogartikel erläutert die neue
   [Suchfunktion](https://go.dev/blog/pkgsite-search-redesign) auf
   [pkg.go.dev](https://pkg.go.dev/). Neben Packages/Moduls können auch Symbole
-  wie `fmt.Prinln` oder `sqlx.Open` gesucht werden.
+  wie `fmt.Println` oder `sqlx.Open` gesucht werden.
 * 10.11.2021 - Das Go-Team blickt zurück auf
   [12 Jahre Go](https://go.dev/blog/12years).
 * 26.10.2021 - Auch 2021 gibt es wieder eine
