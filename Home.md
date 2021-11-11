@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+11.11.2021 - Ein Blogartikel erläutert die neue
+[Suchfunktion](https://go.dev/blog/pkgsite-search-redesign) auf
+[pkg.go.dev](https://pkg.go.dev/). Neben Packages/Moduls können auch Symbole
+wie `fmt.Prinln` oder `sqlx.Open` gesucht werden.
+
 10.11.2021 - Das Go-Team blickt zurück auf
 [12 Jahre Go](https://go.dev/blog/12years).
 
@@ -29,11 +34,6 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 Oktober 2021 belegt Go den 12. Platz. Unter den Top 20 befinden sich mit
 Groovy (15) und Swift (17) nur drei Programmiersprachen, die jünger als
 20 Jahre sind.
-
-07.10.2021 - Die Security Updates wurden heute veröffentlicht. Die behobene
-[Schwachstelle](https://github.com/golang/go/issues/48797) ermöglichte es,
-Teile von WASM Modulen beim Aufruf zu überschreiben, wenn übergroße Argumente
-angegeben wurden.
 
 [Alle Nachrichten](News)
 
