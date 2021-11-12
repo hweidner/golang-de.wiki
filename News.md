@@ -2,6 +2,9 @@
 
 ## 2021
 
+* 12.11.2021 - Mit [BotenaGo](https://heise.de/-6265252) wurde wieder mal
+  eine Botnetz-basierte Malware in Go geschrieben. Laut Beobachtungen hat die
+  Nutzung von Go für Malware in den letzten Jahren um 2.000 Prozent zugenommen.
 * 11.11.2021 - Ein Blogartikel erläutert die neue
   [Suchfunktion](https://go.dev/blog/pkgsite-search-redesign) auf
   [pkg.go.dev](https://pkg.go.dev/). Neben Packages/Moduls können auch Symbole
