@@ -1,6 +1,12 @@
 Bücher über Go
 ==============
 
+Christian Köhler:
+[Microservices mit Go: Konzepte, Werkzeuge, Best
+Practices](https://www.rheinwerk-verlag.de/microservices-mit-go-konzepte-werkzeuge-best-practices/).
+Rheinwerk Verlag, November 2020.
+[Leseprobe](https://s3-eu-west-1.amazonaws.com/gxmedia.galileo-press.de/leseproben/5081/leseprobe_rheinwerk_microservices_mit_go_konzepte_werkzeuge_best_practices.pdf)
+
 Andreas Schröpfer:
 [Das Go Praxisbuch: Einstieg und Go und das
 Go-Ökosystem](https://www.dpunkt.de/buecher/13398/9783864907135-das-go-praxisbuch.html).
