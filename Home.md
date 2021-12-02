@@ -19,6 +19,15 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+02.12.2021 - Die Libraries unter [golang.org/x](https://golang.org/x) fallen nicht
+unter den halbjährlichen Releasezyklus von Go und das Go 1 Kompatibilitätsversprechen.
+Dennoch kommen sie vom Go-Team und unterliegen dem Sicherheitsprozess von Go.
+Heute wurde nach vorheriger Ankündigung eine
+[Sicherheitslücke](https://github.com/golang/go/issues/49932) in der
+Bibliothek [golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh)
+veröffentlicht, bei der von außen auch ohne Authentifizierung ein SSH-Server
+zum Absturz gebracht werden kann.
+
 12.11.2021 - Mit [BotenaGo](https://heise.de/-6265252) wurde wieder mal
 eine Botnetz-basierte Malware in Go geschrieben. Laut Beobachtungen hat die
 Nutzung von Go für Malware in den letzten Jahren um 2.000 Prozent zugenommen.
@@ -30,14 +39,6 @@ wie `fmt.Println` oder `sqlx.Open` gesucht werden.
 
 10.11.2021 - Das Go-Team blickt zurück auf
 [12 Jahre Go](https://go.dev/blog/12years).
-
-26.10.2021 - Auch 2021 gibt es wieder eine
-[Go-Entwicklerbefragung](https://go.dev/blog/survey2021).
-
-13.10.2021 - Im [TIOBE Index](https://www.tiobe.com/tiobe-index/) vom
-Oktober 2021 belegt Go den 12. Platz. Unter den Top 20 befinden sich mit
-Groovy (15) und Swift (17) nur drei Programmiersprachen, die jünger als
-20 Jahre sind.
 
 [Alle Nachrichten](News)
 

@@ -2,6 +2,14 @@
 
 ## 2021
 
+* 02.12.2021 - Die Libraries unter [golang.org/x](https://golang.org/x) fallen nicht
+  unter den halbjährlichen Releasezyklus von Go und das Go 1 Kompatibilitätsversprechen.
+  Dennoch kommen sie vom Go-Team und unterliegen dem Sicherheitsprozess von Go.
+  Heute wurde nach vorheriger Ankündigung eine
+  [Sicherheitslücke](https://github.com/golang/go/issues/49932) in der
+  Bibliothek [golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh)
+  veröffentlicht, bei der von außen auch ohne Authentifizierung ein SSH-Server
+  zum Absturz gebracht werden kann.
 * 12.11.2021 - Mit [BotenaGo](https://heise.de/-6265252) wurde wieder mal
   eine Botnetz-basierte Malware in Go geschrieben. Laut Beobachtungen hat die
   Nutzung von Go für Malware in den letzten Jahren um 2.000 Prozent zugenommen.
