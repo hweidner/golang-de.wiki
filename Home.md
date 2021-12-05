@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+04.12.2021 - Gestern wurden Go 1.17.4 und 1.16.11 veröffentlicht. Es handelt
+sich um reguläre Minor Releases, die kleinere Fehler in allen Subsystemen
+beheben.
+
 02.12.2021 - Die Libraries unter [golang.org/x](https://golang.org/x) fallen nicht
 unter den halbjährlichen Releasezyklus von Go und das Go 1 Kompatibilitätsversprechen.
 Dennoch kommen sie vom Go-Team und unterliegen dem Sicherheitsprozess von Go.
@@ -36,9 +40,6 @@ Nutzung von Go für Malware in den letzten Jahren um 2.000 Prozent zugenommen.
 [Suchfunktion](https://go.dev/blog/pkgsite-search-redesign) auf
 [pkg.go.dev](https://pkg.go.dev/). Neben Packages/Moduls können auch Symbole
 wie `fmt.Println` oder `sqlx.Open` gesucht werden.
-
-10.11.2021 - Das Go-Team blickt zurück auf
-[12 Jahre Go](https://go.dev/blog/12years).
 
 [Alle Nachrichten](News)
 

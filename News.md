@@ -2,6 +2,9 @@
 
 ## 2021
 
+* 04.12.2021 - Gestern wurden Go 1.17.4 und 1.16.11 veröffentlicht. Es handelt
+  sich um reguläre Minor Releases, die kleinere Fehler in allen Subsystemen
+  beheben.
 * 02.12.2021 - Die Libraries unter [golang.org/x](https://golang.org/x) fallen nicht
   unter den halbjährlichen Releasezyklus von Go und das Go 1 Kompatibilitätsversprechen.
   Dennoch kommen sie vom Go-Team und unterliegen dem Sicherheitsprozess von Go.
