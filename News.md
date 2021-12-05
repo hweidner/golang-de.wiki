@@ -2,6 +2,12 @@
 
 ## 2021
 
+* 05.12.2021 - Auf der [FOSDEM 2022](https://fosdem.org/2022/) am 5./6. Februar
+  wird es wieder einen Go Developer Room geben. Der
+  [Call for Papers](https://github.com/go-devroom/cfp) wurde heute veröffentlicht.
+  Die FOSDEM ist die größte europäische Entwicklerkonferenz für freie Software
+  und findet traditionell am ersten Wochenende im Februar in Brüssel statt; 2022
+  wegen der anhaltenden COVID-19 Pandemie weiterhin online.
 * 04.12.2021 - Gestern wurden Go 1.17.4 und 1.16.11 veröffentlicht. Es handelt
   sich um reguläre Minor Releases, die kleinere Fehler in allen Subsystemen
   beheben.
