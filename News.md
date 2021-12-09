@@ -2,6 +2,8 @@
 
 ## 2021
 
+* 09.12.2021 - Die neuen Go Versionen 1.17.5 und 1.16.12 beheben zwei
+  sicherheitsrelevante Fehler in den Packages `net/http` und `syscall`.
 * 05.12.2021 - Auf der [FOSDEM 2022](https://fosdem.org/2022/) am 5./6. Februar
   wird es wieder einen Go Developer Room geben. Der
   [Call for Papers](https://github.com/go-devroom/cfp) wurde heute veröffentlicht.

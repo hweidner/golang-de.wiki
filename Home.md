@@ -19,6 +19,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+09.12.2021 - Die neuen Go Versionen 1.17.5 und 1.16.12 beheben zwei
+sicherheitsrelevante Fehler in den Packages `net/http` und `syscall`.
+
 05.12.2021 - Auf der [FOSDEM 2022](https://fosdem.org/2022/) am 5./6. Februar
 wird es wieder einen Go Developer Room geben. Der
 [Call for Papers](https://github.com/go-devroom/cfp) wurde heute veröffentlicht.
@@ -38,15 +41,6 @@ Heute wurde nach vorheriger Ankündigung eine
 Bibliothek [golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh)
 veröffentlicht, bei der von außen auch ohne Authentifizierung ein SSH-Server
 zum Absturz gebracht werden kann.
-
-12.11.2021 - Mit [BotenaGo](https://heise.de/-6265252) wurde wieder mal
-eine Botnetz-basierte Malware in Go geschrieben. Laut Beobachtungen hat die
-Nutzung von Go für Malware in den letzten Jahren um 2.000 Prozent zugenommen.
-
-11.11.2021 - Ein Blogartikel erläutert die neue
-[Suchfunktion](https://go.dev/blog/pkgsite-search-redesign) auf
-[pkg.go.dev](https://pkg.go.dev/). Neben Packages/Moduls können auch Symbole
-wie `fmt.Println` oder `sqlx.Open` gesucht werden.
 
 [Alle Nachrichten](News)
 
