@@ -2,6 +2,12 @@
 
 ## 2021
 
+* 14.12.2021 - Seite heute gibt es eine erste 
+  [Betaversion von Go 1.18](https://tip.golang.org/doc/go1.18).
+  Wichtigste Änderung gegenüber 1.17 ist die Einführung von Generics.
+  Daneben gibt es viele kleinere Verbesserungen in Compiler, Runtime,
+  Standardbibliothek und Runtime. Go 1.18 soll im Februar veröffentlicht
+  werden.
 * 09.12.2021 - Die neuen Go Versionen 1.17.5 und 1.16.12 beheben zwei
   sicherheitsrelevante Fehler in den Packages `net/http` und `syscall`.
 * 05.12.2021 - Auf der [FOSDEM 2022](https://fosdem.org/2022/) am 5./6. Februar
