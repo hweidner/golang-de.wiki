@@ -19,6 +19,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+12.01.2022 - Das Open Source Framework für Experimente zur Chaos-Theorie
+[LitmusChaos](https://docs.litmuschaos.io/) hat bei der CNCF den
+[Inkubator-Status erhalten](https://www.cncf.io/blog/2022/01/11/litmuschaos-becomes-a-cncf-incubating-project/).
+Das Framework ist in Go geschrieben, Schnittstellen zum Bereitstellen
+eigener Experimente gibt es in Go und Python.
+
 14.12.2021 - Seite heute gibt es eine erste 
 [Betaversion von Go 1.18](https://tip.golang.org/doc/go1.18).
 Wichtigste Änderung gegenüber 1.17 ist die Einführung von Generics.
@@ -26,28 +32,12 @@ Daneben gibt es viele kleinere Verbesserungen in Compiler, Runtime,
 Standardbibliothek und Runtime. Go 1.18 soll im Februar veröffentlicht
 werden.
 
-09.12.2021 - Die neuen Go Versionen 1.17.5 und 1.16.12 beheben zwei
-sicherheitsrelevante Fehler in den Packages `net/http` und `syscall`.
-
 05.12.2021 - Auf der [FOSDEM 2022](https://fosdem.org/2022/) am 5./6. Februar
 wird es wieder einen Go Developer Room geben. Der
 [Call for Papers](https://github.com/go-devroom/cfp) wurde heute veröffentlicht.
 Die FOSDEM ist die größte europäische Entwicklerkonferenz für freie Software
 und findet traditionell am ersten Wochenende im Februar in Brüssel statt; 2022
 wegen der anhaltenden COVID-19 Pandemie weiterhin online.
-
-04.12.2021 - Gestern wurden Go 1.17.4 und 1.16.11 veröffentlicht. Es handelt
-sich um reguläre Minor Releases, die kleinere Fehler in allen Subsystemen
-beheben.
-
-02.12.2021 - Die Libraries unter [golang.org/x](https://golang.org/x) fallen nicht
-unter den halbjährlichen Releasezyklus von Go und das Go 1 Kompatibilitätsversprechen.
-Dennoch kommen sie vom Go-Team und unterliegen dem Sicherheitsprozess von Go.
-Heute wurde nach vorheriger Ankündigung eine
-[Sicherheitslücke](https://github.com/golang/go/issues/49932) in der
-Bibliothek [golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh)
-veröffentlicht, bei der von außen auch ohne Authentifizierung ein SSH-Server
-zum Absturz gebracht werden kann.
 
 [Alle Nachrichten](News)
 

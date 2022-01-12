@@ -1,5 +1,13 @@
 # Aktuelles über Go
 
+## 2022
+
+* 12.01.2022 - Das Open Source Framework für Experimente zur Chaos-Theorie
+  [LitmusChaos](https://docs.litmuschaos.io/) hat bei der CNCF den
+  [Inkubator-Status erhalten](https://www.cncf.io/blog/2022/01/11/litmuschaos-becomes-a-cncf-incubating-project/).
+  Das Framework ist in Go geschrieben, Schnittstellen zum Bereitstellen
+  eigener Experimente gibt es in Go und Python.
+
 ## 2021
 
 * 14.12.2021 - Seite heute gibt es eine erste 
