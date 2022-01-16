@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+16.01.2022 - Zur Vorbereitung auf Go 1.18, dessen Veröffentlichung im Februar
+geplant ist, gibt es im Go Blog bereits
+[zwei neue Tutorials](https://go.dev/blog/tutorials-go1.18) zu den beiden
+neuen Features: Generics und Fuzzing.
+
 12.01.2022 - Das Open Source Framework für Experimente zur Chaos-Theorie
 [LitmusChaos](https://docs.litmuschaos.io/) hat bei der CNCF den
 [Inkubator-Status erhalten](https://www.cncf.io/blog/2022/01/11/litmuschaos-becomes-a-cncf-incubating-project/).
