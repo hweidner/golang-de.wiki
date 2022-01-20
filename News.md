@@ -2,6 +2,10 @@
 
 ## 2022
 
+* 20.01.2022 - Das Programm der [FOSDEM'22](https://fosdem.org/2022/) und des
+  [Go Developer Rooms](https://fosdem.org/2022/schedule/track/go/) ist jetzt
+  online. Es gibt acht Fachvorträge, darunter traditionell "The State of Go"
+  über die Neuerungen der letzten und der nächsten Go-Version.
 * 16.01.2022 - Zur Vorbereitung auf Go 1.18, dessen Veröffentlichung im Februar
   geplant ist, gibt es im Go Blog bereits
   [zwei neue Tutorials](https://go.dev/blog/tutorials-go1.18) zu den beiden

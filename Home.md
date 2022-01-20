@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+20.01.2022 - Das Programm der [FOSDEM'22](https://fosdem.org/2022/) und des
+[Go Developer Rooms](https://fosdem.org/2022/schedule/track/go/) ist jetzt
+online. Es gibt acht Fachvorträge, darunter traditionell "The State of Go"
+über die Neuerungen der letzten und der nächsten Go-Version.
+
 16.01.2022 - Zur Vorbereitung auf Go 1.18, dessen Veröffentlichung im Februar
 geplant ist, gibt es im Go Blog bereits
 [zwei neue Tutorials](https://go.dev/blog/tutorials-go1.18) zu den beiden
@@ -36,13 +41,6 @@ Wichtigste Änderung gegenüber 1.17 ist die Einführung von Generics.
 Daneben gibt es viele kleinere Verbesserungen in Compiler, Runtime,
 Standardbibliothek und Runtime. Go 1.18 soll im Februar veröffentlicht
 werden.
-
-05.12.2021 - Auf der [FOSDEM 2022](https://fosdem.org/2022/) am 5./6. Februar
-wird es wieder einen Go Developer Room geben. Der
-[Call for Papers](https://github.com/go-devroom/cfp) wurde heute veröffentlicht.
-Die FOSDEM ist die größte europäische Entwicklerkonferenz für freie Software
-und findet traditionell am ersten Wochenende im Februar in Brüssel statt; 2022
-wegen der anhaltenden COVID-19 Pandemie weiterhin online.
 
 [Alle Nachrichten](News)
 
