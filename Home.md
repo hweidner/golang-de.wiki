@@ -19,6 +19,17 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+27.01.2022 - Das Go-Team hat einen
+[Hinweis veröffentlicht](https://groups.google.com/g/golang-announce/c/NCaUuUkdUIk),
+wonach morgen viele von LetsEncrypt erteilte Zertifikate widerrufen werden, für
+deren Verifikation die Methode ALPS-TLS-01 verwendet wurde, und gibt Hinweise,
+wie diese vorzeitig neu ausgestellt werden können. Das Problem
+[betrifft insgesamt nur ca. 1% der aktuell genutzten
+Zertifikate](https://www.bleepingcomputer.com/news/security/lets-encrypt-is-revoking-lots-of-ssl-certificates-in-two-days/),
+aber überdurchschnittlich viele in Go-Software, da ALPS-TLS-01 die standardmäßig
+vom Package [golang.org/x/crypto/acme/autocert](https://golang.org/x/crypto/acme/autocert)
+genutzte Methode ist.
+
 20.01.2022 - Das Programm der [FOSDEM'22](https://fosdem.org/2022/) und des
 [Go Developer Rooms](https://fosdem.org/2022/schedule/track/go/) ist jetzt
 online. Es gibt acht Fachvorträge, darunter traditionell "The State of Go"
