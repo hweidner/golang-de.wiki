@@ -2,6 +2,15 @@
 
 ## 2022
 
+* 10.02.2022 - Seit heute ist das [Programm der Chemnitzer Linux-Tage
+  2022](https://chemnitzer.linux-tage.de/2022/de/programm/vortraege)
+  veröffentlicht. Es gibt mehrere Vorträge, die direkt oder indirekt mit
+  Go zu tun haben, darunter
+  [Die Programmiersprache Go](https://chemnitzer.linux-tage.de/2022/de/programm/beitrag/182)
+  und
+  [Welche Programmiersprache für mein nächstes Uni-Projekt?](https://chemnitzer.linux-tage.de/2022/de/programm/beitrag/159).
+  Daneben handeln mehrere Vorträge von Docker, Podman, Kubernetes oder Terraform,
+  die alle in Go geschrieben sind.
 * 27.01.2022 - Das Go-Team hat einen
   [Hinweis veröffentlicht](https://groups.google.com/g/golang-announce/c/NCaUuUkdUIk),
   wonach morgen viele von LetsEncrypt erteilte Zertifikate widerrufen werden, für

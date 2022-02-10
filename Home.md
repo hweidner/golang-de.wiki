@@ -19,6 +19,16 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+10.02.2022 - Seit heute ist das [Programm der Chemnitzer Linux-Tage
+2022](https://chemnitzer.linux-tage.de/2022/de/programm/vortraege)
+veröffentlicht. Es gibt mehrere Vorträge, die direkt oder indirekt mit
+Go zu tun haben, darunter
+[Die Programmiersprache Go](https://chemnitzer.linux-tage.de/2022/de/programm/beitrag/182)
+und
+[Welche Programmiersprache für mein nächstes Uni-Projekt?](https://chemnitzer.linux-tage.de/2022/de/programm/beitrag/159).
+Daneben handeln mehrere Vorträge von Docker, Podman, Kubernetes oder Terraform,
+die alle in Go geschrieben sind.
+
 27.01.2022 - Das Go-Team hat einen
 [Hinweis veröffentlicht](https://groups.google.com/g/golang-announce/c/NCaUuUkdUIk),
 wonach morgen viele von LetsEncrypt erteilte Zertifikate widerrufen werden, für
@@ -29,11 +39,6 @@ Zertifikate](https://www.bleepingcomputer.com/news/security/lets-encrypt-is-revo
 aber überdurchschnittlich viele in Go-Software, da TLS-ALPN-01 die standardmäßig
 vom Package [golang.org/x/crypto/acme/autocert](https://golang.org/x/crypto/acme/autocert)
 genutzte Methode ist.
-
-20.01.2022 - Das Programm der [FOSDEM'22](https://fosdem.org/2022/) und des
-[Go Developer Rooms](https://fosdem.org/2022/schedule/track/go/) ist jetzt
-online. Es gibt acht Fachvorträge, darunter traditionell "The State of Go"
-über die Neuerungen der letzten und der nächsten Go-Version.
 
 16.01.2022 - Zur Vorbereitung auf Go 1.18, dessen Veröffentlichung im Februar
 geplant ist, gibt es im Go Blog bereits
@@ -46,12 +51,6 @@ neuen Features: Generics und Fuzzing.
 Das Framework ist in Go geschrieben, Schnittstellen zum Bereitstellen
 eigener Experimente gibt es in Go und Python.
 
-14.12.2021 - Seite heute gibt es eine erste 
-[Betaversion von Go 1.18](https://tip.golang.org/doc/go1.18).
-Wichtigste Änderung gegenüber 1.17 ist die Einführung von Generics.
-Daneben gibt es viele kleinere Verbesserungen in Compiler, Runtime,
-Standardbibliothek und Runtime. Go 1.18 soll im Februar veröffentlicht
-werden.
 
 [Alle Nachrichten](News)
 
