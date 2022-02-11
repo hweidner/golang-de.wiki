@@ -21,8 +21,8 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 11.02.2022 - Heute wurden Go 1.17.7 und 1.16.14 veröffentlicht. Darin sind drei
 kleinere Fehler mit potenzell sicherheitsrelevanten Auswirkungen in den Packages
-[crypto/elliptic:](https://pkg.go.dev/crypto/elliptic) und
-[math/big:](https://pkg.go.dev/math/big) sowie im `go get` Kommando behoben.
+[crypto/elliptic](https://pkg.go.dev/crypto/elliptic) und
+[math/big](https://pkg.go.dev/math/big) sowie im `go get` Kommando behoben.
 
 10.02.2022 - Seit heute ist das [Programm der Chemnitzer Linux-Tage
 2022](https://chemnitzer.linux-tage.de/2022/de/programm/vortraege)
