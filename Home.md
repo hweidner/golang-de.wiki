@@ -19,6 +19,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+11.02.2022 - Heute wurden Go 1.17.7 und 1.16.14 veröffentlicht. Darin sind drei
+kleinere Fehler mit potenzell sicherheitsrelevanten Auswirkungen in den Packages
+[crypto/elliptic:](https://pkg.go.dev/crypto/elliptic) und
+[math/big:](https://pkg.go.dev/math/big) sowie im `go get` Kommando behoben.
+
 10.02.2022 - Seit heute ist das [Programm der Chemnitzer Linux-Tage
 2022](https://chemnitzer.linux-tage.de/2022/de/programm/vortraege)
 veröffentlicht. Es gibt mehrere Vorträge, die direkt oder indirekt mit
@@ -44,13 +49,6 @@ genutzte Methode ist.
 geplant ist, gibt es im Go Blog bereits
 [zwei neue Tutorials](https://go.dev/blog/tutorials-go1.18) zu den beiden
 neuen Features: Generics und Fuzzing.
-
-12.01.2022 - Das Open Source Framework für Experimente zur Chaos-Theorie
-[LitmusChaos](https://docs.litmuschaos.io/) hat bei der CNCF den
-[Inkubator-Status erhalten](https://www.cncf.io/blog/2022/01/11/litmuschaos-becomes-a-cncf-incubating-project/).
-Das Framework ist in Go geschrieben, Schnittstellen zum Bereitstellen
-eigener Experimente gibt es in Go und Python.
-
 
 [Alle Nachrichten](News)
 
