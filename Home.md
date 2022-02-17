@@ -19,6 +19,8 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+17.02.2022 - Es gibt einen ersten Release Candidate von Go 1.18.
+
 11.02.2022 - Heute wurden Go 1.17.7 und 1.16.14 veröffentlicht. Darin sind drei
 kleinere Fehler mit potenzell sicherheitsrelevanten Auswirkungen in den Packages
 [crypto/elliptic](https://pkg.go.dev/crypto/elliptic) und
@@ -33,22 +35,6 @@ und
 [Welche Programmiersprache für mein nächstes Uni-Projekt?](https://chemnitzer.linux-tage.de/2022/de/programm/beitrag/159).
 Daneben handeln mehrere Vorträge von Docker, Podman, Kubernetes, Terraform oder
 ownCloud Infinite Scale, die alle in Go geschrieben sind.
-
-27.01.2022 - Das Go-Team hat einen
-[Hinweis veröffentlicht](https://groups.google.com/g/golang-announce/c/NCaUuUkdUIk),
-wonach morgen viele von LetsEncrypt erteilte Zertifikate widerrufen werden, für
-deren Verifikation die Methode TLS-ALPN-01 verwendet wurde, und gibt Hinweise,
-wie diese vorzeitig neu ausgestellt werden können. Das Problem
-[betrifft insgesamt nur ca. 1% der aktuell genutzten
-Zertifikate](https://www.bleepingcomputer.com/news/security/lets-encrypt-is-revoking-lots-of-ssl-certificates-in-two-days/),
-aber überdurchschnittlich viele in Go-Software, da TLS-ALPN-01 die standardmäßig
-vom Package [golang.org/x/crypto/acme/autocert](https://golang.org/x/crypto/acme/autocert)
-genutzte Methode ist.
-
-16.01.2022 - Zur Vorbereitung auf Go 1.18, dessen Veröffentlichung im Februar
-geplant ist, gibt es im Go Blog bereits
-[zwei neue Tutorials](https://go.dev/blog/tutorials-go1.18) zu den beiden
-neuen Features: Generics und Fuzzing.
 
 [Alle Nachrichten](News)
 

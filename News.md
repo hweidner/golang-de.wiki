@@ -2,6 +2,7 @@
 
 ## 2022
 
+* 17.02.2022 - Es gibt einen ersten Release Candidate von Go 1.18.
 * 11.02.2022 - Heute wurden Go 1.17.7 und 1.16.14 veröffentlicht. Darin sind drei
   kleinere Fehler mit potenzell sicherheitsrelevanten Auswirkungen in den Packages
   [crypto/elliptic](https://pkg.go.dev/crypto/elliptic) und
