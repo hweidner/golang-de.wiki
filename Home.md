@@ -19,8 +19,8 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
-15.03.2022 - Ab sofort steht Go 1.18 zum Download bereit. Die [Release Notes](https://go.dev/doc/go1.18)
-informieren über die Neuerungen. Mit der Einführung von Generics gibt es die größte Sprachänderung in
+15.03.2022 - Ab sofort steht **Go 1.18** zum Download bereit. Die [Release Notes](https://go.dev/doc/go1.18)
+informieren über die Neuerungen. Mit der Einführung von **Generics** gibt es die größte Sprachänderung in
 den neun Jahren seit Go 1.0. Daneben wurde die Toolchain um Support für Fuzzying erweitert und
 die registerbasieren Calling Conventions von Go 1.17 auf andere CPU-Architekturen als AMD64 ausgedehnt.
 Bei den Go Modules gibt es weitere kleinere Verbesserungen.
@@ -29,7 +29,7 @@ Bei den Go Modules gibt es weitere kleinere Verbesserungen.
 dass es nötig sein könnte, eigene Programme auf die neuste Version die Bibliothek
 [golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh) umzustellen. Ansonsten kann es
 Probleme mit der Interoperabilität zu anderen SSH-Implementierungen wie OpenSSH geben.
-Grund ist, dass diese SSH-1 in manchen Zusammenhängen nicht mehr erlauben.
+Grund ist, dass diese SHA-1 in manchen Zusammenhängen nicht mehr erlauben.
 
 04.03.2022 - Heute wurden Go 1.17.8 und 1.16.15 freigegeben. Die Releases beheben ein
 kleineres Sicherheitsproblem bei der Verarbeitung regulärer Ausdrücke.

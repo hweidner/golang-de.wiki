@@ -11,7 +11,7 @@
   dass es nötig sein könnte, eigene Programme auf die neuste Version die Bibliothek
   [golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh) umzustellen. Ansonsten kann es
   Probleme mit der Interoperabilität zu anderen SSH-Implementierungen wie OpenSSH geben.
-  Grund ist, dass diese SSH-1 in manchen Zusammenhängen nicht mehr erlauben.
+  Grund ist, dass diese SHA-1 in manchen Zusammenhängen nicht mehr erlauben.
 * 04.03.2022 - Heute wurden Go 1.17.8 und 1.16.15 freigegeben. Die Releases beheben ein
   kleineres Sicherheitsproblem bei der Verarbeitung regulärer Ausdrücke.
 * 17.02.2022 - Es gibt einen ersten Release Candidate von Go 1.18.
