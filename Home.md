@@ -19,25 +19,20 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+15.03.2022 - Ab sofort steht Go 1.18 zum Download bereit. Die [Release Notes](https://go.dev/doc/go1.18)
+informieren über die Neuerungen. Mit der Einführung von Generics gibt es die größte Sprachänderung in
+den neun Jahren seit Go 1.0. Daneben wurde die Toolchain um Support für Fuzzying erweitert und
+die registerbasieren Calling Conventions von Go 1.17 auf andere CPU-Architekturen als AMD64 ausgedehnt.
+Bei den Go Modules gibt es weitere kleinere Verbesserungen.
+
+15.03.2022 - Das Go Team [weist darauf hin](https://groups.google.com/g/golang-announce/c/-cp44ypCT5s),
+dass es nötig sein könnte, eigene Programme auf die neuste Version die Bibliothek
+[golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh) umzustellen. Ansonsten kann es
+Probleme mit der Interoperabilität zu anderen SSH-Implementierungen wie OpenSSH geben.
+Grund ist, dass diese SSH-1 in manchen Zusammenhängen nicht mehr erlauben.
+
 04.03.2022 - Heute wurden Go 1.17.8 und 1.16.15 freigegeben. Die Releases beheben ein
 kleineres Sicherheitsproblem bei der Verarbeitung regulärer Ausdrücke.
-
-17.02.2022 - Es gibt einen ersten Release Candidate von Go 1.18.
-
-11.02.2022 - Heute wurden Go 1.17.7 und 1.16.14 veröffentlicht. Darin sind drei
-kleinere Fehler mit potenzell sicherheitsrelevanten Auswirkungen in den Packages
-[crypto/elliptic](https://pkg.go.dev/crypto/elliptic) und
-[math/big](https://pkg.go.dev/math/big) sowie im `go get` Kommando behoben.
-
-10.02.2022 - Seit heute ist das [Programm der Chemnitzer Linux-Tage
-2022](https://chemnitzer.linux-tage.de/2022/de/programm/vortraege)
-veröffentlicht. Es gibt mehrere Vorträge, die direkt oder indirekt mit
-Go zu tun haben, darunter
-[Die Programmiersprache Go](https://chemnitzer.linux-tage.de/2022/de/programm/beitrag/182)
-und
-[Welche Programmiersprache für mein nächstes Uni-Projekt?](https://chemnitzer.linux-tage.de/2022/de/programm/beitrag/159).
-Daneben handeln mehrere Vorträge von Docker, Podman, Kubernetes, Terraform oder
-ownCloud Infinite Scale, die alle in Go geschrieben sind.
 
 [Alle Nachrichten](News)
 
