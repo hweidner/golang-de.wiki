@@ -2,6 +2,10 @@
 
 ## 2022
 
+* 25.03.2022 - Laut des [2022 State of Software Engineers](https://hired.com/2022-state-of-software-engineers/)
+  des Karriereportals Hired sind Go-Kenntnisse die am meisten von Arbeitgebern gesuchten Skills; unter
+  den Entwicklern steht Go dagegen nur auf Platz sechs der beliebtesten Sprachen. Die Ergebnisse beziehen
+  sich auf den englischsprachigen Raum.
 * 15.03.2022 - Ab sofort steht Go 1.18 zum Download bereit. Die [Release Notes](https://go.dev/doc/go1.18)
   informieren über die Neuerungen. Mit der Einführung von Generics gibt es die größte Sprachänderung in
   den neun Jahren seit Go 1.0. Daneben wurde die Toolchain um Support für Fuzzying erweitert und
