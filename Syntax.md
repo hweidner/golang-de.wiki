@@ -614,19 +614,19 @@ selben Daten; nach einer Änderung des ursprünglichen Slice wie `s1[0] = 5`
         Person{2, "Erika", "Mustermann"}: 29,
     }
 
-    for k, v := range(age) {
+    for k, v := range age {
         fmt.Println(k, „=>“, v)
     }
 
-Eine Map ist ein assoziatives Array, vergleichbar mit dem Hash in Perl.
+Eine Map ist ein assoziatives Array, vergleichbar mit dem Hash in Perl
+oder einem Dictionary in Python.
 Bei der Definition einer Map werden Schlüssel und Werte-Typ angegeben.
 Für den Schlüsseltyp muss es dabei eine Vergleichsfunktion (= bzw. !=)
 geben, damit entschieden werden kann, ob ein Schlüssel bereits vorhanden
 ist oder nicht. Ansonsten können beide Typen beliebig gewählt werden.
 
-Die eingebaute Funktion `range()` kann genutzt werden, um über alle
-Elemente einer Map zu iterieren. Sie kann auch für Arrays, Slices oder
-Strings verwendet werden.
+Das Keyword `range` kann genutzt werden, um über alle Elemente einer Map
+zu iterieren. Es kann auch für Arrays, Slices oder Strings verwendet werden.
 
 Nebenläufige Programmierung
 ---------------------------
