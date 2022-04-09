@@ -581,9 +581,24 @@ Die eingebaute Funktion `append()` hängt Elemente an einen Slice an.
 Wenn die Kapazitätsgrenze erreicht ist, erzeugt sie dabei einen neuen,
 doppelt so großen Slice und kopiert die Elemente um.
 
-Die eingebaute Funktion `copy()` kopiert einen Slice in einen anderen.
-Bei der Zuweisung eines Slices zu einem anderen findet dagegen keine
-Kopie statt; beide Slices referenzieren anschließend die selben Daten.
+	// copy
+	
+	s1 := []int{1, 2, 3, 4}
+	s2 := make([]int, 3)
+	copy(s2, s1)
+	fmt.Println(s2)  // ergibt: [1 2 3]
+
+Die eingebaute Funktion `copy(dest, src)` kopiert einen Slice in einen anderen.
+Es werden dabei höchstens viele Elemente kopiert, dass die Länge des Ziel-Slice
+nicht überschritten wird. Die Länge und Kapaztät des Slice, in den kopiert
+wird, bleibt unverändert. Die Daten werden physisch kopiert, eine anschließende
+Änderung des ursprünglichen Slice `s1` ändert nicht die Inhalte von `s2` und
+umgekehrt.
+
+Bei der Zuweisung eines Slice zu einem anderen (`s2 = s1`) findet dagegen
+keine Kopie der Inhalte statt. Beide Slices referenzieren anschließend die
+selben Daten; nach einer Änderung des ursprünglichen Slice wie `s1[0] = 5`
+ändert sich auch `s2[0]` zu 5.
 
 ### Map
 
