@@ -589,7 +589,7 @@ doppelt so großen Slice und kopiert die Elemente um.
 	fmt.Println(s2)  // ergibt: [1 2 3]
 
 Die eingebaute Funktion `copy(dest, src)` kopiert einen Slice in einen anderen.
-Es werden dabei höchstens viele Elemente kopiert, dass die Länge des Ziel-Slice
+Es werden dabei höchstens so viele Elemente kopiert, dass die Länge des Ziel-Slice
 nicht überschritten wird. Die Länge und Kapaztät des Slice, in den kopiert
 wird, bleibt unverändert. Die Daten werden physisch kopiert, eine anschließende
 Änderung des ursprünglichen Slice `s1` ändert nicht die Inhalte von `s2` und
