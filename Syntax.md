@@ -667,8 +667,8 @@ werden so viele Threads verwendet, die das System CPU-Cores hat.
 
     // Channel
 
-    func fib(chan c) {
-        var f0, f1 int = 0, 1
+    func fib(c chan int) {
+        f0, f1 : = 0, 1
         for {
             c <- f0
             f0, f1 = f1, f0+f1
@@ -678,7 +678,7 @@ werden so viele Threads verwendet, die das System CPU-Cores hat.
     func main() {
         c := make(chan int)
         go fib(c)
-        for i:=0; i<25; i++ {
+        for i := 0; i < 25; i++ {
             fmt.Println(<- c)
         }
     }
@@ -715,7 +715,7 @@ geprüft werden, ob der Channel bereits geschlossen wurde.
     select {
         case i1 = <- c1: { ... }
         case i2 = <- c2: { ... }
-        default: { ... } // macht die Schleife nichtblockierend
+        default: { ... } // macht die Auswahl nichtblockierend
     }
 
 Eine Goroutine kann mit mehreren Channels arbeiten. Mittels einer
