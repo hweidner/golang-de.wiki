@@ -654,21 +654,22 @@ Nebenläufige Programmierung
         time.Sleep(time.Second)
     }
 
-Goroutinen sind nebenläufige Funktionen. Eine Goroutine wie eine
+Goroutinen sind nebenläufige Funktionen. Eine Goroutine wird wie eine
 Funktion mit dem vorangestellten Schlüsselwort `go` aufgerufen. Sie
-terminiert am Ende der Funktion, spätestens aber mit dem Ende des
-Hauptprogrammes. Um den Effekt zu zeigen wartet in obigem Beispiel das
-Hauptprogramm eine Sekunde.
+terminiert am Ende der aufgerufenen Funktion, spätestens aber mit dem
+Ende des Hauptprogrammes. Um den Effekt zu zeigen wartet in obigem Beispiel
+das Hauptprogramm eine Sekunde.
 
-Ohne weitere Vorkehrung laufen alle Goroutinen zusammen mit dem
-Hauptprogramm im selben Thread. Das Scheduling wird von der Go Runtime
-übernommen. Dadurch sind Goroutinen sehr effizient. Es ist problemlos
-möglich, mehrere Hundertausend Goroutinen nebenläufig zu betreiben.
+Das Scheduling der Goroutinen wird von der Go Runtime übernommen. In der Regel
+werden viele Goroutinen auf wenige Betriebssystem-Threads verteilt. Dadurch sind
+Goroutinen sehr effizient. In der aktuellen Go Runtime benötigt eine Goroutine
+lediglich ein initiales Stacksegment von 2kB. Es ist problemlos möglich, mehrere
+Hundertausend Goroutinen nebenläufig zu betreiben.
 
     import "runtime"
 
     func main() {
-        runtime.GOMAXPROCS(runtime.NumCPU())
+        runtime.GOMAXPROCS(16)
         ...
     }
 
@@ -676,7 +677,8 @@ Um die Kapazitäten von Mehrkernprozessoren auszunutzen, muss die Runtime
 angewiesen werden, Goroutinen auf mehrere Threads zu verteilen. Dazu
 kann die Funktion `runtime.GOMAXPROCS` verwendet werden. Alternativ ist
 es möglich, die Environment-Variable `GOMAXPROCS` zu setzen. Im Beispiel
-werden so viele Threads verwendet, die das System CPU-Cores hat.
+wird die Runtime angewiesen, fix 16 Threads zu verwenden. Der Default ist,
+so viele Threads zu verwenden, wie das System (virtuelle) CPU-Cores hat.
 
 ### Channel
 
@@ -717,7 +719,7 @@ somit als Pipeline genutzt werden.
     // Prüfung auf geschlossenen Channel
 
     val, ok := <- c
-    // ok == false wenn c geschlossen und leer
+    // ok == false wenn c geschlossen oder leer
 
 Ein Channel kann mit `close()` geschlossen werden. Beim Lesen kann
 geprüft werden, ob der Channel bereits geschlossen wurde.
