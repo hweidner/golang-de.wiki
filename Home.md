@@ -19,6 +19,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+13.04.2022 - Die neuen Go-Versionen 1.18.1 und 1.17.9 beheben [drei potenziell
+sicherheitskritische Fehler](https://go.dev/doc/devel/release#go1.18.minor)
+in den Bibliotheken `encoding/pem`, `crypto/elliptic` und `crypto/x509`.
+
 25.03.2022 - Laut des [2022 State of Software Engineers](https://hired.com/2022-state-of-software-engineers/)
 des Karriereportals Hired sind Go-Kenntnisse die am meisten von Arbeitgebern gesuchten Skills; unter
 den Entwicklern steht Go dagegen nur auf Platz sechs der beliebtesten Sprachen. Die Ergebnisse beziehen
@@ -29,15 +33,6 @@ informieren über die Neuerungen. Mit der Einführung von **Generics** gibt es d
 den neun Jahren seit Go 1.0. Daneben wurde die Toolchain um Support für Fuzzying erweitert und
 die registerbasieren Calling Conventions von Go 1.17 auf andere CPU-Architekturen als AMD64 ausgedehnt.
 Bei den Go Modules gibt es weitere kleinere Verbesserungen.
-
-15.03.2022 - Das Go Team [weist darauf hin](https://groups.google.com/g/golang-announce/c/-cp44ypCT5s),
-dass es nötig sein könnte, eigene Programme auf die neuste Version die Bibliothek
-[golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh) umzustellen. Ansonsten kann es
-Probleme mit der Interoperabilität zu anderen SSH-Implementierungen wie OpenSSH geben.
-Grund ist, dass diese SHA-1 in manchen Zusammenhängen nicht mehr erlauben.
-
-04.03.2022 - Heute wurden Go 1.17.8 und 1.16.15 freigegeben. Die Releases beheben ein
-kleineres Sicherheitsproblem bei der Verarbeitung regulärer Ausdrücke.
 
 [Alle Nachrichten](News)
 

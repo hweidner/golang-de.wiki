@@ -2,6 +2,9 @@
 
 ## 2022
 
+* 13.04.2022 - Die neuen Go-Versionen 1.18.1 und 1.17.9 beheben [drei potenziell
+  sicherheitskritische Fehler](https://go.dev/doc/devel/release#go1.18.minor)
+  in den Bibliotheken `encoding/pem`, `crypto/elliptic` und `crypto/x509`.
 * 25.03.2022 - Laut des [2022 State of Software Engineers](https://hired.com/2022-state-of-software-engineers/)
   des Karriereportals Hired sind Go-Kenntnisse die am meisten von Arbeitgebern gesuchten Skills; unter
   den Entwicklern steht Go dagegen nur auf Platz sechs der beliebtesten Sprachen. Die Ergebnisse beziehen
