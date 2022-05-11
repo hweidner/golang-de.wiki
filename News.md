@@ -2,6 +2,9 @@
 
 ## 2022
 
+* 11.05.2022 - Heute wurden Go 1.18.2 und 1.17.10 veröffentlicht. Darin ist ein
+  [Fehler](https://github.com/golang/go/issues/52313) im Go-Wrapper für den
+  Linux-Syscall [Faccessat](https://linux.die.net/man/2/faccessat) behoben.
 * 13.04.2022 - Die neuen Go-Versionen 1.18.1 und 1.17.9 beheben [drei potenziell
   sicherheitskritische Fehler](https://go.dev/doc/devel/release#go1.18.minor)
   in den Bibliotheken `encoding/pem`, `crypto/elliptic` und `crypto/x509`.
