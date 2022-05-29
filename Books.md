@@ -1,6 +1,14 @@
 Bücher über Go
 ==============
 
+Wei-Meng Lee:
+[Go programmieren für Dummies](https://www.wiley-vch.de/de?option=com_eshop&view=product&isbn=9783527719464).
+Wiley-VCH, 1. Auflage, Februar 2022.
+
+Christian Maurer:
+[Objektbasierte Programmierung mit Go](https://link.springer.com/book/10.1007/978-3-658-35525-8).
+Springer Vieweg, Dezember 2021.
+
 Christian Köhler:
 [Microservices mit Go: Konzepte, Werkzeuge, Best
 Practices](https://www.rheinwerk-verlag.de/microservices-mit-go-konzepte-werkzeuge-best-practices/).
