@@ -2,6 +2,10 @@
 
 ## 2022
 
+* 02.06.2022 - Die jüngsten Go-Releases
+  [1.18.3](https://go.dev/doc/devel/release#go1.18.minor) und 1.17.11
+  [beheben kleinere Fehler](https://github.com/golang/go/issues?q=milestone%3AGo1.18.3+label%3ACherryPickApproved),
+  darunter vier sicherheitsrelevante.
 * 11.05.2022 - Heute wurden Go 1.18.2 und 1.17.10 veröffentlicht. Darin ist ein
   [Fehler](https://github.com/golang/go/issues/52313) im Go-Wrapper für den
   Linux-Syscall [Faccessat](https://linux.die.net/man/2/faccessat) behoben.
