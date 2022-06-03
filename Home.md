@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+03.06.2022 - In dem Artikel "How Your Bundle Size Affects the Climate" im kürzlich veröffentlichten Magazin
+[We Are Developers](https://www.heise.de/ix/downloads/05/3/5/5/2/8/2/9/We_Are_Developers_E-Magazine_II_2022_Links.pdf)
+(ab Seite 34) wird die Energieeffizienz verschiedener Programmiersprachen verglichen.
+Go belegt beim Energieverbrauch nur den 14. Platz, kommt aber bei der Ausführungszeit auf den 7. und
+beim Speicherverbrauch auf den 2. Platz. Spitzenreiter bei Energie und Zeit ist C, beim Speicher Pascal.
+
 02.06.2022 - Die jüngsten Go-Releases
 [1.18.3](https://go.dev/doc/devel/release#go1.18.minor) und 1.17.11
 [beheben kleinere Fehler](https://github.com/golang/go/issues?q=milestone%3AGo1.18.3+label%3ACherryPickApproved),
