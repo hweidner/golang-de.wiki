@@ -25,6 +25,14 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+11.06.2022 - Pünktlich zwei Monate vor dem geplanten Release gibt es die erste Betaversion
+von Go 1.19. Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.19) beschreiben
+die (geplanten) Änderungen.
+
+04.06.2022 - Go Entwickler können (und sollen) zwischen dem 1. bis 21. Juni an der
+[Go-Entwicklerbefragung 2022](https://go.dev/blog/survey2022-q2) teilnehmen. Die
+Ergebnisse werden im Anschluß veröffentlicht.
+
 03.06.2022 - In dem Artikel "How Your Bundle Size Affects the Climate" im kürzlich veröffentlichten Magazin
 [We Are Developers](https://www.heise.de/ix/downloads/05/3/5/5/2/8/2/9/We_Are_Developers_E-Magazine_II_2022_Links.pdf)
 (ab Seite 34) wird die Energieeffizienz verschiedener Programmiersprachen verglichen.
@@ -35,10 +43,6 @@ beim Speicherverbrauch auf den 2. Platz. Spitzenreiter bei Energie und Zeit ist 
 [1.18.3](https://go.dev/doc/devel/release#go1.18.minor) und 1.17.11
 [beheben kleinere Fehler](https://github.com/golang/go/issues?q=milestone%3AGo1.18.3+label%3ACherryPickApproved),
 darunter vier sicherheitsrelevante.
-
-11.05.2022 - Heute wurden Go 1.18.2 und 1.17.10 veröffentlicht. Darin ist ein
-[Fehler](https://github.com/golang/go/issues/52313) im Go-Wrapper für den
-Linux-Syscall [Faccessat](https://linux.die.net/man/2/faccessat) behoben.
 
 [Alle Nachrichten](News)
 
