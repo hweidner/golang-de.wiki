@@ -2,6 +2,10 @@
 
 ## 2022
 
+* 15.06.2022 - Wieder einmal wird Go für Malware mißbraucht. Die
+  [Meldung zum "Panchan" Botnet](https://www.phoronix.com/scan.php?page=news_item&px=Akamai-Security-Panchan)
+  stellt ausdrücklich die Nebenläufigkeit von Go als Erfolgsfaktor für die
+  Effektivität der Schadsoftware heraus.
 * 11.06.2022 - Pünktlich zwei Monate vor dem geplanten Release gibt es die erste Betaversion
   von Go 1.19. Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.19) beschreiben
   die (geplanten) Änderungen.
