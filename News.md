@@ -4,7 +4,7 @@
 
 * 17.06.2022 - Zu den 2016 veröffentlichten [Go Fonts](https://go.dev/blog/go-fonts) gibt es nach
   fünfeinhalb Jahren eine [neue Version](https://nigeltao.github.io/blog/2022/go-fonts-v2010.html).
-* 15.06.2022 - Wieder einmal wird Go für Malware mißbraucht. Die
+* 15.06.2022 - Wieder einmal wird Go für Malware missbraucht. Die
   [Meldung zum "Panchan" Botnet](https://www.phoronix.com/scan.php?page=news_item&px=Akamai-Security-Panchan)
   stellt ausdrücklich die Nebenläufigkeit von Go als Erfolgsfaktor für die
   Effektivität der Schadsoftware heraus.
@@ -13,7 +13,7 @@
   die (geplanten) Änderungen.
 * 04.06.2022 - Go Entwickler können (und sollen) zwischen dem 1. bis 21. Juni an der
   [Go-Entwicklerbefragung 2022](https://go.dev/blog/survey2022-q2) teilnehmen. Die
-  Ergebnisse werden im Anschluß veröffentlicht.
+  Ergebnisse werden im Anschluss veröffentlicht.
 * 03.06.2022 - In dem Artikel "How Your Bundle Size Affects the Climate" im kürzlich veröffentlichten Magazin
   [We Are Developers](https://www.heise.de/ix/downloads/05/3/5/5/2/8/2/9/We_Are_Developers_E-Magazine_II_2022_Links.pdf)
   (ab Seite 34) wird die Energieeffizienz verschiedener Programmiersprachen verglichen.
