@@ -2,6 +2,8 @@
 
 ## 2022
 
+* 17.06.2022 - Zu den 2016 veröffentlichten [Go Fonts](https://go.dev/blog/go-fonts) gibt es nach
+  fünfeinhalb Jahren eine [neue Version](https://nigeltao.github.io/blog/2022/go-fonts-v2010.html).
 * 15.06.2022 - Wieder einmal wird Go für Malware mißbraucht. Die
   [Meldung zum "Panchan" Botnet](https://www.phoronix.com/scan.php?page=news_item&px=Akamai-Security-Panchan)
   stellt ausdrücklich die Nebenläufigkeit von Go als Erfolgsfaktor für die

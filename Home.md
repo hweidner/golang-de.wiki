@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+17.06.2022 - Zu den 2016 veröffentlichten [Go Fonts](https://go.dev/blog/go-fonts) gibt es nach
+fünfeinhalb Jahren eine [neue Version](https://nigeltao.github.io/blog/2022/go-fonts-v2010.html).
+
 15.06.2022 - Wieder einmal wird Go für Malware mißbraucht. Die
 [Meldung zum "Panchan" Botnet](https://www.phoronix.com/scan.php?page=news_item&px=Akamai-Security-Panchan)
 stellt ausdrücklich die Nebenläufigkeit von Go als Erfolgsfaktor für die
@@ -43,11 +46,6 @@ Ergebnisse werden im Anschluß veröffentlicht.
 (ab Seite 34) wird die Energieeffizienz verschiedener Programmiersprachen verglichen.
 Go belegt beim Energieverbrauch nur den 14. Platz, kommt aber bei der Ausführungszeit auf den 7. und
 beim Speicherverbrauch auf den 2. Platz. Spitzenreiter bei Energie und Zeit ist C, beim Speicher Pascal.
-
-02.06.2022 - Die jüngsten Go-Releases
-[1.18.3](https://go.dev/doc/devel/release#go1.18.minor) und 1.17.11
-[beheben kleinere Fehler](https://github.com/golang/go/issues?q=milestone%3AGo1.18.3+label%3ACherryPickApproved),
-darunter vier sicherheitsrelevante.
 
 [Alle Nachrichten](News)
 
