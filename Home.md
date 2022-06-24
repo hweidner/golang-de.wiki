@@ -25,6 +25,16 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+24.06.2022 - StackOverflow hat die Ergebnisse der
+[Entwicklerbefragung 2022(https://survey.stackoverflow.co/2022/) publiziert.
+Demnach liegt Go bei den am häufigsten eingesetzten Sprachen auf Platz 13, bei den
+beliebsten auf 8.
+Bei der Frage nach der Sprache, die man gerne im nächsten Jahr einsetzen möchte,
+belegt Go Platz 4 mit nur minimalem Abstand zu Rust, Python und Typescript auf den
+vorderen Plätzen.
+Die drei beliebtesten Tools sind Docker, Kubernetes und Terraform, alle drei in Go
+geschrieben.
+
 17.06.2022 - Zu den 2016 veröffentlichten [Go Fonts](https://go.dev/blog/go-fonts) gibt es nach
 fünfeinhalb Jahren eine [neue Version](https://nigeltao.github.io/blog/2022/go-fonts-v2010.html).
 
