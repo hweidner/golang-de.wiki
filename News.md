@@ -3,9 +3,9 @@
 ## 2022
 
 * 24.06.2022 - StackOverflow hat die Ergebnisse der
-  [Entwicklerbefragung 2022(https://survey.stackoverflow.co/2022/) publiziert.
-  Demnach liegt Go bei den am häufigsten eingesetzten Sprachen auf Platz 13, bei den
-  beliebsten auf 8.
+  [Entwicklerbefragung 2022](https://survey.stackoverflow.co/2022/) publiziert.
+  Demnach liegt Go bei den am häufigsten eingesetzten Sprachen auf Platz 13, bei der
+  Beliebtheit auf 8.
   Bei der Frage nach der Sprache, die man gerne im nächsten Jahr einsetzen möchte,
   belegt Go Platz 4 mit nur minimalem Abstand zu Rust, Python und Typescript auf den
   vorderen Plätzen.
