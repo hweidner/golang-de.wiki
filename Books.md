@@ -17,7 +17,7 @@ Rheinwerk Verlag, November 2020.
 
 Andreas Schröpfer:
 [Das Go Praxisbuch: Einstieg und Go und das
-Go-Ökosystem](https://www.dpunkt.de/buecher/13398/9783864907135-das-go-praxisbuch.html).
+Go-Ökosystem](https://dpunkt.de/produkt/go-das-praxisbuch/).
 dpunkt Verlag, Juni 2020.
 
 Christian Maurer:
@@ -38,31 +38,31 @@ Bastian Isensee:
 E-Book von Amazon, Dezember 2015.
 
 Christian Himpel, Dr. Mario Deilmann:
-[Einstieg in Google Go](http://entwickler.de/press/Einstieg-in-Google-Go).
+[Einstieg in Google Go](https://entwickler.de/magazine-ebooks/shortcuts-001/shortcuts-einstieg-in-google-go).
 entwickler.press, April 2012.  
 Ein kurzes E-Book (ca. 50 Seiten).
 
+## Sonderhefte
+
+[GOLANG - Alles über Googles Programmiersprache](https://kiosk.entwickler.de/kiosk-specials/kiosk-specials-volume-3/) -
+Sonderheft aus der Reihe entwickler.kiosk von Software & Support Media GmbH
+
+## Nicht mehr erhältliche Bücher
+
 Frank Müller:
-[Systemprogrammierung in Google Go: Grundlagen, Skalierbarkeit, Performanz,
-Sicherheit](http://dpunkt.de/buecher/3762/-systemprogrammierung-in-google-go-11089.html).
+Systemprogrammierung in Google Go: Grundlagen, Skalierbarkeit, Performanz,
+Sicherheit.
 dpunkt Verlag, Dezember 2011.  
-Das Buch ist eher für Einsteiger und behandelt die Sprache und Benutzung der
-Standardbibliothek. Eine
-[Leseprobe](https://dpunkt.de/leseproben/3449/6_MapReduce.pdf) gibt es online.
+Das Buch ist nicht mehr lieferbar, bibliographische Informationen sind z.B. bei
+[Google Books](https://books.google.de/books/about/Systemprogrammierung_in_Google_Go.html?id=aZCocQAACAAJ)
+abrufbar.
 
 Rainer Feike, Steffen Blass: Programmierung in Go. Addison-Wesley, November 2010.  
 Das Buch ist nicht mehr gedruckt oder als E-Book lieferbar, kann aber bei
 [Google Books](http://books.google.de/books?id=E4IL5dT1yLsC&printsec=frontcover&hl=de#v=onepage&q&f=false)
 online gelesen werden.
 
-Sonderhefte
------------
-
-[GOLANG - Alles über Googles Programmiersprache](https://kiosk.entwickler.de/kiosk-specials/kiosk-specials-volume-3/) -
-Sonderheft aus der Reihe entwickler.kiosk von Software & Support Media GmbH
-
-Internationale Bücher
----------------------
+## Internationale Bücher
 
 Eine
 [Liste von Büchern in allen Sprachen](https://github.com/golang/go/wiki/Books)
