@@ -25,7 +25,7 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
-04.07.2022 - Das in Go geschriebene verteilte Storagesystem
+04.07.2022 - Dem in Go geschriebenen verteilten Storagesystem
 [CubeFS](https://github.com/cubeFS/cubefs) wurde der
 [Incubator-Status](https://www.cncf.io/blog/2022/07/03/cubefs-accepted-as-a-cncf-incubating-project/)
 der Cloud Native Computing Foundation verliehen.
