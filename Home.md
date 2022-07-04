@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+04.07.2022 - Das in Go geschriebene verteilte Storagesystem
+[CubeFS](https://github.com/cubeFS/cubefs) wurde der
+[Incubator-Status](https://www.cncf.io/blog/2022/07/03/cubefs-accepted-as-a-cncf-incubating-project/)
+der Cloud Native Computing Foundation verliehen.
+
 24.06.2022 - StackOverflow hat die Ergebnisse der
 [Entwicklerbefragung 2022](https://survey.stackoverflow.co/2022/) publiziert.
 Demnach liegt Go bei den am häufigsten eingesetzten Sprachen auf Platz 13, bei der
@@ -46,16 +51,6 @@ Effektivität der Schadsoftware heraus.
 11.06.2022 - Pünktlich zwei Monate vor dem geplanten Release gibt es die erste Betaversion
 von Go 1.19. Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.19) beschreiben
 die (geplanten) Änderungen.
-
-04.06.2022 - Go Entwickler können (und sollen) zwischen dem 1. bis 21. Juni an der
-[Go-Entwicklerbefragung 2022](https://go.dev/blog/survey2022-q2) teilnehmen. Die
-Ergebnisse werden im Anschluss veröffentlicht.
-
-03.06.2022 - In dem Artikel "How Your Bundle Size Affects the Climate" im kürzlich veröffentlichten Magazin
-[We Are Developers](https://www.heise.de/ix/downloads/05/3/5/5/2/8/2/9/We_Are_Developers_E-Magazine_II_2022_Links.pdf)
-(ab Seite 34) wird die Energieeffizienz verschiedener Programmiersprachen verglichen.
-Go belegt beim Energieverbrauch nur den 14. Platz, kommt aber bei der Ausführungszeit auf den 7. und
-beim Speicherverbrauch auf den 2. Platz. Spitzenreiter bei Energie und Zeit ist C, beim Speicher Pascal.
 
 [Alle Nachrichten](News)
 

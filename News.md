@@ -2,6 +2,10 @@
 
 ## 2022
 
+* 04.07.2022 - Das in Go geschriebene verteilte Storagesystem
+  [CubeFS](https://github.com/cubeFS/cubefs) wurde der
+  [Incubator-Status](https://www.cncf.io/blog/2022/07/03/cubefs-accepted-as-a-cncf-incubating-project/)
+  der Cloud Native Computing Foundation verliehen.
 * 24.06.2022 - StackOverflow hat die Ergebnisse der
   [Entwicklerbefragung 2022](https://survey.stackoverflow.co/2022/) publiziert.
   Demnach liegt Go bei den am häufigsten eingesetzten Sprachen auf Platz 13, bei der
