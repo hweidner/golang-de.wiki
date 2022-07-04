@@ -347,6 +347,7 @@ Rust
 - [Rust vs. Go: Why They’re Better Together](https://thenewstack.io/rust-vs-go-why-theyre-better-together/)
 - [Why Go and not Rust?](https://medium.com/khanakia/why-go-and-not-rust-a8baeb3c55b)
 - [Go vs. Rust - Different horses for different courses](https://blog.digitalnephology.com/2021/11/22/go-vs-rust-different-horses-for-different-courses/)
+- [Rust Versus Go - Which Is My Preferred Language?](https://medium.com/pragmatic-programmers/rust-versus-go-ac4a30cb7033)
 
 Scala
 -----
