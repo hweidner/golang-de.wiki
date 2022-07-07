@@ -2,6 +2,9 @@
 
 ## 2022
 
+* 07.07.2022 - Seit heute existiert ein erster Release Candidate für Go 1.19.
+  Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.19) geben Auskunft
+  über die Änderungen.
 * 04.07.2022 - Dem in Go geschriebenen verteilten Storagesystem
   [CubeFS](https://github.com/cubeFS/cubefs) wurde der
   [Incubator-Status](https://www.cncf.io/blog/2022/07/03/cubefs-accepted-as-a-cncf-incubating-project/)

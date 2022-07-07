@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+07.07.2022 - Seit heute existiert ein erster Release Candidate für Go 1.19.
+Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.19) geben Auskunft
+über die Änderungen.
+
 04.07.2022 - Dem in Go geschriebenen verteilten Storagesystem
 [CubeFS](https://github.com/cubeFS/cubefs) wurde der
 [Incubator-Status](https://www.cncf.io/blog/2022/07/03/cubefs-accepted-as-a-cncf-incubating-project/)
@@ -47,10 +51,6 @@ fünfeinhalb Jahren eine [neue Version](https://nigeltao.github.io/blog/2022/go-
 [Meldung zum "Panchan" Botnet](https://www.phoronix.com/scan.php?page=news_item&px=Akamai-Security-Panchan)
 stellt ausdrücklich die Nebenläufigkeit von Go als Erfolgsfaktor für die
 Effektivität der Schadsoftware heraus.
-
-11.06.2022 - Pünktlich zwei Monate vor dem geplanten Release gibt es die erste Betaversion
-von Go 1.19. Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.19) beschreiben
-die (geplanten) Änderungen.
 
 [Alle Nachrichten](News)
 
