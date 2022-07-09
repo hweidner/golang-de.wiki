@@ -2,6 +2,9 @@
 
 ## 2022
 
+* 09.07.2022 - Voraussichtlich am kommenden Dienstag (12.7.) werden Go 1.18.4 und
+  1.17.12 freigegeben. Darin sollen bisher nicht näher bekannte Sicherheitsprobleme
+  behoben werden.
 * 07.07.2022 - Seit heute existiert ein erster Release Candidate für Go 1.19.
   Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.19) geben Auskunft
   über die Änderungen.
