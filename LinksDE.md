@@ -21,8 +21,6 @@ Einführung und Tutorials
 - [Go: Eine Einführung in die Programmierung mit der
   Programmiersprache](https://entwickler.de/online/development/einfuehrung-programmierung-go-166821.html)
   auf entwickler.de
-- [Einführung in die Programmiersprache
-  Go](http://bigwhoop.ch/artikel/125/2012-04-25/eine-einfuehrung-in-die-programmiersprache-go)
 - [Die Sprache Go](https://www.innoq.com/de/blog/golang-grundlagen/)
 - Einstieg in Go [Teil 1](https://www.innoq.com/de/articles/2019/11/einstieg-in-go-1/) /
   [Teil 2](https://www.innoq.com/de/articles/2019/11/einstieg-in-go-2/)
@@ -35,8 +33,6 @@ Weiterführende Artikel
 
 - [Go Cheat Sheet](http://www.weltchecker.de/go-cheat-sheet-kurzreferenz-fur-golang/)
 - [Go Kurzreferenz](http://www.weltchecker.de/media/gallery/kurzreferenz.pdf)
-- [Der Golang-Spicker](http://www.archium.org/?title=Der_Golang-Spicker), eine kompakte Übersicht
-  über die Sprache und das Ökosystem.
 - Artikel
   [Wie man mit Go arbeitet](http://www.bitloeffel.de/DOC/golang/code_de.html),
   [Effektiv Go programmieren](http://www.bitloeffel.de/DOC/golang/effective_go_de.html)
@@ -47,13 +43,13 @@ Weiterführende Artikel
   [Effective Go](http://golang.org/doc/effective_go.html) und
   [The Go Programming Language Specification](http://golang.org/ref/spec)).
 - [Pro und Contra Go](http://helmbold.de/artikel/pro-contra-go)
-- Blog-Artikel [Die Sprache Go](https://www.innoq.com/de/blog/golang-grundlagen/) und
-  [Objektorientierung mit Go](https://www.innoq.com/de/blog/golang-objektorientierung/)
+- [Objektorientierung mit Go](https://www.innoq.com/de/blog/golang-objektorientierung/)
 - [Go-Kategorie im PAL-Blog](http://www.pal-blog.de/entwicklung/go/)
 - [Vorteile und Nachteile von
   Golang](https://www.yuhiro.de/vorteile-und-nachteile-von-golang-go-die-google-programmiersprache/)
 - [Hidden Champion - SQLite Datenbanken in Go](https://www.innoq.com/de/blog/sqlite-and-go/)
 - [Interfaces in Go: reine Typsache](https://heise.de/-5027258)
+- [Concurrency in Go](https://heise.de/-7152320)
 
 Vorträge auf FLOSS-Events
 -------------------------
@@ -66,11 +62,11 @@ Vorträge auf FLOSS-Events
 - [Should I stay or should I
   Go?](https://entwicklertag.de/karlsruhe/2017/sites/entwicklertag.de.karlsruhe.2017/files/folien/wirdemann-should-i-stay-or-go-reduced.pdf)
   (Vortrag am Entwicklertag in Karlsruhe 2017)
-- [Programmieren in Go](/docs/Vortrag_Go/)
+- [Programmieren in Go](https://github.com/hweidner/talks/tree/master/2013-11_Programmieren_in_Go)
   (Vortrag beim SFD und der OpenRheinRuhr 2013)
-- [Die Programmiersprache Go](/docs/Vortrag_Go_FSFE2016/)
+- [Die Programmiersprache Go](https://github.com/hweidner/talks/tree/master/2016-06_Die_Programmiersprache_Go__FSA_Duesseldorf)
   (Vortrag bei der OpenRheinRuhr 2015 und am FSFE Community Meeting Düsseldorf 2016)
-- [Parallelprogrammierung in Go](/docs/Vortrag_Go_ORR2016/)
+- [Parallelprogrammierung in Go](https://github.com/hweidner/talks/tree/master/2016-11_Parallelprogrammierung_in_Go__ORR)
   (Vortrag bei der OpenRheinRuhr und am FSFE Community Meeting Düsseldorf 2016)
 - [Golang rockt!](https://www.guug.de/veranstaltungen/ffg2017/slides/mancke-go.pdf)
   (Manuskript zu einem Vortrag auf dem GUUG Frühjahrsfachgespräch 2017,
@@ -101,9 +97,7 @@ Wissenschaftliche Arbeiten und Lehre
 ------------------------------------
 
 - Vorlesung "Modellierung nebenläufiger Systeme" an der Uni Duisburg/Essen, Folien von
-  [2016](http://www.ti.inf.uni-due.de/fileadmin/public/teaching/mod_ns/folien/SS2016/google-go.pdf)
-  und
-  [2012](http://www.ti.inf.uni-due.de/fileadmin/public/teaching/mod_ns/folien/SS2012/google-go.pdf).
+  2016 und 2012 (Folien nicht mehr online).
 - Seminararbeit zum Thema [Programmiersprachen im
   Multicore-Zeitalter](http://ps.informatik.uni-siegen.de/downloads/Seminare/multicore-ws2011/donner.pdf)
   an der Uni Siegen, 2012.
@@ -122,7 +116,7 @@ Presseartikel
 
 - [Go-Channel von Golem](https://www.golem.de/specials/go/)
 - [Mit Go getaggte Artikel beim Linux-Magazin](http://www.linux-magazin.de/tag/go/)
-- [Go-Channel von JAXenter](https://jaxenter.de/tag/go)
+- [Go-Channel von entwickler.de](https://entwickler.de/?s=Go) (ehemals JAXenter)
 
 Communities
 -----------
