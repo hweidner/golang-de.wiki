@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+12.07.2022 - Die angekündigen Updates Go 1.18.4 und 1.17.12 wurden veröffentlicht.
+Die Sicherheitslücken betreffen die HTTP-Kommunikation und verschiedene Kodierungs-
+und Kompressionsfunktionen; dabei geht es überwiegend um Stack Exhaustion.
+
 09.07.2022 - Voraussichtlich am kommenden Dienstag (12.7.) werden Go 1.18.4 und
 1.17.12 freigegeben. Darin sollen bisher nicht näher bekannte Sicherheitsprobleme
 behoben werden.
@@ -47,9 +51,6 @@ belegt Go Platz 4 mit nur minimalem Abstand zu Rust, Python und Typescript auf d
 vorderen Plätzen.
 Die drei beliebtesten Tools sind Docker, Kubernetes und Terraform, alle drei in Go
 geschrieben.
-
-17.06.2022 - Zu den 2016 veröffentlichten [Go Fonts](https://go.dev/blog/go-fonts) gibt es nach
-fünfeinhalb Jahren eine [neue Version](https://nigeltao.github.io/blog/2022/go-fonts-v2010.html).
 
 [Alle Nachrichten](News)
 

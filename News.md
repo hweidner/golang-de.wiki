@@ -2,6 +2,9 @@
 
 ## 2022
 
+* 12.07.2022 - Die angekündigen Updates Go 1.18.4 und 1.17.12 wurden veröffentlicht.
+  Die Sicherheitslücken betreffen die HTTP-Kommunikation und verschiedene Kodierungs-
+  und Kompressionsfunktionen; dabei geht es überwiegend um Stack Exhaustion.
 * 09.07.2022 - Voraussichtlich am kommenden Dienstag (12.7.) werden Go 1.18.4 und
   1.17.12 freigegeben. Darin sollen bisher nicht näher bekannte Sicherheitsprobleme
   behoben werden.
