@@ -2,6 +2,12 @@
 
 ## 2022
 
+* 13.07.2022 - Zu den Neuerungen von Go 1.19 gehören auch zwei wichtige Dokumentationen:
+  Das Go [Memory Model](https://tip.golang.org/ref/mem) wurde überarbeitet und ist jetzt
+  besser mit denen von anderen Programmiersprachen vergleichbar.
+  Der [Go Garbage Collector Guide](https://tip.golang.org/doc/gc-guide) beschreibt
+  ausführlich die Arbeitsweise des Garbage Collectors und gibt Tipps zur Optimierung
+  der GC und Vermeidung von Memory Allocations.
 * 12.07.2022 - Die angekündigen Updates Go 1.18.4 und 1.17.12 wurden veröffentlicht.
   Die Sicherheitslücken betreffen die HTTP-Kommunikation und verschiedene Kodierungs-
   und Kompressionsfunktionen; dabei geht es überwiegend um Stack Exhaustion.

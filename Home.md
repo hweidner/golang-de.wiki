@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+13.07.2022 - Zu den Neuerungen von Go 1.19 gehören auch zwei wichtige Dokumentationen:
+Das Go [Memory Model](https://tip.golang.org/ref/mem) wurde überarbeitet und ist jetzt
+besser mit denen von anderen Programmiersprachen vergleichbar.
+Der [Go Garbage Collector Guide](https://tip.golang.org/doc/gc-guide) beschreibt
+ausführlich die Arbeitsweise des Garbage Collectors und gibt Tipps zur Optimierung
+der GC und Vermeidung von Memory Allocations.
+
 12.07.2022 - Die angekündigen Updates Go 1.18.4 und 1.17.12 wurden veröffentlicht.
 Die Sicherheitslücken betreffen die HTTP-Kommunikation und verschiedene Kodierungs-
 und Kompressionsfunktionen; dabei geht es überwiegend um Stack Exhaustion.
@@ -41,16 +48,6 @@ Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.19) geben Auskun
 [CubeFS](https://github.com/cubeFS/cubefs) wurde der
 [Incubator-Status](https://www.cncf.io/blog/2022/07/03/cubefs-accepted-as-a-cncf-incubating-project/)
 der Cloud Native Computing Foundation verliehen.
-
-24.06.2022 - StackOverflow hat die Ergebnisse der
-[Entwicklerbefragung 2022](https://survey.stackoverflow.co/2022/) publiziert.
-Demnach liegt Go bei den am häufigsten eingesetzten Sprachen auf Platz 13, bei der
-Beliebtheit auf 8.
-Bei der Frage nach der Sprache, die man gerne im nächsten Jahr einsetzen möchte,
-belegt Go Platz 4 mit nur minimalem Abstand zu Rust, Python und Typescript auf den
-vorderen Plätzen.
-Die drei beliebtesten Tools sind Docker, Kubernetes und Terraform, alle drei in Go
-geschrieben.
 
 [Alle Nachrichten](News)
 
