@@ -25,8 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+02.08.2022 - Heute wurden Go 1.18.5 und 1.17.13 veröffentlicht. Die Releases beheben
+ein kleineres Sicherheitsproblem in den Packages encoding/gob und math/big, das im
+CVE-2022-32189 beschrieben ist.
+
 13.07.2022 - Zu den Neuerungen von Go 1.19 gehören auch zwei wichtige Dokumentationen:
-Das Go [Memory Model](https://tip.golang.org/ref/mem) wurde überarbeitet und ist jetzt
+Das [Go Memory Model](https://tip.golang.org/ref/mem) wurde überarbeitet und ist jetzt
 besser mit denen von anderen Programmiersprachen vergleichbar.
 Der [Go Garbage Collector Guide](https://tip.golang.org/doc/gc-guide) beschreibt
 ausführlich die Arbeitsweise des Garbage Collectors und gibt Tipps zur Optimierung
