@@ -25,6 +25,14 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+02.08.2022 -  [Go 1.19 ist da.](https://go.dev/blog/go1.19) Nachdem sich Go 1.18
+wegen releasekritischer Fehler um fast einen Monat verzögerte, folgt man mit Go 1.19
+wieder dem geplanten Zyklus. Dieser sieht zwei Minor-Versionen im Jahr vor, die im
+Februar und im August veröffentlicht werden. In Go 1.19 werden Generics nochmal
+beschleunigt, außerdem gibt es Verbesserungen bei der automatischen Dokumentationserstellung
+mit `go doc`, ein überarbeitetes Go Memory Model, Soft Memory Limits und viele
+weitere Detailverbesserungen.
+
 02.08.2022 - Heute wurden Go 1.18.5 und 1.17.13 veröffentlicht. Die Releases beheben
 ein kleineres Sicherheitsproblem in den Packages encoding/gob und math/big, das im
 CVE-2022-32189 beschrieben ist.
@@ -35,18 +43,6 @@ besser mit denen von anderen Programmiersprachen vergleichbar.
 Der [Go Garbage Collector Guide](https://tip.golang.org/doc/gc-guide) beschreibt
 ausführlich die Arbeitsweise des Garbage Collectors und gibt Tipps zur Optimierung
 der GC und Vermeidung von Memory Allocations.
-
-12.07.2022 - Die angekündigen Updates Go 1.18.4 und 1.17.12 wurden veröffentlicht.
-Die Sicherheitslücken betreffen die HTTP-Kommunikation und verschiedene Kodierungs-
-und Kompressionsfunktionen; dabei geht es überwiegend um Stack Exhaustion.
-
-09.07.2022 - Voraussichtlich am kommenden Dienstag (12.7.) werden Go 1.18.4 und
-1.17.12 freigegeben. Darin sollen bisher nicht näher bekannte Sicherheitsprobleme
-behoben werden.
-
-07.07.2022 - Seit heute existiert ein erster Release Candidate für Go 1.19.
-Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.19) geben Auskunft
-über die Änderungen.
 
 04.07.2022 - Dem in Go geschriebenen verteilten Storagesystem
 [CubeFS](https://github.com/cubeFS/cubefs) wurde der

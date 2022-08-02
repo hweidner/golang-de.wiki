@@ -2,6 +2,13 @@
 
 ## 2022
 
+* 02.08.2022 -  [Go 1.19 ist da.](https://go.dev/blog/go1.19) Nachdem sich Go 1.18
+  wegen releasekritischer Fehler um fast einen Monat verzögerte, folgt man mit Go 1.19
+  wieder dem geplanten Zyklus. Dieser sieht zwei Minor-Versionen im Jahr vor, die im
+  Februar und im August veröffentlicht werden. In Go 1.19 werden Generics nochmal
+  beschleunigt, außerdem gibt es Verbesserungen bei der automatischen Dokumentationserstellung
+  mit `go doc`, ein überarbeitetes Go Memory Model, Soft Memory Limits und viele
+  weitere Detailverbesserungen.
 * 02.08.2022 - Heute wurden Go 1.18.5 und 1.17.13 veröffentlicht. Die Releases beheben
   ein kleineres Sicherheitsproblem in den Packages encoding/gob und math/big, das im
   CVE-2022-32189 beschrieben ist.
