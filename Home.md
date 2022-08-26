@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+26.08.2022 - Nach der erfolgreichen Einführung von Generics diskutiert die Go
+Entwickler-Community über ein
+[Standard-Interface für Iteration](https://github.com/golang/go/discussions/54245).
+
+26.08.2022 - [Easy Memory-Saving Tricks in Go](https://www.ribice.ba/golang-memory-savings/)
+gibt leicht umzusetzende Tipps zur Einsparung von Speicher.
+
 02.08.2022 -  [Go 1.19 ist da.](https://go.dev/blog/go1.19) Nachdem sich Go 1.18
 wegen releasekritischer Fehler um fast einen Monat verzögerte, folgt man mit Go 1.19
 wieder dem geplanten Zyklus. Dieser sieht zwei Minor-Versionen im Jahr vor, die im
@@ -36,18 +43,6 @@ weitere Detailverbesserungen.
 02.08.2022 - Heute wurden Go 1.18.5 und 1.17.13 veröffentlicht. Die Releases beheben
 ein kleineres Sicherheitsproblem in den Packages encoding/gob und math/big, das im
 CVE-2022-32189 beschrieben ist.
-
-13.07.2022 - Zu den Neuerungen von Go 1.19 gehören auch zwei wichtige Dokumentationen:
-Das [Go Memory Model](https://tip.golang.org/ref/mem) wurde überarbeitet und ist jetzt
-besser mit denen von anderen Programmiersprachen vergleichbar.
-Der [Go Garbage Collector Guide](https://tip.golang.org/doc/gc-guide) beschreibt
-ausführlich die Arbeitsweise des Garbage Collectors und gibt Tipps zur Optimierung
-der GC und Vermeidung von Memory Allocations.
-
-04.07.2022 - Dem in Go geschriebenen verteilten Storagesystem
-[CubeFS](https://github.com/cubeFS/cubefs) wurde der
-[Incubator-Status](https://www.cncf.io/blog/2022/07/03/cubefs-accepted-as-a-cncf-incubating-project/)
-der Cloud Native Computing Foundation verliehen.
 
 [Alle Nachrichten](News)
 

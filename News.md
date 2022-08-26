@@ -2,6 +2,11 @@
 
 ## 2022
 
+* 26.08.2022 - Nach der erfolgreichen Einführung von Generics diskutiert die Go
+  Entwickler-Community über ein
+  [Standard-Interface für Iteration](https://github.com/golang/go/discussions/54245).
+* 26.08.2022 - [Easy Memory-Saving Tricks in Go](https://www.ribice.ba/golang-memory-savings/)
+  gibt leicht umzusetzende Tipps zur Einsparung von Speicher.
 * 02.08.2022 -  [Go 1.19 ist da.](https://go.dev/blog/go1.19) Nachdem sich Go 1.18
   wegen releasekritischer Fehler um fast einen Monat verzögerte, folgt man mit Go 1.19
   wieder dem geplanten Zyklus. Dieser sieht zwei Minor-Versionen im Jahr vor, die im
