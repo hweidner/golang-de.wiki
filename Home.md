@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+01.09.2022 - Am kommenden Dienstag (6.9.) soll Go 1.19.1 und 1.18.6 veröffentlicht
+werden und bisher unbekannte Sicherheitsprobleme in der Standard Library beheben.
+
 26.08.2022 - Nach der erfolgreichen Einführung von Generics diskutiert die Go
 Entwickler-Community über ein
 [Standard-Interface für Iteration](https://github.com/golang/go/discussions/54245).
@@ -39,10 +42,6 @@ Februar und im August veröffentlicht werden. In Go 1.19 werden Generics nochmal
 beschleunigt, außerdem gibt es Verbesserungen bei der automatischen Dokumentationserstellung
 mit `go doc`, ein überarbeitetes Go Memory Model, Soft Memory Limits und viele
 weitere Detailverbesserungen.
-
-02.08.2022 - Heute wurden Go 1.18.5 und 1.17.13 veröffentlicht. Die Releases beheben
-ein kleineres Sicherheitsproblem in den Packages encoding/gob und math/big, das im
-CVE-2022-32189 beschrieben ist.
 
 [Alle Nachrichten](News)
 

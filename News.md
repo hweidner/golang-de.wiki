@@ -2,6 +2,8 @@
 
 ## 2022
 
+* 01.09.2022 - Am kommenden Dienstag (6.9.) soll Go 1.19.1 und 1.18.6 veröffentlicht
+  werden und bisher unbekannte Sicherheitsprobleme in der Standard Library beheben.
 * 26.08.2022 - Nach der erfolgreichen Einführung von Generics diskutiert die Go
   Entwickler-Community über ein
   [Standard-Interface für Iteration](https://github.com/golang/go/discussions/54245).
