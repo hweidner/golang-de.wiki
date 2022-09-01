@@ -44,8 +44,11 @@ Ein kurzes E-Book (ca. 50 Seiten).
 
 ## Sonderhefte
 
+[Programmiersprachen - Next Generation](https://shop.heise.de/ix-developer-programmiersprachen-next-generation/Print)
+aus der Reihe iX Developer des Heise Verlags. Enthält Beiträge zu Typescript, Kotlin, Rust und Go.
+
 [GOLANG - Alles über Googles Programmiersprache](https://kiosk.entwickler.de/kiosk-specials/kiosk-specials-volume-3/) -
-Sonderheft aus der Reihe entwickler.kiosk von Software & Support Media GmbH
+Sonderheft aus der Reihe entwickler.kiosk von Software & Support Media GmbH.
 
 ## Nicht mehr erhältliche Bücher
 
