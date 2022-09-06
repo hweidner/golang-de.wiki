@@ -2,6 +2,9 @@
 
 ## 2022
 
+* 06.09.2022 - Die Updates Go 1.19.1 und 1.18.6 wurden freigegeben.
+  Die Sicherheitslücken betreffen einen potenziellen DoS Angriff gegen HTTP/2
+  sowie einen kleinen Fehler in der Funktion TrimPath() im Package net/url.
 * 01.09.2022 - Am kommenden Dienstag (6.9.) soll Go 1.19.1 und 1.18.6 veröffentlicht
   werden und bisher unbekannte Sicherheitsprobleme in der Standard Library beheben.
 * 26.08.2022 - Nach der erfolgreichen Einführung von Generics diskutiert die Go

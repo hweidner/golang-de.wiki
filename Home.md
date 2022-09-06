@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.09.2022 - Die Updates Go 1.19.1 und 1.18.6 wurden freigegeben.
+Die Sicherheitslücken betreffen einen potenziellen DoS Angriff gegen HTTP/2
+sowie einen kleinen Fehler in der Funktion TrimPath() im Package net/url.
+
 01.09.2022 - Am kommenden Dienstag (6.9.) soll Go 1.19.1 und 1.18.6 veröffentlicht
 werden und bisher unbekannte Sicherheitsprobleme in der Standard Library beheben.
 
@@ -34,14 +38,6 @@ Entwickler-Community über ein
 
 26.08.2022 - [Easy Memory-Saving Tricks in Go](https://www.ribice.ba/golang-memory-savings/)
 gibt leicht umzusetzende Tipps zur Einsparung von Speicher.
-
-02.08.2022 -  [Go 1.19 ist da.](https://go.dev/blog/go1.19) Nachdem sich Go 1.18
-wegen releasekritischer Fehler um fast einen Monat verzögerte, folgt man mit Go 1.19
-wieder dem geplanten Zyklus. Dieser sieht zwei Minor-Versionen im Jahr vor, die im
-Februar und im August veröffentlicht werden. In Go 1.19 werden Generics nochmal
-beschleunigt, außerdem gibt es Verbesserungen bei der automatischen Dokumentationserstellung
-mit `go doc`, ein überarbeitetes Go Memory Model, Soft Memory Limits und viele
-weitere Detailverbesserungen.
 
 [Alle Nachrichten](News)
 
