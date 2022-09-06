@@ -4,11 +4,11 @@ Compiler für Go
 Gc
 --
 
-[Gc](http://golang.org/cmd/gc/) ist der offizielle Compiler von Google.
-Er wurde in C geschrieben und erzeugt statische Binaries. Derzeit werden
-nur die Architekturen i386, amd64 und ARM (armel und armhf) und auf
-Intel-Prozessoren die Betriebssysteme Linux, FreeBSD, Windows und MacOS
-unterstützt.
+[Gc](http://golang.org/cmd/gc/) ist der offizielle Compiler des Go-Projektes.
+Ein neues Go-Release beinhaltet immer den Gc. Gc war bis Version 1.4 in C
+geschrieben Er erzeugt normalerweise statische Binaries. Derzeit werden eine
+Reihe von Betriebssystemen und Prozessorarchitekturen unterstützt, darunter
+Linux, Windows und MacOS auf amd64, i386, ARM, MIPS und s390x.
 
 Die jeweils aktuelle Version des Compiler kann
 [hier](http://code.google.com/p/go/downloads/list) herunter geladen
