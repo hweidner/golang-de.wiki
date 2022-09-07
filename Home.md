@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+07.09.2022 - Ein [Artikel auf Heise online](https://heise.de/-7255474) erläutert
+die Aktivitäten zum [Schwachstellenmanagement für Go](https://go.dev/blog/vuln).
+
 06.09.2022 - Die Updates Go 1.19.1 und 1.18.6 wurden freigegeben.
 Die Sicherheitslücken betreffen einen potenziellen DoS Angriff gegen HTTP/2
 sowie einen kleinen Fehler in der Funktion TrimPath() im Package net/url.

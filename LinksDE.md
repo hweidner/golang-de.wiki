@@ -50,6 +50,7 @@ Weiterführende Artikel
 - [Hidden Champion - SQLite Datenbanken in Go](https://www.innoq.com/de/blog/sqlite-and-go/)
 - [Interfaces in Go: reine Typsache](https://heise.de/-5027258)
 - [Concurrency in Go](https://heise.de/-7152320)
+- [Programmiersprache Go bekommt integriertes Schwachstellenmanagement ](https://heise.de/-7255474)
 
 Vorträge auf FLOSS-Events
 -------------------------
