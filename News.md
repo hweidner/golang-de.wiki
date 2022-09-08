@@ -2,6 +2,11 @@
 
 ## 2022
 
+* 08.09.2022 - [Die Ergebnisse der Go Entwicklerbefragung 2021 sind
+  da.](https://go.dev/blog/survey2022-q2-results)
+  Ein wichtiges Resultat ist. dass Generics gut angenommen werden, während
+  Fuzzying und Go Workspaces eher wenig genutzt werden. Die weiteren Ergebnisse
+  entsprechend weitgehend denen der Vorjahre.
 * 07.09.2022 - Ein [Artikel auf Heise online](https://heise.de/-7255474) erläutert
   die Aktivitäten zum [Schwachstellenmanagement für Go](https://go.dev/blog/vuln).
 * 06.09.2022 - Die Updates Go 1.19.1 und 1.18.6 wurden freigegeben.
