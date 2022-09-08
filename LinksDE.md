@@ -27,6 +27,7 @@ Einführung und Tutorials
 - [Go-Tour](https://go-tour-de.appspot.com/welcome/1), die deutsche
   Übersetzung der [Tour of Go](https://tour.golang.org/)
 - [Go lernen an ein paar verregneten Tagen](https://www.innoq.com/de/blog/go-lernen-an-ein-paar-verregneten-Tagen/)
+- Online-Buch [Die Programmiersprache Go](https://www.gobuch.de/gobuch/), im Aufbau (dazugehöriger [Twitter-Kanal](https://twitter.com/gobuch_de))
 
 Weiterführende Artikel
 ----------------------
@@ -126,11 +127,12 @@ Communities
   [Die Programmiersprache Go](https://mewe.com/group/5c4b0dcb1c1ea52d0c45b6b0)
   ([Einladung](https://mewe.com/join/golang-de))
   im sozialen Netzwerk [MeWe](https://mewe.com/)
-  (Teilnahme erfordert eine kostenlose Mitgliedschaft).
+  (Teilnahme erfordert eine kostenlose Mitgliedschaft bei Mewe).
 - Diskussionsgruppe
   [Go Programmiersprache](https://www.xing.com/net/pri8236eex/go-sprache/)
-  auf [Xing](https://www.xing.com/) (Teilnahme erfordert eine
-  kostenlose Mitgliedschaft).
+  auf [Xing](https://www.xing.com/) (Teilnahme erfordert eine kostenlose
+  Mitgliedschaft bei Xing. Die Gruppen sind dort allerdings zum Januar 2023
+  abgekündigt.)
 - [Online-Ressourcen über Go](https://geekflare.com/de/learn-golang/)
 
 Usergroups / Meetups
