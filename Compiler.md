@@ -5,10 +5,11 @@ Gc
 --
 
 [Gc](http://golang.org/cmd/gc/) ist der offizielle Compiler des Go-Projektes.
-Ein neues Go-Release beinhaltet immer den Gc. Gc war bis Version 1.4 in C
-geschrieben Er erzeugt normalerweise statische Binaries. Derzeit werden eine
-Reihe von Betriebssystemen und Prozessorarchitekturen unterstützt, darunter
-Linux, Windows und MacOS auf amd64, i386, ARM, MIPS und s390x.
+Ein neues Go-Release beinhaltet immer den Gc.
+Gc war bis Version 1.4 in C geschrieben.
+Derzeit werden eine Reihe von Betriebssystemen und Prozessorarchitekturen
+unterstützt, darunter Linux, Windows und MacOS auf amd64, i386, ARM, MIPS und
+s390x.
 
 Die jeweils aktuelle Version des Compiler kann
 [hier](http://code.google.com/p/go/downloads/list) herunter geladen
@@ -28,6 +29,18 @@ Seit Go 1.5 ist der Compiler vollständig in Go (und kleinen Teilen in Assembler
 geschrieben. Im Compiler und der Runtime gibt es keinen C-Code mehr. Ein C-Compiler
 wird nur noch benötigt, wenn man Software compilieren möchte, die
 [CGO](https://golang.org/cmd/cgo/) verwendet.
+
+Bei einem Build mit dem offiziellen Compiler und der dazugehörigen Toolchain
+wird normalerweise ein statisch gelinktes Binary erzeugt. Nur wenn CGO verwendet
+wird, ist das Binary dynamisch gelinkt. CGO wird allerdings auch von den weit
+verbreiteten Bibliotheken [net](https://pkg.go.dev/net) und
+[os/user](https://pkg.go.dev/os/user) verwendet, um bei der Namensauflösung
+von Hostnamen und Benutzern auf die
+[NSS-Mechanismen](https://de.wikipedia.org/wiki/Name_Service_Switch)
+zurückgreifen zu können. Der Artikel
+[Statically compiling Go programs](https://www.arp242.net/static-go.html)
+bechreibt, wie der Compiler hier genau vorgeht und wie man das Verhalten
+beeinflussen kann.
 
 GccGo
 -----
