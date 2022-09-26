@@ -5,7 +5,7 @@ maßgeblich von Google getragen wird.
 Seit März 2012 steht Go in Version 1 als freie Software mit einem
 [Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat) zur Verfügung.
 
-Go tst eine imperative und modulare Programmiersprache
+Go ist eine imperative und modulare Programmiersprache
 mit Anleihen aus der Objektorientierung und funktionalen Sprachen.
 Ein starker Fokus liegt auf den eingebauten Sprachmitteln für
 nebenläufige Programmierung.
