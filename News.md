@@ -2,6 +2,10 @@
 
 ## 2022
 
+* 26.09.2022 - Der Artikel
+  [Statically compiling Go programs](https://www.arp242.net/static-go.html) gibt
+  einen Überblick über das Erzeugen statisch und dynamisch gelinkter Go-Programme
+  und beschreibt, inwieweit man das selber beeinflussen kann.
 * 08.09.2022 - [Die Ergebnisse der Go Entwicklerbefragung 2021 sind
   da.](https://go.dev/blog/survey2022-q2-results)
   Ein wichtiges Resultat ist. dass Generics gut angenommen werden, während

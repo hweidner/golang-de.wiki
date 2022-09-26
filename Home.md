@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+26.09.2022 - Der Artikel
+[Statically compiling Go programs](https://www.arp242.net/static-go.html) gibt
+einen Überblick über das Erzeugen statisch und dynamisch gelinkter Go-Programme
+und beschreibt, inwieweit man das selber beeinflussen kann.
+
 08.09.2022 - [Die Ergebnisse der Go Entwicklerbefragung 2021 sind
 da.](https://go.dev/blog/survey2022-q2-results)
 Ein wichtiges Resultat ist. dass Generics gut angenommen werden, während
@@ -37,16 +42,6 @@ die Aktivitäten zum [Schwachstellenmanagement für Go](https://go.dev/blog/vuln
 06.09.2022 - Die Updates Go 1.19.1 und 1.18.6 wurden freigegeben.
 Die Sicherheitslücken betreffen einen potenziellen DoS Angriff gegen HTTP/2
 sowie einen kleinen Fehler in der Funktion TrimPath() im Package net/url.
-
-01.09.2022 - Am kommenden Dienstag (6.9.) soll Go 1.19.1 und 1.18.6 veröffentlicht
-werden und bisher unbekannte Sicherheitsprobleme in der Standard Library beheben.
-
-26.08.2022 - Nach der erfolgreichen Einführung von Generics diskutiert die Go
-Entwickler-Community über ein
-[Standard-Interface für Iteration](https://github.com/golang/go/discussions/54245).
-
-26.08.2022 - [Easy Memory-Saving Tricks in Go](https://www.ribice.ba/golang-memory-savings/)
-gibt leicht umzusetzende Tipps zur Einsparung von Speicher.
 
 [Alle Nachrichten](News)
 
