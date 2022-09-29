@@ -2,6 +2,9 @@
 
 ## 2022
 
+* 29.09.2022 - Das Go-Team blickt zurück auf die
+  [Verbesserungen an der der Go Runtime](https://go.dev/blog/go119runtime) in den
+  letzten vier Jahren und erklärt das neue Soft Memory Limit.
 * 26.09.2022 - Der Artikel
   [Statically compiling Go programs](https://www.arp242.net/static-go.html) gibt
   einen Überblick über das Erzeugen statisch und dynamisch gelinkter Go-Programme
