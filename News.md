@@ -2,6 +2,9 @@
 
 ## 2022
 
+* 30.09.2022 - Am kommenden Dienstag (4. Oktober) sollen die neuen Go Versionen
+  1.19.2 und 1.18.7 veröffentlicht werden. Darin werden bislang nicht näher benannte
+  Sicherheitsprobleme in der Standard Library beseitigt.
 * 29.09.2022 - Das Go-Team blickt zurück auf die
   [Verbesserungen an der der Go Runtime](https://go.dev/blog/go119runtime) in den
   letzten vier Jahren und erklärt das neue Soft Memory Limit.
