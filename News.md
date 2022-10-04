@@ -2,6 +2,10 @@
 
 ## 2022
 
+* 04.10.2022 - Die neuen
+  [Go-Versionen 1.19.2 und 1.18.7](https://go.dev/doc/devel/release#go1.19.2)
+  enthalten neben kleineren Korrekturen auch Fixes für drei Sicherheitsprobleme
+  in den Packages `archive/tar`, `net/http/httputil` und `regexp`.
 * 30.09.2022 - Am kommenden Dienstag (4. Oktober) sollen die neuen Go Versionen
   1.19.2 und 1.18.7 veröffentlicht werden. Darin werden bislang nicht näher benannte
   Sicherheitsprobleme in der Standard Library beseitigt.

@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+04.10.2022 - Die neuen
+[Go-Versionen 1.19.2 und 1.18.7](https://go.dev/doc/devel/release#go1.19.2)
+enthalten neben kleineren Korrekturen auch Fixes für drei Sicherheitsprobleme
+in den Packages `archive/tar`, `net/http/httputil` und `regexp`.
+
 30.09.2022 - Am kommenden Dienstag (4. Oktober) sollen die neuen Go Versionen
 1.19.2 und 1.18.7 veröffentlicht werden. Darin werden bislang nicht näher benannte
 Sicherheitsprobleme in der Standard Library beseitigt.
@@ -43,9 +48,6 @@ da.](https://go.dev/blog/survey2022-q2-results)
 Ein wichtiges Resultat ist. dass Generics gut angenommen werden, während
 Fuzzying und Go Workspaces eher wenig genutzt werden. Die weiteren Ergebnisse
 entsprechend weitgehend denen der Vorjahre.
-
-07.09.2022 - Ein [Artikel auf Heise online](https://heise.de/-7255474) erläutert
-die Aktivitäten zum [Schwachstellenmanagement für Go](https://go.dev/blog/vuln).
 
 [Alle Nachrichten](News)
 
