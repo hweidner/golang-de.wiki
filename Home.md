@@ -25,6 +25,16 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.10.2022 - Die [Go Security Policy](https://go.dev/security/policy) gilt nicht nur für den
+offiziellen Go Lieferumfang (Compiler, Runtime, Toolchain und Standard-Library),
+sondern auch für die experimentellen Packages unterhalb von
+[golang.org/x](https://pkg.go.dev/golang.org/x),
+die nicht dem halbjährlichen Releasezyklus und dem
+[Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat) unterliegen.
+Am kommenden Dienstag soll ein Fix für ein Sicherheitsproblem im Package
+[golang.org/x/text/language](https://pkg.go.dev/golang.org/x/text/language)
+veröffentlicht werden.
+
 04.10.2022 - Die neuen
 [Go-Versionen 1.19.2 und 1.18.7](https://go.dev/doc/devel/release#go1.19.2)
 enthalten neben kleineren Korrekturen auch Fixes für drei Sicherheitsprobleme
@@ -42,12 +52,6 @@ letzten vier Jahren und erklärt das neue Soft Memory Limit.
 [Statically compiling Go programs](https://www.arp242.net/static-go.html) gibt
 einen Überblick über das Erzeugen statisch und dynamisch gelinkter Go-Programme
 und beschreibt, inwieweit man das selber beeinflussen kann.
-
-08.09.2022 - [Die Ergebnisse der Go Entwicklerbefragung 2021 sind
-da.](https://go.dev/blog/survey2022-q2-results)
-Ein wichtiges Resultat ist. dass Generics gut angenommen werden, während
-Fuzzying und Go Workspaces eher wenig genutzt werden. Die weiteren Ergebnisse
-entsprechend weitgehend denen der Vorjahre.
 
 [Alle Nachrichten](News)
 

@@ -2,6 +2,15 @@
 
 ## 2022
 
+* 06.10.2022 - Die [Go Security Policy](https://go.dev/security/policy) gilt nicht nur für den
+  offiziellen Go Lieferumfang (Compiler, Runtime, Toolchain und Standard-Library),
+  sondern auch für die experimentellen Packages unterhalb von
+  [golang.org/x](https://pkg.go.dev/golang.org/x),
+  die nicht dem halbjährlichen Releasezyklus und dem
+  [Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat) unterliegen.
+  Am kommenden Dienstag soll ein Fix für ein Sicherheitsproblem im Package
+  [golang.org/x/text/language](https://pkg.go.dev/golang.org/x/text/language)
+  veröffentlicht werden.
 * 04.10.2022 - Die neuen
   [Go-Versionen 1.19.2 und 1.18.7](https://go.dev/doc/devel/release#go1.19.2)
   enthalten neben kleineren Korrekturen auch Fixes für drei Sicherheitsprobleme
