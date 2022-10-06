@@ -24,8 +24,6 @@ Einführung und Tutorials
 - [Die Sprache Go](https://www.innoq.com/de/blog/golang-grundlagen/)
 - Einstieg in Go [Teil 1](https://www.innoq.com/de/articles/2019/11/einstieg-in-go-1/) /
   [Teil 2](https://www.innoq.com/de/articles/2019/11/einstieg-in-go-2/)
-- [Go-Tour](https://go-tour-de.appspot.com/welcome/1), die deutsche
-  Übersetzung der [Tour of Go](https://tour.golang.org/)
 - [Go lernen an ein paar verregneten Tagen](https://www.innoq.com/de/blog/go-lernen-an-ein-paar-verregneten-Tagen/)
 - Online-Buch [Die Programmiersprache Go](https://www.gobuch.de/gobuch/), im Aufbau (dazugehöriger [Twitter-Kanal](https://twitter.com/gobuch_de))
 
@@ -139,10 +137,7 @@ Communities
 Usergroups / Meetups
 --------------------
 
-- [Aachen](https://www.meetup.com/de-DE/Gophers-Aachen/)
-- [Aschaffenburg](https://www.meetup.com/de-DE/Gophers-Aschaffenburg/)
 - [Berlin](http://www.meetup.com/golang-users-berlin/)
-- [Bochum/Ruhrgebiet](https://www.meetup.com/de-DE/Golang-Ruhr/)
 - [Darmstadt](https://www.meetup.com/de-DE/Gophers-Darmstadt/)
 - [Dresden](https://www.meetup.com/de-DE/Dresden-Go-Programming-Language-Meetup/)
 - [Düsseldorf/Rhein-Ruhr](https://www.meetup.com/de-DE/Go-Usergroup-Rhein-Ruhr/)
@@ -155,7 +150,6 @@ Usergroups / Meetups
 - [München](http://www.meetup.com/Munich-Gophers-Go-User-Group/)
 - [Münster](https://www.meetup.com/de-DE/Munster-Gophers/)
 - [Nürnberg](https://www.meetup.com/de-DE/Golang-Nuernberg/)
-- [Stuttgart](https://www.meetup.com/de-DE/Stuttgart-Gophers/)
 - [Wolfsburg](https://www.meetup.com/de-DE/Wolfsburg-Gophers/)
 - [Zürich](http://www.meetup.com/Zurich-Gophers/)
 
