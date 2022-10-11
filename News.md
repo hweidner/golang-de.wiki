@@ -2,6 +2,13 @@
 
 ## 2022
 
+* 11.10.2022 - [Grafana Mimir](https://github.com/grafana/mimir)
+  und [Victoria Metrics](https://github.com/VictoriaMetrics/VictoriaMetrics)
+  sind zwei freie, hochskalierbare Zeitreihendatenbanksysteme in Go.
+  Der [Performacetest](https://victoriametrics.com/blog/mimir-benchmark/)
+  ist zwar vermutlich nicht ganz objektiv, zeigt aber Gemeinsamkeiten und
+  Unterschiede auf und erklärt anschaulich die Architektur und Arbeitsweise
+  der Systeme.
 * 06.10.2022 - Die [Go Security Policy](https://go.dev/security/policy) gilt nicht nur für den
   offiziellen Go Lieferumfang (Compiler, Runtime, Toolchain und Standard-Library),
   sondern auch für die experimentellen Packages unterhalb von

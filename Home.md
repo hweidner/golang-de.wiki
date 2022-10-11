@@ -25,6 +25,14 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+11.10.2022 - [Grafana Mimir](https://github.com/grafana/mimir)
+und [Victoria Metrics](https://github.com/VictoriaMetrics/VictoriaMetrics)
+sind zwei freie, hochskalierbare Zeitreihendatenbanksysteme in Go.
+Der [Performacetest](https://victoriametrics.com/blog/mimir-benchmark/)
+ist zwar vermutlich nicht ganz objektiv, zeigt aber Gemeinsamkeiten und
+Unterschiede auf und erklärt anschaulich die Architektur und Arbeitsweise
+der Systeme.
+
 06.10.2022 - Die [Go Security Policy](https://go.dev/security/policy) gilt nicht nur für den
 offiziellen Go Lieferumfang (Compiler, Runtime, Toolchain und Standard-Library),
 sondern auch für die experimentellen Packages unterhalb von
@@ -40,18 +48,9 @@ veröffentlicht werden.
 enthalten neben kleineren Korrekturen auch Fixes für drei Sicherheitsprobleme
 in den Packages `archive/tar`, `net/http/httputil` und `regexp`.
 
-30.09.2022 - Am kommenden Dienstag (4. Oktober) sollen die neuen Go Versionen
-1.19.2 und 1.18.7 veröffentlicht werden. Darin werden bislang nicht näher benannte
-Sicherheitsprobleme in der Standard Library beseitigt.
-
 29.09.2022 - Das Go-Team blickt zurück auf die
 [Verbesserungen an der der Go Runtime](https://go.dev/blog/go119runtime) in den
 letzten vier Jahren und erklärt das neue Soft Memory Limit.
-
-26.09.2022 - Der Artikel
-[Statically compiling Go programs](https://www.arp242.net/static-go.html) gibt
-einen Überblick über das Erzeugen statisch und dynamisch gelinkter Go-Programme
-und beschreibt, inwieweit man das selber beeinflussen kann.
 
 [Alle Nachrichten](News)
 
