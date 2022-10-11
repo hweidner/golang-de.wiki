@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+12.10.2022 - Der angekündigte Security Fix für das Package
+`golang.org/x/text/language` wurde veröffentlicht. Er
+[limitiert die maximale Komplexität](https://github.com/golang/go/issues/56152)
+eines zu parsenden Strings in der Funktion `ParseAcceptLanguage()`,
+um einen Denial-of-Service Angriff zu vermeiden.
+
 11.10.2022 - [Grafana Mimir](https://github.com/grafana/mimir)
 und [Victoria Metrics](https://github.com/VictoriaMetrics/VictoriaMetrics)
 sind zwei freie, hochskalierbare Zeitreihendatenbanksysteme in Go.
