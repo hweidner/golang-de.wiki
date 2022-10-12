@@ -25,6 +25,15 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+12.10.2022 - Das Go-Team diskutiert über eine potenzielle
+[Sprachänderung bei der Semantik von for-Schleifen](https://github.com/golang/go/discussions/56010).
+Die Änderung ist strenggenommen ein Verstoß gegen das
+[Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat). Allerdings
+ist Code, der sich auf die alte Semantik verlässt, in der überwiegenden Zahl
+der Fälle ohnehin fehlerhaft; durch die Änderung würde
+[diese Fehlerklasse](https://go.dev/doc/faq#closures_and_goroutines)
+vermieden.
+
 12.10.2022 - Der angekündigte Security Fix für das Package
 `golang.org/x/text/language` wurde veröffentlicht. Er
 [limitiert die maximale Komplexität](https://github.com/golang/go/issues/56152)
