@@ -2,6 +2,9 @@
 
 ## 2022
 
+* 25.10.2022 - Google startet mit [GUAC](https://github.com/guacsec/guac) eine in
+  Go geschriebene freie Software zur Visualisierung von Abhängigkeiten und Schwachstellen
+  in Softwareprojekten. Heise [stellt das Tool kurz vor](https://heise.de/-7320125).
 * 12.10.2022 - Das Go-Team diskutiert über eine potenzielle
   [Sprachänderung bei der Semantik von for-Schleifen](https://github.com/golang/go/discussions/56010).
   Die Änderung ist strenggenommen ein Verstoß gegen das

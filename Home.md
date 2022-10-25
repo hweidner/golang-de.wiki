@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+25.10.2022 - Google startet mit [GUAC](https://github.com/guacsec/guac) eine in
+Go geschriebene freie Software zur Visualisierung von Abhängigkeiten und Schwachstellen
+in Softwareprojekten. Heise [stellt das Tool kurz vor](https://heise.de/-7320125).
+
 12.10.2022 - Das Go-Team diskutiert über eine potenzielle
 [Sprachänderung bei der Semantik von for-Schleifen](https://github.com/golang/go/discussions/56010).
 Die Änderung ist strenggenommen ein Verstoß gegen das
@@ -62,10 +66,6 @@ veröffentlicht werden.
 [Go-Versionen 1.19.2 und 1.18.7](https://go.dev/doc/devel/release#go1.19.2)
 enthalten neben kleineren Korrekturen auch Fixes für drei Sicherheitsprobleme
 in den Packages `archive/tar`, `net/http/httputil` und `regexp`.
-
-29.09.2022 - Das Go-Team blickt zurück auf die
-[Verbesserungen an der der Go Runtime](https://go.dev/blog/go119runtime) in den
-letzten vier Jahren und erklärt das neue Soft Memory Limit.
 
 [Alle Nachrichten](News)
 
