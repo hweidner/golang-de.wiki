@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+26.10.2022 - Zu den erfolgreichsten in Go geschriebenen Softwareprojekten gehört
+zweifellos [Gitea](https://gitea.io/), eine webbasierte Sourcecodeverwaltung mit
+Git. Deren Macher haben nun
+[angekündigt](https://blog.gitea.io/2022/10/open-source-sustainment-and-the-future-of-gitea/),
+eine Firma zu gründen, um kommerziellen Support und Dienstleistungen zu Gitea
+anzubieten. Die Software an sich bleibt frei.
+
 25.10.2022 - Google startet mit [GUAC](https://github.com/guacsec/guac) eine in
 Go geschriebene freie Software zur Visualisierung von Abhängigkeiten und Schwachstellen
 in Softwareprojekten. Heise [stellt das Tool kurz vor](https://heise.de/-7320125).
@@ -61,11 +68,6 @@ die nicht dem halbjährlichen Releasezyklus und dem
 Am kommenden Dienstag soll ein Fix für ein Sicherheitsproblem im Package
 [golang.org/x/text/language](https://pkg.go.dev/golang.org/x/text/language)
 veröffentlicht werden.
-
-04.10.2022 - Die neuen
-[Go-Versionen 1.19.2 und 1.18.7](https://go.dev/doc/devel/release#go1.19.2)
-enthalten neben kleineren Korrekturen auch Fixes für drei Sicherheitsprobleme
-in den Packages `archive/tar`, `net/http/httputil` und `regexp`.
 
 [Alle Nachrichten](News)
 

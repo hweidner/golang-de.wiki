@@ -2,6 +2,12 @@
 
 ## 2022
 
+* 26.10.2022 - Zu den erfolgreichsten in Go geschriebenen Softwareprojekten gehört
+  zweifellos [Gitea](https://gitea.io/), eine webbasierte Sourcecodeverwaltung mit
+  Git. Deren Macher haben nun
+  [angekündigt](https://blog.gitea.io/2022/10/open-source-sustainment-and-the-future-of-gitea/),
+  eine Firma zu gründen, um kommerziellen Support und Dienstleistungen zu Gitea
+  anzubieten. Die Software an sich bleibt frei.
 * 25.10.2022 - Google startet mit [GUAC](https://github.com/guacsec/guac) eine in
   Go geschriebene freie Software zur Visualisierung von Abhängigkeiten und Schwachstellen
   in Softwareprojekten. Heise [stellt das Tool kurz vor](https://heise.de/-7320125).
