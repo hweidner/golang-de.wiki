@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+26.10.2022 - Am kommenden Dienstag sollen Go 1.19.3 und 1.18.8 veröffentlicht werden
+und bisher nicht benannte Sicherheitslücken in der Standardbibliothek schließen.
+
 26.10.2022 - Zu den erfolgreichsten in Go geschriebenen Softwareprojekten gehört
 zweifellos [Gitea](https://gitea.io/), eine webbasierte Sourcecodeverwaltung mit
 Git. Deren Macher haben nun
@@ -58,16 +61,6 @@ Der [Performacetest](https://victoriametrics.com/blog/mimir-benchmark/)
 ist zwar vermutlich nicht ganz objektiv, zeigt aber Gemeinsamkeiten und
 Unterschiede auf und erklärt anschaulich die Architektur und Arbeitsweise
 der Systeme.
-
-06.10.2022 - Die [Go Security Policy](https://go.dev/security/policy) gilt nicht nur für den
-offiziellen Go Lieferumfang (Compiler, Runtime, Toolchain und Standard-Library),
-sondern auch für die experimentellen Packages unterhalb von
-[golang.org/x](https://pkg.go.dev/golang.org/x),
-die nicht dem halbjährlichen Releasezyklus und dem
-[Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat) unterliegen.
-Am kommenden Dienstag soll ein Fix für ein Sicherheitsproblem im Package
-[golang.org/x/text/language](https://pkg.go.dev/golang.org/x/text/language)
-veröffentlicht werden.
 
 [Alle Nachrichten](News)
 
