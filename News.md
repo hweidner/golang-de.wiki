@@ -2,6 +2,9 @@
 
 ## 2022
 
+* 01.11.2022 - Go 1.19.3 und 1.18.8 wurden wie geplant freigegeben. Das
+  [Sicherheitsproblem](https://go.dev/issue/56284) betrifft das Parsen von
+  Environment-Variablen unter Windows.
 * 26.10.2022 - Am kommenden Dienstag sollen Go 1.19.3 und 1.18.8 veröffentlicht werden
   und bisher nicht benannte Sicherheitslücken in der Standardbibliothek schließen.
 * 26.10.2022 - Zu den erfolgreichsten in Go geschriebenen Softwareprojekten gehört
