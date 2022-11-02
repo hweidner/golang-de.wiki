@@ -37,6 +37,10 @@ Allgemeines
 - [Web Framework Benchmarks](https://www.techempower.com/benchmarks/) vergleicht Web Frameworks
   in verschiedenen Programmiersprachen miteinander.
 - [Performance comparison: counting words in Python, Go, C++, C, AWK, Forth, and Rust](https://benhoyt.com/writings/count-words/)
+- [Battle of the Serverless — Part 1: Rust vs Go vs Kotlin vs F# vs C#](https://shouldroforion.medium.com/battle-of-the-serverless-part-1-rust-vs-go-vs-kotlin-vs-f-vs-c-32a66613f919)
+  vergleicht die Antwortzeiten der genannten Sprachen in AWS Lambda.
+- [Battle of the Serverless — Part 1.5: Rust vs Go vs Kotlin vs F# vs C# vs Python vs TypeScript/Node.js](https://shouldroforion.medium.com/battle-of-the-serverless-part-1-5-608a73c5f9fa)
+  erweitert den o.g. Vergleich um die Skriptsprachen Python und Typescript.
 
 Algol
 -----
@@ -129,6 +133,8 @@ Java
 - [GoJava - Java bindings for Go packages](https://github.com/sridharv/gojava)
 - [Go für Java-Entwickler](https://jaxenter.de/google-go-golang-java-55356)
   erklärt die Gemeinsamkeiten und Unterschiede.
+- [Quarkus Vs Golang APIs in AWS Lambda — A Comparative Study](https://blog.devgenius.io/quarkus-vs-golang-apis-in-aws-lambda-a-comparative-study-f8628503a14d) - Quarkus ein Web Application Framework für Java, das mit hoher Geschwindigkeit und geringen
+  Antworzeiten wirbt.
 
 Javascript / Node
 -----------------

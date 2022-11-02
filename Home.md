@@ -29,9 +29,6 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 [Sicherheitsproblem](https://go.dev/issue/56284) betrifft das Parsen von
 Environment-Variablen unter Windows.
 
-26.10.2022 - Am kommenden Dienstag sollen Go 1.19.3 und 1.18.8 veröffentlicht werden
-und bisher nicht benannte Sicherheitslücken in der Standardbibliothek schließen.
-
 26.10.2022 - Zu den erfolgreichsten in Go geschriebenen Softwareprojekten gehört
 zweifellos [Gitea](https://gitea.io/), eine webbasierte Sourcecodeverwaltung mit
 Git. Deren Macher haben nun
@@ -51,12 +48,6 @@ ist Code, der sich auf die alte Semantik verlässt, in der überwiegenden Zahl
 der Fälle ohnehin fehlerhaft; durch die Änderung würde
 [diese Fehlerklasse](https://go.dev/doc/faq#closures_and_goroutines)
 vermieden.
-
-12.10.2022 - Der angekündigte Security Fix für das Package
-`golang.org/x/text/language` wurde veröffentlicht. Er
-[limitiert die maximale Komplexität](https://github.com/golang/go/issues/56152)
-eines zu parsenden Strings in der Funktion `ParseAcceptLanguage()`,
-um einen Denial-of-Service Angriff zu vermeiden.
 
 11.10.2022 - [Grafana Mimir](https://github.com/grafana/mimir)
 und [Victoria Metrics](https://github.com/VictoriaMetrics/VictoriaMetrics)
