@@ -171,6 +171,11 @@ Kotlin
   (anderer Link mit selbem Text:
   [Golang und Kotlin im Vergleich](https://www.embedded-software-engineering.de/golang-und-kotlin-im-vergleich-a-934642/))
 
+Lisp
+----
+
+- [A LISP Toolkit for Go applications](https://github.com/spy16/slurp)
+
 Lua
 ---
 
