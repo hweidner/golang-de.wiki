@@ -26,6 +26,7 @@ Einführung und Tutorials
   [Teil 2](https://www.innoq.com/de/articles/2019/11/einstieg-in-go-2/)
 - [Go lernen an ein paar verregneten Tagen](https://www.innoq.com/de/blog/go-lernen-an-ein-paar-verregneten-Tagen/)
 - Online-Buch [Die Programmiersprache Go](https://www.gobuch.de/gobuch/), im Aufbau (dazugehöriger [Twitter-Kanal](https://twitter.com/gobuch_de))
+- [Golang Tutorial: So programmieren Sie mit Go](https://www.computerwoche.de/a/so-programmieren-sie-mit-go,3613178)
 
 Weiterführende Artikel
 ----------------------
