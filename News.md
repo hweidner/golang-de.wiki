@@ -2,6 +2,11 @@
 
 ## 2022
 
+* 21.11.2022 - Der Google [Go Style Guide](https://google.github.io/styleguide/go/)
+  für interne Entwicklungen ist nun öffentlich verfügbar.
+* 21.11.2022 - Die Konferenz [FOSDEM](https://fosdem.org/) findet nach zwei
+  Online-Veranstaltungen 2023 wieder in Brüssel statt. Es soll wieder einen
+  [Go Developer Room](https://github.com/go-devroom/cfp) geben.
 * 01.11.2022 - Go 1.19.3 und 1.18.8 wurden wie geplant freigegeben. Das
   [Sicherheitsproblem](https://go.dev/issue/56284) betrifft das Parsen von
   Environment-Variablen unter Windows.

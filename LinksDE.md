@@ -52,6 +52,8 @@ Weiterführende Artikel
 - [Concurrency in Go](https://heise.de/-7152320)
 - [Go Modules: Was es mit den neuen Modulen in Go auf sich hat](https://entwickler.de/go/go-modules-was-es-mit-den-neuen-modulen-in-go-auf-sich-hat/)
 - [Programmiersprache Go bekommt integriertes Schwachstellenmanagement ](https://heise.de/-7255474)
+- [Generics in Go](https://heise.de/-5054380)
+- [Generics in Golang](https://www.source-fellows.com/golang-generics/)
 
 Vorträge auf FLOSS-Events
 -------------------------
@@ -94,6 +96,7 @@ Videos
 - Einführung in die Programmiersprache Go [Teil 1](https://www.youtube.com/watch?v=SbotcFRleRA) /
   [Teil 2](https://www.youtube.com/watch?v=d1JZVzAqwzs), Vorträge auf dem API Summit
 - Playlist: [Golang Tutorial Deutsch](https://www.youtube.com/watch?v=9GAYj92SqOc&list=PLStQc0GqppuXxopO-pCAJWyqP7a5_IwSg)
+- [Go Generics Tutorial](https://www.youtube.com/watch?v=EdonvtyK8AA)
 
 Wissenschaftliche Arbeiten und Lehre
 ------------------------------------

@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+21.11.2022 - Der Google [Go Style Guide](https://google.github.io/styleguide/go/)
+für interne Entwicklungen ist nun öffentlich verfügbar.
+
+21.11.2022 - Die Konferenz [FOSDEM](https://fosdem.org/) findet nach zwei
+Online-Veranstaltungen 2023 wieder in Brüssel statt. Es soll wieder einen
+[Go Developer Room](https://github.com/go-devroom/cfp) geben.
+
 01.11.2022 - Go 1.19.3 und 1.18.8 wurden wie geplant freigegeben. Das
 [Sicherheitsproblem](https://go.dev/issue/56284) betrifft das Parsen von
 Environment-Variablen unter Windows.
@@ -39,23 +46,6 @@ anzubieten. Die Software an sich bleibt frei.
 25.10.2022 - Google startet mit [GUAC](https://github.com/guacsec/guac) eine in
 Go geschriebene freie Software zur Visualisierung von Abhängigkeiten und Schwachstellen
 in Softwareprojekten. Heise [stellt das Tool kurz vor](https://heise.de/-7320125).
-
-12.10.2022 - Das Go-Team diskutiert über eine potenzielle
-[Sprachänderung bei der Semantik von for-Schleifen](https://github.com/golang/go/discussions/56010).
-Die Änderung ist strenggenommen ein Verstoß gegen das
-[Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat). Allerdings
-ist Code, der sich auf die alte Semantik verlässt, in der überwiegenden Zahl
-der Fälle ohnehin fehlerhaft; durch die Änderung würde
-[diese Fehlerklasse](https://go.dev/doc/faq#closures_and_goroutines)
-vermieden.
-
-11.10.2022 - [Grafana Mimir](https://github.com/grafana/mimir)
-und [Victoria Metrics](https://github.com/VictoriaMetrics/VictoriaMetrics)
-sind zwei freie, hochskalierbare Zeitreihendatenbanksysteme in Go.
-Der [Performacetest](https://victoriametrics.com/blog/mimir-benchmark/)
-ist zwar vermutlich nicht ganz objektiv, zeigt aber Gemeinsamkeiten und
-Unterschiede auf und erklärt anschaulich die Architektur und Arbeitsweise
-der Systeme.
 
 [Alle Nachrichten](News)
 
