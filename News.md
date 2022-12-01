@@ -2,6 +2,9 @@
 
 ## 2022
 
+* 01.12.2022 - Am kommenden Dienstag (6.12.22) sollen die neuen Go-Versionen 1.19.4
+  und 1.18.9 veröffentlicht werden, die mehrere bisher nicht benannte Sicherheitsprobleme
+  in der Standardbibliothek beheben.
 * 21.11.2022 - Der Google [Go Style Guide](https://google.github.io/styleguide/go/)
   für interne Entwicklungen ist nun öffentlich verfügbar.
 * 21.11.2022 - Die Konferenz [FOSDEM](https://fosdem.org/) findet nach zwei

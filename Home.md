@@ -25,27 +25,16 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+01.12.2022 - Am kommenden Dienstag (6.12.22) sollen die neuen Go-Versionen 1.19.4
+und 1.18.9 veröffentlicht werden, die mehrere bisher nicht benannte Sicherheitsprobleme
+in der Standardbibliothek beheben.
+
 21.11.2022 - Der Google [Go Style Guide](https://google.github.io/styleguide/go/)
 für interne Entwicklungen ist nun öffentlich verfügbar.
 
 21.11.2022 - Die Konferenz [FOSDEM](https://fosdem.org/) findet nach zwei
 Online-Veranstaltungen 2023 wieder in Brüssel statt. Es soll wieder einen
 [Go Developer Room](https://github.com/go-devroom/cfp) geben.
-
-01.11.2022 - Go 1.19.3 und 1.18.8 wurden wie geplant freigegeben. Das
-[Sicherheitsproblem](https://go.dev/issue/56284) betrifft das Parsen von
-Environment-Variablen unter Windows.
-
-26.10.2022 - Zu den erfolgreichsten in Go geschriebenen Softwareprojekten gehört
-zweifellos [Gitea](https://gitea.io/), eine webbasierte Sourcecodeverwaltung mit
-Git. Deren Macher haben nun
-[angekündigt](https://blog.gitea.io/2022/10/open-source-sustainment-and-the-future-of-gitea/),
-eine Firma zu gründen, um kommerziellen Support und Dienstleistungen zu Gitea
-anzubieten. Die Software an sich bleibt frei.
-
-25.10.2022 - Google startet mit [GUAC](https://github.com/guacsec/guac) eine in
-Go geschriebene freie Software zur Visualisierung von Abhängigkeiten und Schwachstellen
-in Softwareprojekten. Heise [stellt das Tool kurz vor](https://heise.de/-7320125).
 
 [Alle Nachrichten](News)
 
