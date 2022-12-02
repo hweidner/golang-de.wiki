@@ -2,6 +2,11 @@
 
 ## 2022
 
+* 02.12.2022 - Gemäß einer Pressemeldung des Herstellers ist [ownCloud Infinite Scale
+  (OCIS) produktionsreif](https://heise.de/-7364770). OCIS ist ein Nachfolgeprodukt
+  von ownCloud, einer webbasierten Dateiablage und Anwendungsplattform, die als
+  Ersatz für den Cloud Service Dropbox konzipiert war. Es wurde von Grund auf neu
+  geschrieben und dabei PHP durch Go ersetzt.
 * 01.12.2022 - Am kommenden Dienstag (6.12.22) sollen die neuen Go-Versionen 1.19.4
   und 1.18.9 veröffentlicht werden, die mehrere bisher nicht benannte Sicherheitsprobleme
   in der Standardbibliothek beheben.
