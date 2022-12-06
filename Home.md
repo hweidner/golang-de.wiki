@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.12.2022 - Die angeküdigten Go-Versionen 1.19.4 und 1.18.9 sind seit heute verfügbar.
+Sie beheben Sicherheitsprobleme in den Packages `os` und `net/http`.
+
 02.12.2022 - Gemäß einer Pressemeldung des Herstellers ist [ownCloud Infinite Scale
 (OCIS) produktionsreif](https://heise.de/-7364770). OCIS ist ein Nachfolgeprodukt
 von ownCloud, einer webbasierten Dateiablage und Anwendungsplattform, die als
