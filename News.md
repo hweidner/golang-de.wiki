@@ -2,6 +2,8 @@
 
 ## 2022
 
+* 07.12.2022 - Es gibt einen ersten Release Candidate von Go 1.20. Die vorläufigen
+  [Release Notes](https://tip.golang.org/doc/go1.20) informieren über die Neuerungen.
 * 06.12.2022 - Die angeküdigten Go-Versionen 1.19.4 und 1.18.9 sind seit heute verfügbar.
   Sie beheben Sicherheitsprobleme in den Packages `os` und `net/http`.
 * 02.12.2022 - Gemäß einer Pressemeldung des Herstellers ist [ownCloud Infinite Scale
