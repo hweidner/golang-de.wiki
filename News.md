@@ -2,6 +2,9 @@
 
 ## 2022
 
+* 18.12.2022 - Das Programm des [Go Developer Room](https://fosdem.org/2023/schedule/track/go/)
+  auf der [FOSDEM 2023](https://fosdem.org/2023/) ist online. Der Track findet am Samstag 4.
+  Februar 2023 von 10:30 bis 19:00 Uhr statt.
 * 07.12.2022 - Es gibt einen ersten Release Candidate von Go 1.20. Die vorläufigen
   [Release Notes](https://tip.golang.org/doc/go1.20) informieren über die Neuerungen.
 * 06.12.2022 - Die angeküdigten Go-Versionen 1.19.4 und 1.18.9 sind seit heute verfügbar.

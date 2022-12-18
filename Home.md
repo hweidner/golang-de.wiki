@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+18.12.2022 - Das Programm des [Go Developer Room](https://fosdem.org/2023/schedule/track/go/)
+auf der [FOSDEM 2023](https://fosdem.org/2023/) ist online. Der Track findet am Samstag 4.
+Februar 2023 von 10:30 bis 19:00 Uhr statt.
+
 07.12.2022 - Es gibt einen ersten Release Candidate von Go 1.20. Die vorläufigen
 [Release Notes](https://tip.golang.org/doc/go1.20) informieren über die Neuerungen.
 
@@ -43,10 +47,6 @@ in der Standardbibliothek beheben.
 
 21.11.2022 - Der Google [Go Style Guide](https://google.github.io/styleguide/go/)
 für interne Entwicklungen ist nun öffentlich verfügbar.
-
-21.11.2022 - Die Konferenz [FOSDEM](https://fosdem.org/) findet nach zwei
-Online-Veranstaltungen 2023 wieder in Brüssel statt. Es soll wieder einen
-[Go Developer Room](https://github.com/go-devroom/cfp) geben.
 
 [Alle Nachrichten](News)
 
