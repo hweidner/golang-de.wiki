@@ -54,6 +54,7 @@ Weiterführende Artikel
 - [Programmiersprache Go bekommt integriertes Schwachstellenmanagement ](https://heise.de/-7255474)
 - [Generics in Go](https://heise.de/-5054380)
 - [Generics in Golang](https://www.source-fellows.com/golang-generics/)
+- [RESTful APIs in Go](https://entwickler.de/api/restful-apis-in-go)
 
 Vorträge auf FLOSS-Events
 -------------------------
