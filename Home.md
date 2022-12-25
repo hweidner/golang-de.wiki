@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+25.12.2022 - [The Go libraries that never failed us: 22 libraries you need to
+know](https://threedots.tech/post/list-of-recommended-libraries/) beschreibt eine
+kuratierte Liste von Third-Party Bibliotheken in Go, die sich in der Praxis
+bewährt haben.
+
 18.12.2022 - Das Programm des [Go Developer Room](https://fosdem.org/2023/schedule/track/go/)
 auf der [FOSDEM 2023](https://fosdem.org/2023/) ist online. Der Track findet am Samstag 4.
 Februar 2023 von 10:30 bis 19:00 Uhr statt.
@@ -40,13 +45,6 @@ Sie beheben Sicherheitsprobleme in den Packages `os` und `net/http`.
 von ownCloud, einer webbasierten Dateiablage und Anwendungsplattform, die als
 Ersatz für den Cloud Service Dropbox konzipiert war. Es wurde von Grund auf neu
 geschrieben und dabei PHP durch Go ersetzt.
-
-01.12.2022 - Am kommenden Dienstag (6.12.22) sollen die neuen Go-Versionen 1.19.4
-und 1.18.9 veröffentlicht werden, die mehrere bisher nicht benannte Sicherheitsprobleme
-in der Standardbibliothek beheben.
-
-21.11.2022 - Der Google [Go Style Guide](https://google.github.io/styleguide/go/)
-für interne Entwicklungen ist nun öffentlich verfügbar.
 
 [Alle Nachrichten](News)
 
