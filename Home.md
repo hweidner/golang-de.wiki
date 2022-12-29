@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+29.12.2022 - [D2](https://github.com/terrastruct/d2) ist ein Interpreter, der Diagramme
+zeichnet, die in einer Skriptsprache beschrieben sind. D2 ist in Go geschrieben und kann
+standalone oder als Library verwendet werden.
+
 25.12.2022 - [The Go libraries that never failed us: 22 libraries you need to
 know](https://threedots.tech/post/list-of-recommended-libraries/) beschreibt eine
 kuratierte Liste von Third-Party Bibliotheken in Go, die sich in der Praxis
