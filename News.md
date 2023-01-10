@@ -1,5 +1,15 @@
 # Aktuelles über Go
 
+## 2023
+
+* 10.01.2023 - Heute wurden Go 1.19.5 und 1.18.10 veröffentlicht. Die Releases beheben
+  eine Reihe kleinerer Fehler in allen Subsystemen.
+* 10.01.2023 - In einem [Blogposting](https://sourcehut.org/blog/2023-01-09-gomodulemirror/)
+  kündigt der Open-Source-Hoster Sourcehut an, künftig Zugriffe des
+  [Go Module Mirror](https://proxy.golang.org/) zu sperren. Grund sei der exorbitante
+  Traffic, den der Mirror erzeugt. Um weiterhin Module von SourceHut zu laden, muss
+  `git.sr.ht` in die GOPRIVATE Environment-Variable aufgenommen werden.
+
 ## 2022
 
 * 29.12.2022 - [D2](https://github.com/terrastruct/d2) ist ein Interpreter, der Diagramme

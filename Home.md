@@ -25,6 +25,15 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+10.01.2023 - Heute wurden Go 1.19.5 und 1.18.10 veröffentlicht. Die Releases beheben
+eine Reihe kleinerer Fehler in allen Subsystemen.
+
+10.01.2023 - In einem [Blogposting](https://sourcehut.org/blog/2023-01-09-gomodulemirror/)
+kündigt der Open-Source-Hoster Sourcehut an, künftig Zugriffe des
+[Go Module Mirror](https://proxy.golang.org/) zu sperren. Grund sei der exorbitante
+Traffic, den der Mirror erzeugt. Um weiterhin Module von SourceHut zu laden, muss
+`git.sr.ht` in die GOPRIVATE Environment-Variable aufgenommen werden.
+
 29.12.2022 - [D2](https://github.com/terrastruct/d2) ist ein Interpreter, der Diagramme
 zeichnet, die in einer Skriptsprache beschrieben sind. D2 ist in Go geschrieben und kann
 standalone oder als Library verwendet werden.
@@ -37,18 +46,6 @@ bewährt haben.
 18.12.2022 - Das Programm des [Go Developer Room](https://fosdem.org/2023/schedule/track/go/)
 auf der [FOSDEM 2023](https://fosdem.org/2023/) ist online. Der Track findet am Samstag 4.
 Februar 2023 von 10:30 bis 19:00 Uhr statt.
-
-07.12.2022 - Es gibt einen ersten Release Candidate von Go 1.20. Die vorläufigen
-[Release Notes](https://tip.golang.org/doc/go1.20) informieren über die Neuerungen.
-
-06.12.2022 - Die angeküdigten Go-Versionen 1.19.4 und 1.18.9 sind seit heute verfügbar.
-Sie beheben Sicherheitsprobleme in den Packages `os` und `net/http`.
-
-02.12.2022 - Gemäß einer Pressemeldung des Herstellers ist [ownCloud Infinite Scale
-(OCIS) produktionsreif](https://heise.de/-7364770). OCIS ist ein Nachfolgeprodukt
-von ownCloud, einer webbasierten Dateiablage und Anwendungsplattform, die als
-Ersatz für den Cloud Service Dropbox konzipiert war. Es wurde von Grund auf neu
-geschrieben und dabei PHP durch Go ersetzt.
 
 [Alle Nachrichten](News)
 
