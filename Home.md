@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+11.01.2023 - In der Januar-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
+wird C++ zur Programmiersprache des Jahres 2022 gekürt. Go belegt einen respektablen
+zwölften Platz, steigt aber gegenüber Januar 2022 nur um einen Platz.
+
 10.01.2023 - Heute wurden Go 1.19.5 und 1.18.10 veröffentlicht. Die Releases beheben
 eine Reihe kleinerer Fehler in allen Subsystemen.
 
