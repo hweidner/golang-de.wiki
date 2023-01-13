@@ -2,6 +2,8 @@
 
 ## 2023
 
+* 13.01.2023 - Seit heute gibt es einen dritten Release Candidate für Go 1.20.
+  Das Release soll planmäßig im Februar ferig sein.
 * 11.01.2023 - In der Januar-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
   wird C++ zur Programmiersprache des Jahres 2022 gekürt. Go belegt einen respektablen
   zwölften Platz, steigt aber gegenüber Januar 2022 nur um einen Platz.

@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+13.01.2023 - Seit heute gibt es einen dritten Release Candidate für Go 1.20.
+Das Release soll planmäßig im Februar ferig sein.
+
 11.01.2023 - In der Januar-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
 wird C++ zur Programmiersprache des Jahres 2022 gekürt. Go belegt einen respektablen
 zwölften Platz, steigt aber gegenüber Januar 2022 nur um einen Platz.
@@ -41,11 +44,6 @@ Traffic, den der Mirror erzeugt. Um weiterhin Module von SourceHut zu laden, mus
 29.12.2022 - [D2](https://github.com/terrastruct/d2) ist ein Interpreter, der Diagramme
 zeichnet, die in einer Skriptsprache beschrieben sind. D2 ist in Go geschrieben und kann
 standalone oder als Library verwendet werden.
-
-25.12.2022 - [The Go libraries that never failed us: 22 libraries you need to
-know](https://threedots.tech/post/list-of-recommended-libraries/) beschreibt eine
-kuratierte Liste von Third-Party Bibliotheken in Go, die sich in der Praxis
-bewährt haben.
 
 18.12.2022 - Das Programm des [Go Developer Room](https://fosdem.org/2023/schedule/track/go/)
 auf der [FOSDEM 2023](https://fosdem.org/2023/) ist online. Der Track findet am Samstag 4.
