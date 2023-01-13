@@ -2,6 +2,11 @@
 
 ## 2023
 
+* 13.01.2023 - Eines der bekanntesten 3rd-party Packages für die Entwicklung webbasierter
+  Anwendungen ist das [Gorilla Toolkit](https://www.gorillatoolkit.org/).
+  Mangels Manpower wurde es seit einiger Zeit nicht mehr weiter entwickelt.
+  Da sich kein neuer Maintainer gefunden hat, wurden Ende 2022 die entsprechenden
+  [Repositories auf Github](https://github.com/gorilla) nun in den Archivmodus versetzt.
 * 13.01.2023 - Seit heute gibt es einen dritten Release Candidate für Go 1.20.
   Das Release soll planmäßig im Februar ferig sein.
 * 11.01.2023 - In der Januar-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
