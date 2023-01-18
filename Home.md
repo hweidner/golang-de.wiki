@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+18.01.2023 - Anläßlich der JetBrains Entwicklerbefragung analysiert das GoLand Blog den
+[aktuellen Stand](https://blog.jetbrains.com/go/2023/01/17/what-s-new-in-go-the-developer-ecosystem-report-2022/)
+der Sprache Go.
+
 18.01.2023 - Laut der [JetBrains Entwicklerbefragung](https://www.jetbrains.com/lp/devecosystem-2022/)
 von 2022 ist Go nach künstlicher Intelligenz, Rust und dem Javascript-Ökosystem die
 vielversprechndste Technologie für Softwareentwickler.
