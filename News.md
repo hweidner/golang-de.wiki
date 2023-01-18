@@ -2,6 +2,9 @@
 
 ## 2023
 
+* 18.01.2023 - Laut der [JetBrains Entwicklerbefragung](https://www.jetbrains.com/lp/devecosystem-2022/)
+  von 2022 ist Go nach künstlicher Intelligenz, Rust und dem Javascript-Ökosystem die
+  vielversprechndste Technologie für Softwareentwickler.
 * 13.01.2023 - Eines der bekanntesten 3rd-party Packages für die Entwicklung webbasierter
   Anwendungen ist das [Gorilla Toolkit](https://www.gorillatoolkit.org/).
   Mangels Manpower wurde es seit einiger Zeit nicht mehr weiter entwickelt.

@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+18.01.2023 - Laut der [JetBrains Entwicklerbefragung](https://www.jetbrains.com/lp/devecosystem-2022/)
+von 2022 ist Go nach künstlicher Intelligenz, Rust und dem Javascript-Ökosystem die
+vielversprechndste Technologie für Softwareentwickler.
+
 13.01.2023 - Eines der bekanntesten 3rd-party Packages für die Entwicklung webbasierter
 Anwendungen ist das [Gorilla Toolkit](https://www.gorillatoolkit.org/).
 Mangels Manpower wurde es seit einiger Zeit nicht mehr weiter entwickelt.
@@ -46,10 +50,6 @@ kündigt der Open-Source-Hoster Sourcehut an, künftig Zugriffe des
 [Go Module Mirror](https://proxy.golang.org/) zu sperren. Grund sei der exorbitante
 Traffic, den der Mirror erzeugt. Um weiterhin Module von SourceHut zu laden, muss
 `git.sr.ht` in die GOPRIVATE Environment-Variable aufgenommen werden.
-
-29.12.2022 - [D2](https://github.com/terrastruct/d2) ist ein Interpreter, der Diagramme
-zeichnet, die in einer Skriptsprache beschrieben sind. D2 ist in Go geschrieben und kann
-standalone oder als Library verwendet werden.
 
 18.12.2022 - Das Programm des [Go Developer Room](https://fosdem.org/2023/schedule/track/go/)
 auf der [FOSDEM 2023](https://fosdem.org/2023/) ist online. Der Track findet am Samstag 4.
