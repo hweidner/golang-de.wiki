@@ -25,7 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
-18.01.2023 - Anläßlich der JetBrains Entwicklerbefragung analysiert das GoLand Blog den
+23.01.2023 - In einem
+[Paper](https://media.defense.gov/2022/Nov/10/2003112742/-1/-1/0/CSI_SOFTWARE_MEMORY_SAFETY.PDF)
+fordert die NSA dazu auf, nur noch speichersichere Programmiersprachen einzusetzen.
+Dabei werden explizit  C#, Go, Java, Ruby, Rust und Swift genannt, als Negativbeispiele
+sind C und C++ aufgeführt.
+
+18.01.2023 - Anlässlich der JetBrains Entwicklerbefragung analysiert das GoLand Blog den
 [aktuellen Stand](https://blog.jetbrains.com/go/2023/01/17/what-s-new-in-go-the-developer-ecosystem-report-2022/)
 der Sprache Go.
 
@@ -45,15 +51,6 @@ Das Release soll planmäßig im Februar ferig sein.
 11.01.2023 - In der Januar-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
 wird C++ zur Programmiersprache des Jahres 2022 gekürt. Go belegt einen respektablen
 zwölften Platz, steigt aber gegenüber Januar 2022 nur um einen Platz.
-
-10.01.2023 - Heute wurden Go 1.19.5 und 1.18.10 veröffentlicht. Die Releases beheben
-eine Reihe kleinerer Fehler in allen Subsystemen.
-
-10.01.2023 - In einem [Blogposting](https://sourcehut.org/blog/2023-01-09-gomodulemirror/)
-kündigt der Open-Source-Hoster Sourcehut an, künftig Zugriffe des
-[Go Module Mirror](https://proxy.golang.org/) zu sperren. Grund sei der exorbitante
-Traffic, den der Mirror erzeugt. Um weiterhin Module von SourceHut zu laden, muss
-`git.sr.ht` in die GOPRIVATE Environment-Variable aufgenommen werden.
 
 18.12.2022 - Das Programm des [Go Developer Room](https://fosdem.org/2023/schedule/track/go/)
 auf der [FOSDEM 2023](https://fosdem.org/2023/) ist online. Der Track findet am Samstag 4.

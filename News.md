@@ -2,7 +2,12 @@
 
 ## 2023
 
-* 18.01.2023 - Anläßlich der JetBrains Entwicklerbefragung analysiert das GoLand Blog den
+* 23.01.2023 - In einem
+  [Paper](https://media.defense.gov/2022/Nov/10/2003112742/-1/-1/0/CSI_SOFTWARE_MEMORY_SAFETY.PDF)
+  fordert die NSA dazu auf, nur noch speichersichere Programmiersprachen einzusetzen.
+  Dabei werden explizit  C#, Go, Java, Ruby, Rust und Swift genannt, als Negativbeispiele
+  sind C und C++ aufgeführt.
+* 18.01.2023 - Anlässlich der JetBrains Entwicklerbefragung analysiert das GoLand Blog den
   [aktuellen Stand](https://blog.jetbrains.com/go/2023/01/17/what-s-new-in-go-the-developer-ecosystem-report-2022/)
   der Sprache Go.
 * 18.01.2023 - Laut der [JetBrains Entwicklerbefragung](https://www.jetbrains.com/lp/devecosystem-2022/)
