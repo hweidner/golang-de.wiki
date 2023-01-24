@@ -2,6 +2,10 @@
 
 ## 2023
 
+* 24.01.2023 - Das Go Team ruft zur
+  [Teilnahme an der Go Entwicklerbefragung 2023](https://go.dev/blog/survey2023-q1)
+  auf., die noch bis zum 8. Februar geöffnet ist. Die Ergebnisse sollen im März
+  verfügbar sein.
 * 23.01.2023 - In einem
   [Paper](https://media.defense.gov/2022/Nov/10/2003112742/-1/-1/0/CSI_SOFTWARE_MEMORY_SAFETY.PDF)
   fordert die NSA dazu auf, nur noch speichersichere Programmiersprachen einzusetzen.
@@ -22,7 +26,7 @@
   Das Release soll planmäßig im Februar ferig sein.
 * 11.01.2023 - In der Januar-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
   wird C++ zur Programmiersprache des Jahres 2022 gekürt. Go belegt einen respektablen
-  zwölften Platz, steigt aber gegenüber Januar 2022 nur um einen Platz.
+  zwölften Platz, verbesert sich aber gegenüber Januar 2022 nur um einen Platz.
 * 10.01.2023 - Heute wurden Go 1.19.5 und 1.18.10 veröffentlicht. Die Releases beheben
   eine Reihe kleinerer Fehler in allen Subsystemen.
 * 10.01.2023 - In einem [Blogposting](https://sourcehut.org/blog/2023-01-09-gomodulemirror/)
