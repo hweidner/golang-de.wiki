@@ -2,6 +2,9 @@
 
 ## 2023
 
+* 29.01.2023 - Ein [Artikel auf
+  Golem](https://www.golem.de/news/programmiersprache-das-aendert-sich-in-go-1-20-2301-171447.html)
+  beschreibt die Änderungen von Go 1.20, das im Februar veröffentlicht werden soll.
 * 24.01.2023 - Das Go Team ruft zur
   [Teilnahme an der Go Entwicklerbefragung 2023](https://go.dev/blog/survey2023-q1)
   auf., die noch bis zum 8. Februar geöffnet ist. Die Ergebnisse sollen im März

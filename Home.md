@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+29.01.2023 - Ein [Artikel auf
+Golem](https://www.golem.de/news/programmiersprache-das-aendert-sich-in-go-1-20-2301-171447.html)
+beschreibt die Änderungen von Go 1.20, das im Februar veröffentlicht werden soll.
+
 24.01.2023 - Das Go Team ruft zur
 [Teilnahme an der Go Entwicklerbefragung 2023](https://go.dev/blog/survey2023-q1)
 auf, was noch bis zum 8. Februar möglich ist. Die Ergebnisse sollen im März
@@ -49,9 +53,6 @@ Anwendungen ist das [Gorilla Toolkit](https://www.gorillatoolkit.org/).
 Mangels Manpower wurde es seit einiger Zeit nicht mehr weiter entwickelt.
 Da sich kein neuer Maintainer gefunden hat, wurden Ende 2022 die entsprechenden
 [Repositories auf Github](https://github.com/gorilla) nun in den Archivmodus versetzt.
-
-13.01.2023 - Seit heute gibt es einen dritten Release Candidate für Go 1.20.
-Das Release soll planmäßig im Februar ferig sein.
 
 18.12.2022 - Das Programm des [Go Developer Room](https://fosdem.org/2023/schedule/track/go/)
 auf der [FOSDEM 2023](https://fosdem.org/2023/) ist online. Der Track findet am Samstag 4.
