@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+01.02.2023 - Heute wurde [Go 1.20 veröffentlicht](https://go.dev/blog/go1.20).
+Erstmals enthält das Go-Archiv nicht mehr die vorcompilierten Standardbibliotheken
+für die jeweilige Architektur. Daher sind die Downloads um ca. 1/3 kleiner, dafür
+dauern die ersten Builds mit der neuen Version etwas länger.
+
 29.01.2023 - Ein [Artikel auf
 Golem](https://www.golem.de/news/programmiersprache-das-aendert-sich-in-go-1-20-2301-171447.html)
 beschreibt die Änderungen von Go 1.20, das im Februar veröffentlicht werden soll.
@@ -43,16 +48,6 @@ sind C und C++ aufgeführt.
 18.01.2023 - Anlässlich der JetBrains Entwicklerbefragung analysiert das GoLand Blog den
 [aktuellen Stand](https://blog.jetbrains.com/go/2023/01/17/what-s-new-in-go-the-developer-ecosystem-report-2022/)
 der Sprache Go.
-
-18.01.2023 - Laut der [JetBrains Entwicklerbefragung](https://www.jetbrains.com/lp/devecosystem-2022/)
-von 2022 ist Go nach künstlicher Intelligenz, Rust und dem Javascript-Ökosystem die
-vielversprechndste Technologie für Softwareentwickler.
-
-13.01.2023 - Eines der bekanntesten 3rd-party Packages für die Entwicklung webbasierter
-Anwendungen ist das [Gorilla Toolkit](https://www.gorillatoolkit.org/).
-Mangels Manpower wurde es seit einiger Zeit nicht mehr weiter entwickelt.
-Da sich kein neuer Maintainer gefunden hat, wurden Ende 2022 die entsprechenden
-[Repositories auf Github](https://github.com/gorilla) nun in den Archivmodus versetzt.
 
 18.12.2022 - Das Programm des [Go Developer Room](https://fosdem.org/2023/schedule/track/go/)
 auf der [FOSDEM 2023](https://fosdem.org/2023/) ist online. Der Track findet am Samstag 4.

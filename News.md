@@ -2,6 +2,10 @@
 
 ## 2023
 
+* 01.02.2023 - Heute wurde [Go 1.20 veröffentlicht](https://go.dev/blog/go1.20).
+  Erstmals enthält das Go-Archiv nicht mehr die vorcompilierten Standardbibliotheken
+  für die jeweilige Architektur. Daher sind die Downloads um ca. 1/3 kleiner, dafür
+  dauern die ersten Builds mit der neuen Version etwas länger.
 * 29.01.2023 - Ein [Artikel auf
   Golem](https://www.golem.de/news/programmiersprache-das-aendert-sich-in-go-1-20-2301-171447.html)
   beschreibt die Änderungen von Go 1.20, das im Februar veröffentlicht werden soll.
