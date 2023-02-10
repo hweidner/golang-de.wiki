@@ -2,6 +2,13 @@
 
 ## 2023
 
+* 10.02.2023 - Am kommenden Dienstag (14.2.23) werden Go 1.20.1 und 1.19.6
+  veröffentlicht. Darin sind bisher nicht näher benannte Sicherheitsprobleme
+  in der Standardbibliothek behoben.
+* 09.02.2023 - Das Go-Team
+  [diskutiert über die Frage](https://github.com/golang/go/discussions/58409),
+  ob die Go Toolchain zukünftig Nutzungsstatistiken sammeln und an das Go-Projekt
+  übertragen soll, und ob dies als Opt-In oder Opt-Out geschehen soll.
 * 01.02.2023 - Heute wurde [Go 1.20 veröffentlicht](https://go.dev/blog/go1.20).
   Erstmals enthält das Go-Archiv nicht mehr die vorcompilierten Standardbibliotheken
   für die jeweilige Architektur. Daher sind die Downloads um ca. 1/3 kleiner, dafür

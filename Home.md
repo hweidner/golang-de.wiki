@@ -25,6 +25,15 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+10.02.2023 - Am kommenden Dienstag (14.2.23) werden Go 1.20.1 und 1.19.6
+veröffentlicht. Darin sind bisher nicht näher benannte Sicherheitsprobleme
+in der Standardbibliothek behoben.
+
+09.02.2023 - Das Go-Team
+[diskutiert über die Frage](https://github.com/golang/go/discussions/58409),
+ob die Go Toolchain zukünftig Nutzungsstatistiken sammeln und an das Go-Projekt
+übertragen soll, und ob dies als Opt-In oder Opt-Out geschehen soll.
+
 01.02.2023 - Heute wurde [Go 1.20 veröffentlicht](https://go.dev/blog/go1.20).
 Erstmals enthält das Go-Archiv nicht mehr die vorcompilierten Standardbibliotheken
 für die jeweilige Architektur. Daher sind die Downloads um ca. 1/3 kleiner, dafür
@@ -44,14 +53,6 @@ verfügbar sein.
 fordert die NSA dazu auf, nur noch speichersichere Programmiersprachen einzusetzen.
 Dabei werden explizit  C#, Go, Java, Ruby, Rust und Swift genannt, als Negativbeispiele
 sind C und C++ aufgeführt.
-
-18.01.2023 - Anlässlich der JetBrains Entwicklerbefragung analysiert das GoLand Blog den
-[aktuellen Stand](https://blog.jetbrains.com/go/2023/01/17/what-s-new-in-go-the-developer-ecosystem-report-2022/)
-der Sprache Go.
-
-18.12.2022 - Das Programm des [Go Developer Room](https://fosdem.org/2023/schedule/track/go/)
-auf der [FOSDEM 2023](https://fosdem.org/2023/) ist online. Der Track findet am Samstag 4.
-Februar 2023 von 10:30 bis 19:00 Uhr statt.
 
 [Alle Nachrichten](News)
 
