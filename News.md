@@ -2,6 +2,12 @@
 
 ## 2023
 
+* 15.02.2023 - Die angekündigten Patch Releases Go 1.20.1 und 1.19.6 wurden freigegeben.
+  Die behobenen Sicherheitsprobleme befinden sich in den Packages
+  [path/filepath](https://pkg.go.dev/path/filepath),
+  [net/http](https://pkg.go.dev/net/http),
+  [mime/multipart](https://pkg.go.dev/mime/multipart) und
+  [crypto/tls](https://pkg.go.dev/crypto/tls).
 * 10.02.2023 - Am kommenden Dienstag (14.2.23) werden Go 1.20.1 und 1.19.6
   veröffentlicht. Darin sind bisher nicht näher benannte Sicherheitsprobleme
   in der Standardbibliothek behoben.
