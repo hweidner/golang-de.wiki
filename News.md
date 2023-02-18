@@ -2,6 +2,8 @@
 
 ## 2023
 
+* 17.02.2023 - Der bisher inoffizielle [Go Client für Redis](https://github.com/redis/go-redis) ist
+  jetzt [offizieller Bestandteil von Redis](https://redis.com/blog/go-redis-official-redis-client/).
 * 15.02.2023 - Die angekündigten Patch Releases Go 1.20.1 und 1.19.6 wurden freigegeben.
   Die behobenen Sicherheitsprobleme befinden sich in den Packages
   [path/filepath](https://pkg.go.dev/path/filepath),
