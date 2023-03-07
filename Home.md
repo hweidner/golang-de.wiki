@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+07.03.2023 - Die neuen Go-Versionen 1.20.2 und 1.19.7 beheben ein kleineres Sicherheitsproblem
+im Package [crypto/elliptic](https://pkg.go.dev/crypto/elliptic).
+
 17.02.2023 - Der bisher inoffizielle [Go Client für Redis](https://github.com/redis/go-redis) ist
 jetzt [offizieller Bestandteil von Redis](https://redis.com/blog/go-redis-official-redis-client/).
 
@@ -39,15 +42,6 @@ Die behobenen Sicherheitsprobleme befinden sich in den Packages
 [diskutiert über die Frage](https://github.com/golang/go/discussions/58409),
 ob die Go Toolchain zukünftig Nutzungsstatistiken sammeln und an das Go-Projekt
 übertragen soll, und ob dies als Opt-In oder Opt-Out geschehen soll.
-
-01.02.2023 - Heute wurde [Go 1.20 veröffentlicht](https://go.dev/blog/go1.20).
-Erstmals enthält das Go-Archiv nicht mehr die vorcompilierten Standardbibliotheken
-für die jeweilige Architektur. Daher sind die Downloads um ca. 1/3 kleiner, dafür
-dauern die ersten Builds mit der neuen Version etwas länger.
-
-29.01.2023 - Ein [Artikel auf
-Golem](https://www.golem.de/news/programmiersprache-das-aendert-sich-in-go-1-20-2301-171447.html)
-beschreibt die Änderungen von Go 1.20, das im Februar veröffentlicht werden soll.
 
 [Alle Nachrichten](News)
 

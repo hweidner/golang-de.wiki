@@ -2,6 +2,8 @@
 
 ## 2023
 
+* 07.03.2023 - Die neuen Go-Versionen 1.20.2 und 1.19.7 beheben ein kleineres Sicherheitsproblem
+  im Package [crypto/elliptic](https://pkg.go.dev/crypto/elliptic).
 * 17.02.2023 - Der bisher inoffizielle [Go Client für Redis](https://github.com/redis/go-redis) ist
   jetzt [offizieller Bestandteil von Redis](https://redis.com/blog/go-redis-official-redis-client/).
 * 15.02.2023 - Die angekündigten Patch Releases Go 1.20.1 und 1.19.6 wurden freigegeben.
