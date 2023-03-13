@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+14.03.2023 - Die NoSQL Datenbank MongoDB ist durch die Abkehr von ihrer Open Source
+Lizenz in Ungnade gefallen. Mit [PolygonDB](https://github.com/JewishLewish/PolygonDB)
+gibt es einen schlanken und ressourcensparenden Ersatz.
+
 13.03.2023 - Zu den prominenten abgekündigten Go-Libraries zählt das
 [Gorilla Toolkit](https://www.gorillatoolkit.org/).
 [GRRT](https://pkg.go.dev/github.com/GolangToolKits/grrt) ist ein Drop-In
