@@ -2,6 +2,8 @@
 
 ## 2023
 
+* 12.03.2023 - Im [TIOBE Index](https://www.tiobe.com/tiobe-index/) für März 2023
+  ist Go in die TOP 10 zurückgekehrt.
 * 07.03.2023 - Die neuen Go-Versionen 1.20.2 und 1.19.7 beheben ein kleineres Sicherheitsproblem
   im Package [crypto/elliptic](https://pkg.go.dev/crypto/elliptic).
 * 17.02.2023 - Der bisher inoffizielle [Go Client für Redis](https://github.com/redis/go-redis) ist

@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+12.03.2023 - Im [TIOBE Index](https://www.tiobe.com/tiobe-index/) für März 2023
+ist Go in die TOP 10 zurückgekehrt.
+
 07.03.2023 - Die neuen Go-Versionen 1.20.2 und 1.19.7 beheben ein kleineres Sicherheitsproblem
 im Package [crypto/elliptic](https://pkg.go.dev/crypto/elliptic).
 
