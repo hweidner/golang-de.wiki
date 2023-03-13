@@ -2,6 +2,13 @@
 
 ## 2023
 
+* 14.03.2023 - Die NoSQL Datenbank MongoDB ist durch die Abkehr von ihrer Open Source
+  Lizenz in Ungnade gefallen. Mit [PolygonDB](https://github.com/JewishLewish/PolygonDB)
+  gibt es einen schlanken und ressourcensparenden Ersatz.
+* 13.03.2023 - Zu den prominenten abgekündigten Go-Libraries zählt das
+  [Gorilla Toolkit](https://www.gorillatoolkit.org/).
+  [GRRT](https://pkg.go.dev/github.com/GolangToolKits/grrt) ist ein Drop-In
+  Ersatz für den Gorilla Router [mux](https://github.com/gorilla/mux).
 * 12.03.2023 - Im [TIOBE Index](https://www.tiobe.com/tiobe-index/) für März 2023
   ist Go in die TOP 10 zurückgekehrt.
 * 07.03.2023 - Die neuen Go-Versionen 1.20.2 und 1.19.7 beheben ein kleineres Sicherheitsproblem

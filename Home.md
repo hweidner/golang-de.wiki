@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+13.03.2023 - Zu den prominenten abgekündigten Go-Libraries zählt das
+[Gorilla Toolkit](https://www.gorillatoolkit.org/).
+[GRRT](https://pkg.go.dev/github.com/GolangToolKits/grrt) ist ein Drop-In
+Ersatz für den Gorilla Router [mux](https://github.com/gorilla/mux).
+
 12.03.2023 - Im [TIOBE Index](https://www.tiobe.com/tiobe-index/) für März 2023
 ist Go in die TOP 10 zurückgekehrt.
 
