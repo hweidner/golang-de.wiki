@@ -25,6 +25,14 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+30.03.2023 - Das Go Team kündigt die Verfügbarkeit von Go 1.20.3 und 1.19.8 am kommenden
+Dienstag an. Darin werden Sicherheitsprobleme im Zusammenhang mit den Advisories
+[CVE-2023-24534](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24534),
+[CVE-2023-24536](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24536),
+[CVE-2023-24537](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24537), und
+[CVE-2023-24538](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24538)
+(deren Inhalt noch nicht publiziert ist) behoben.
+
 14.03.2023 - Die NoSQL Datenbank MongoDB ist durch die Abkehr von ihrer Open Source
 Lizenz in Ungnade gefallen. Mit [PolygonDB](https://github.com/JewishLewish/PolygonDB)
 gibt es einen schlanken und ressourcensparenden Ersatz.
@@ -39,21 +47,6 @@ ist Go in die TOP 10 zurückgekehrt.
 
 07.03.2023 - Die neuen Go-Versionen 1.20.2 und 1.19.7 beheben ein kleineres Sicherheitsproblem
 im Package [crypto/elliptic](https://pkg.go.dev/crypto/elliptic).
-
-17.02.2023 - Der bisher inoffizielle [Go Client für Redis](https://github.com/redis/go-redis) ist
-jetzt [offizieller Bestandteil von Redis](https://redis.com/blog/go-redis-official-redis-client/).
-
-15.02.2023 - Die angekündigten Patch Releases Go 1.20.1 und 1.19.6 wurden freigegeben.
-Die behobenen Sicherheitsprobleme befinden sich in den Packages
-[path/filepath](https://pkg.go.dev/path/filepath),
-[net/http](https://pkg.go.dev/net/http),
-[mime/multipart](https://pkg.go.dev/mime/multipart) und
-[crypto/tls](https://pkg.go.dev/crypto/tls).
-
-09.02.2023 - Das Go-Team
-[diskutiert über die Frage](https://github.com/golang/go/discussions/58409),
-ob die Go Toolchain zukünftig Nutzungsstatistiken sammeln und an das Go-Projekt
-übertragen soll, und ob dies als Opt-In oder Opt-Out geschehen soll.
 
 [Alle Nachrichten](News)
 
