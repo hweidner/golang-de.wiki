@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+14.04.2023 - Mit [FerretDB](https://github.com/FerretDB/FerretDB) steht eine weitere
+freie Alternative zu dem mittlerweile proprietären MongoDB bereit. FerretDB bietet
+ein zu MongoDB API-kompatibles Frontend, speichert die Daten aber in einem Backend
+wie PostgreSQL, Tigris, SAP HANA und SQLite.
+
 30.03.2023 - Das Go Team kündigt die Verfügbarkeit von Go 1.20.3 und 1.19.8 am kommenden
 Dienstag an. Darin werden Sicherheitsprobleme im Zusammenhang mit den Advisories
 [CVE-2023-24534](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24534),
@@ -41,12 +46,6 @@ gibt es einen schlanken und ressourcensparenden Ersatz.
 [Gorilla Toolkit](https://www.gorillatoolkit.org/).
 [GRRT](https://pkg.go.dev/github.com/GolangToolKits/grrt) ist ein Drop-In
 Ersatz für den Gorilla Router [mux](https://github.com/gorilla/mux).
-
-12.03.2023 - Im [TIOBE Index](https://www.tiobe.com/tiobe-index/) für März 2023
-ist Go in die TOP 10 zurückgekehrt.
-
-07.03.2023 - Die neuen Go-Versionen 1.20.2 und 1.19.7 beheben ein kleineres Sicherheitsproblem
-im Package [crypto/elliptic](https://pkg.go.dev/crypto/elliptic).
 
 [Alle Nachrichten](News)
 

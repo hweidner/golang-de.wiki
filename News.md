@@ -2,6 +2,10 @@
 
 ## 2023
 
+* 14.04.2023 - Mit [FerretDB](https://github.com/FerretDB/FerretDB) steht eine weitere
+  freie Alternative zu dem mittlerweile proprietären MongoDB bereit. FerretDB bietet
+  ein zu MongoDB API-kompatibles Frontend, speichert die Daten aber in einem Backend
+  wie PostgreSQL, Tigris, SAP HANA und SQLite.
 * 30.03.2023 - Das Go Team kündigt die Verfügbarkeit von Go 1.20.3 und 1.19.8 am kommenden
   Dienstag an. Darin werden Sicherheitsprobleme im Zusammenhang mit den Advisories
   [CVE-2023-24534](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24534),
