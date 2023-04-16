@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+16.04.2023 - Zu den bekanntesten Anwendungen in Go gehört der Static Webseite
+Generator [Hugo](https://gohugo.io/). Mit [BearClaw](https://www.bearclaw.blog/)
+gibt es eine schlankere und weniger komplexe Alternative.
+
 14.04.2023 - Mit [FerretDB](https://github.com/FerretDB/FerretDB) steht eine weitere
 freie Alternative zu dem mittlerweile proprietären MongoDB bereit. FerretDB bietet
 ein zu MongoDB API-kompatibles Frontend, speichert die Daten aber in einem Backend
