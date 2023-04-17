@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+18.04.2023 - [lazydocker](https://github.com/jesseduffield/lazydocker)
+ist ein terminalbasiertes Verwaltungstool für Docker Container. In einer
+übersichtlicen TUI lassen sich Container, Images und Volumes auswählen,
+ihre Logsfiles und Statusinformationen anzeigen und einfache Kommandos wie
+Neustarts ausführen.
+
 16.04.2023 - Zu den bekanntesten Anwendungen in Go gehört der Static Webseite
 Generator [Hugo](https://gohugo.io/). Mit [BearClaw](https://www.bearclaw.blog/)
 gibt es eine schlankere und weniger komplexe Alternative.
@@ -45,11 +51,6 @@ Dienstag an. Darin werden Sicherheitsprobleme im Zusammenhang mit den Advisories
 14.03.2023 - Die NoSQL Datenbank MongoDB ist durch die Abkehr von ihrer Open Source
 Lizenz in Ungnade gefallen. Mit [PolygonDB](https://github.com/JewishLewish/PolygonDB)
 gibt es einen schlanken und ressourcensparenden Ersatz.
-
-13.03.2023 - Zu den prominenten abgekündigten Go-Libraries zählt das
-[Gorilla Toolkit](https://www.gorillatoolkit.org/).
-[GRRT](https://pkg.go.dev/github.com/GolangToolKits/grrt) ist ein Drop-In
-Ersatz für den Gorilla Router [mux](https://github.com/gorilla/mux).
 
 [Alle Nachrichten](News)
 

@@ -2,6 +2,11 @@
 
 ## 2023
 
+* 18.04.2023 - [lazydocker](https://github.com/jesseduffield/lazydocker)
+  ist ein terminalbasiertes Verwaltungstool für Docker Container. In einer
+  übersichtlicen TUI lassen sich Container, Images und Volumes auswählen,
+  ihre Logsfiles und Statusinformationen anzeigen und einfache Kommandos wie
+  Neustarts ausführen.
 * 16.04.2023 - Zu den bekanntesten Anwendungen in Go gehört der Static Webseite
   Generator [Hugo](https://gohugo.io/). Mit [BearClaw](https://www.bearclaw.blog/)
   gibt es eine schlankere und weniger komplexe Alternative.
