@@ -2,6 +2,12 @@
 
 ## 2023
 
+* 27.04.2023 - Am kommenden Dienstag (2. Mai) sollen Go 1.20.4 und 1.19.9
+  freigegeben werden. Die Releases beheben Sicherheitsprobleme zu den
+  Advisories
+  [CVE-2023-24539](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24539),
+  [CVE-2023-24540](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24540) und
+  [CVE-2023-29400](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29400).
 * 18.04.2023 - [lazydocker](https://github.com/jesseduffield/lazydocker)
   ist ein terminalbasiertes Verwaltungstool für Docker Container. In einer
   übersichtlicen TUI lassen sich Container, Images und Volumes auswählen,

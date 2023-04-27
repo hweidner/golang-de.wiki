@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+27.04.2023 - Am kommenden Dienstag (2. Mai) sollen Go 1.20.4 und 1.19.9
+freigegeben werden. Die Releases beheben Sicherheitsprobleme zu den
+Advisories
+[CVE-2023-24539](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24539),
+[CVE-2023-24540](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24540) und
+[CVE-2023-29400](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29400).
+
 18.04.2023 - [lazydocker](https://github.com/jesseduffield/lazydocker)
 ist ein terminalbasiertes Verwaltungstool für Docker Container. In einer
 übersichtlicen TUI lassen sich Container, Images und Volumes auswählen,
@@ -39,18 +46,6 @@ gibt es eine schlankere und weniger komplexe Alternative.
 freie Alternative zu dem mittlerweile proprietären MongoDB bereit. FerretDB bietet
 ein zu MongoDB API-kompatibles Frontend, speichert die Daten aber in einem Backend
 wie PostgreSQL, Tigris, SAP HANA und SQLite.
-
-30.03.2023 - Das Go Team kündigt die Verfügbarkeit von Go 1.20.3 und 1.19.8 am kommenden
-Dienstag an. Darin werden Sicherheitsprobleme im Zusammenhang mit den Advisories
-[CVE-2023-24534](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24534),
-[CVE-2023-24536](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24536),
-[CVE-2023-24537](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24537), und
-[CVE-2023-24538](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24538)
-(deren Inhalt noch nicht publiziert ist) behoben.
-
-14.03.2023 - Die NoSQL Datenbank MongoDB ist durch die Abkehr von ihrer Open Source
-Lizenz in Ungnade gefallen. Mit [PolygonDB](https://github.com/JewishLewish/PolygonDB)
-gibt es einen schlanken und ressourcensparenden Ersatz.
 
 [Alle Nachrichten](News)
 
