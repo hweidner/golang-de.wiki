@@ -2,6 +2,10 @@
 
 ## 2023
 
+* 02.05.2023 - Wie angekündigt, wurden heute Go 1.20.4 und 1.19.9 freigegeben.
+  Die behobenen Fehler betreffen alle die Bereinigung von HTML/CSS durch die
+  Bibliothek [template/html](https://pkg.go.dev/html/template) und wurden bei
+  der Entwicklung von [Mattermost](https://mattermost.com/) entdeckt.
 * 27.04.2023 - Am kommenden Dienstag (2. Mai) sollen Go 1.20.4 und 1.19.9
   freigegeben werden. Die Releases beheben Sicherheitsprobleme zu den
   Advisories
