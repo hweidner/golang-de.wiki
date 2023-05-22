@@ -2,6 +2,10 @@
 
 ## 2023
 
+* 22.05.2023 - Paypal hat seine eigene in Go geschriebene verteilte Key-Value-Datenbank
+  [JunoDB](https://github.com/paypal/junodb) als Open Source Software unter der
+  Apache-2 Lizenz [veröffentlicht](https://heise.de/-9061549). JunoDB kann als Cache DB
+  vergleichbar zu Redis, aber auch für persistente Datenspeicherung genutzt werden.
 * 02.05.2023 - Wie angekündigt, wurden heute Go 1.20.4 und 1.19.9 freigegeben.
   Die behobenen Fehler betreffen alle die Bereinigung von HTML/CSS durch die
   Bibliothek [template/html](https://pkg.go.dev/html/template) und wurden bei

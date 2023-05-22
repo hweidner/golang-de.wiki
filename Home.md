@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+22.05.2023 - Paypal hat seine eigene in Go geschriebene verteilte Key-Value-Datenbank
+[JunoDB](https://github.com/paypal/junodb) als Open Source Software unter der
+Apache-2 Lizenz [veröffentlicht](https://heise.de/-9061549). JunoDB kann als Cache DB
+vergleichbar zu Redis, aber auch für persistente Datenspeicherung genutzt werden.
+
 02.05.2023 - Wie angekündigt, wurden heute Go 1.20.4 und 1.19.9 freigegeben.
 Die behobenen Fehler betreffen alle die Bereinigung von HTML/CSS durch die
 Bibliothek [template/html](https://pkg.go.dev/html/template) und wurden bei
@@ -42,15 +47,6 @@ ist ein terminalbasiertes Verwaltungstool für Docker Container. In einer
 übersichtlichen TUI lassen sich Container, Images und Volumes auswählen,
 ihre Logfiles und Statusinformationen anzeigen und einfache Kommandos wie
 Neustarts ausführen.
-
-16.04.2023 - Zu den bekanntesten Anwendungen in Go gehört der Static Webseite
-Generator [Hugo](https://gohugo.io/). Mit [BearClaw](https://www.bearclaw.blog/)
-gibt es eine schlankere und weniger komplexe Alternative.
-
-14.04.2023 - Mit [FerretDB](https://github.com/FerretDB/FerretDB) steht eine weitere
-freie Alternative zu dem mittlerweile proprietären MongoDB bereit. FerretDB bietet
-ein zu MongoDB API-kompatibles Frontend, speichert die Daten aber in einem Backend
-wie PostgreSQL, Tigris, SAP HANA und SQLite.
 
 [Alle Nachrichten](News)
 
