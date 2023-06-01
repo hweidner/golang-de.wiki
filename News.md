@@ -2,6 +2,14 @@
 
 ## 2023
 
+* 01.06.2021 - Das Go-Team hat die Veröffentlichung von Go 1.20.5 and Go 1.19.10
+  am kommenden Dienstag (6. Juni) angekündigt. Darin sollen Sicherheitslücken betreffend
+  der (noch nicht öffentlichen) CVEs
+  [CVE-2023-29402](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29402),
+  [CVE-2023-29403](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29403),
+  [CVE-2023-29404](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29404) und
+  [CVE-2023-29405](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29405)
+  behoben sein.
 * 22.05.2023 - Paypal hat seine eigene in Go geschriebene verteilte Key-Value-Datenbank
   [JunoDB](https://github.com/paypal/junodb) als Open Source Software unter der
   Apache-2 Lizenz [veröffentlicht](https://heise.de/-9061549). JunoDB kann als Cache DB

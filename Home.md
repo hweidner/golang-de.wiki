@@ -25,6 +25,15 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+01.06.2021 - Das Go-Team hat die Veröffentlichung von Go 1.20.5 and Go 1.19.10
+am kommenden Dienstag (6. Juni) angekündigt. Darin sollen Sicherheitslücken betreffend
+der (noch nicht öffentlichen) CVEs
+[CVE-2023-29402](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29402),
+[CVE-2023-29403](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29403),
+[CVE-2023-29404](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29404) und
+[CVE-2023-29405](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29405)
+behoben sein.
+
 22.05.2023 - Paypal hat seine eigene in Go geschriebene verteilte Key-Value-Datenbank
 [JunoDB](https://github.com/paypal/junodb) als Open Source Software unter der
 Apache-2 Lizenz [veröffentlicht](https://heise.de/-9061549). JunoDB kann als Cache DB
@@ -34,19 +43,6 @@ vergleichbar zu Redis, aber auch für persistente Datenspeicherung genutzt werde
 Die behobenen Fehler betreffen alle die Bereinigung von HTML/CSS durch die
 Bibliothek [template/html](https://pkg.go.dev/html/template) und wurden bei
 der Entwicklung von [Mattermost](https://mattermost.com/) entdeckt.
-
-27.04.2023 - Am kommenden Dienstag (2. Mai) sollen Go 1.20.4 und 1.19.9
-freigegeben werden. Die Releases beheben Sicherheitsprobleme zu den
-Advisories
-[CVE-2023-24539](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24539),
-[CVE-2023-24540](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-24540) und
-[CVE-2023-29400](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29400).
-
-18.04.2023 - [lazydocker](https://github.com/jesseduffield/lazydocker)
-ist ein terminalbasiertes Verwaltungstool für Docker Container. In einer
-übersichtlichen TUI lassen sich Container, Images und Volumes auswählen,
-ihre Logfiles und Statusinformationen anzeigen und einfache Kommandos wie
-Neustarts ausführen.
 
 [Alle Nachrichten](News)
 
