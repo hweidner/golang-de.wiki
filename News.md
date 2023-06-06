@@ -2,7 +2,10 @@
 
 ## 2023
 
-* 01.06.2021 - Das Go-Team hat die Veröffentlichung von Go 1.20.5 and Go 1.19.10
+* 06.06.2023 - Die angekündigten Go Releases 1.20.5 und 1.19.10 sind verfügbar.
+  Die Sicherheitsprobleme betreffen das CGO Subsystem sowie das Verhalten der
+  Runtime bei setuid/setgid Programmen.
+* 01.06.2023 - Das Go-Team hat die Veröffentlichung von Go 1.20.5 and Go 1.19.10
   am kommenden Dienstag (6. Juni) angekündigt. Darin sollen Sicherheitslücken betreffend
   der (noch nicht öffentlichen) CVEs
   [CVE-2023-29402](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29402),
