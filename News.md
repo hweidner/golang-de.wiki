@@ -2,6 +2,14 @@
 
 ## 2023
 
+* 1.06.2023 - Das Go-Team
+  [diskutiert über ein Vorschlag](https://github.com/golang/go/discussions/60751) von
+  Kernentwickler Russ Cox, das Package [math/rand](https://pkg.go.dev/math/rand) in
+  inkompatibler Weise zu überarbeiten und unter dem Namen math/rand/v2 der
+  Standardbibliothek hinzuzufügen. Neben den sachlichen Verbesserungen wäre dies
+  das erste Package der Standard Library, das in einer neuen Version veröffentlicht
+  wird; die alte bleibt wegen des [Go 1 Kompatibilitätsversprechens](https://go.dev/doc/go1compat)
+  weiterhin vorhanden.
 * 06.06.2023 - Die angekündigten Go Releases 1.20.5 und 1.19.10 sind verfügbar.
   Die Sicherheitsprobleme betreffen das CGO Subsystem sowie das Verhalten der
   Runtime bei setuid/setgid Programmen.
