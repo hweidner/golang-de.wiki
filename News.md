@@ -2,6 +2,10 @@
 
 ## 2023
 
+* 22.06.2023 - Ein erster Release Candidate für Go 1.21 steht bereit. Go 1.21 soll
+  planmäßig im August 2023 erscheinen.
+  Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.21) geben einen
+  Vorgeschmack auf die Neuerungen, sind allerdings noch lückenhaft.
 * 1.06.2023 - Das Go-Team
   [diskutiert über ein Vorschlag](https://github.com/golang/go/discussions/60751) von
   Kernentwickler Russ Cox, das Package [math/rand](https://pkg.go.dev/math/rand) in
