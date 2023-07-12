@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+12.07.2023 - Heute wurden Go 1.20.6 und 1.19.11 veröffentlicht. Darin ist ein
+sicherheitsrelevanter Bugfix für den
+[CVE-2023-29406](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29406)
+enthalten.
+
 22.06.2023 - Ein erster Release Candidate für Go 1.21 steht bereit. Go 1.21 soll
 planmäßig im August 2023 erscheinen.
 Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.21) geben einen
@@ -38,24 +43,6 @@ Standardbibliothek hinzuzufügen. Neben den sachlichen Verbesserungen wäre dies
 das erste Package der Standard Library, das in einer neuen Version veröffentlicht
 wird; die alte bleibt wegen des [Go 1 Kompatibilitätsversprechens](https://go.dev/doc/go1compat)
 weiterhin vorhanden.
-
-06.06.2023 - Die angekündigten Go Releases 1.20.5 und 1.19.10 sind verfügbar.
-Die Sicherheitsprobleme betreffen das CGO Subsystem sowie das Verhalten der
-Runtime bei setuid/setgid Programmen.
-
-01.06.2023 - Das Go-Team hat die Veröffentlichung von Go 1.20.5 and Go 1.19.10
-am kommenden Dienstag (6. Juni) angekündigt. Darin sollen Sicherheitslücken betreffend
-der (noch nicht öffentlichen) CVEs
-[CVE-2023-29402](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29402),
-[CVE-2023-29403](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29403),
-[CVE-2023-29404](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29404) und
-[CVE-2023-29405](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29405)
-behoben sein.
-
-22.05.2023 - Paypal hat seine eigene in Go geschriebene verteilte Key-Value-Datenbank
-[JunoDB](https://github.com/paypal/junodb) als Open Source Software unter der
-Apache-2 Lizenz [veröffentlicht](https://heise.de/-9061549). JunoDB kann als Cache DB
-vergleichbar zu Redis, aber auch für persistente Datenspeicherung genutzt werden.
 
 [Alle Nachrichten](News)
 

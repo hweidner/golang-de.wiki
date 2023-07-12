@@ -2,6 +2,10 @@
 
 ## 2023
 
+* 12.07.2023 - Heute wurden Go 1.20.6 und 1.19.11 veröffentlicht. Darin ist ein
+  sicherheitsrelevanter Bugfix für den
+  [CVE-2023-29406](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29406)
+  enthalten.
 * 22.06.2023 - Ein erster Release Candidate für Go 1.21 steht bereit. Go 1.21 soll
   planmäßig im August 2023 erscheinen.
   Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.21) geben einen
