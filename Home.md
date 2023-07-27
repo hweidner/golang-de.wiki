@@ -25,24 +25,15 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+27.07.2023 - Am kommenden Dienstag (1. August) sollen Go 1.20.7 und 1.19.12
+freigegeben werden. Darin sind Sicherheitsprobleme rund um den
+[CVE-2023-29409](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29409)
+behoben.
+
 12.07.2023 - Heute wurden Go 1.20.6 und 1.19.11 veröffentlicht. Darin ist ein
 sicherheitsrelevanter Bugfix für den
 [CVE-2023-29406](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29406)
 enthalten.
-
-22.06.2023 - Ein erster Release Candidate für Go 1.21 steht bereit. Go 1.21 soll
-planmäßig im August 2023 erscheinen.
-Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.21) geben einen
-Vorgeschmack auf die Neuerungen, sind allerdings noch lückenhaft.
-
-21.06.2023 - Das Go-Team
-[diskutiert über ein Vorschlag](https://github.com/golang/go/discussions/60751) von
-Kernentwickler Russ Cox, das Package [math/rand](https://pkg.go.dev/math/rand) in
-inkompatibler Weise zu überarbeiten und unter dem Namen math/rand/v2 der
-Standardbibliothek hinzuzufügen. Neben den sachlichen Verbesserungen wäre dies
-das erste Package der Standard Library, das in einer neuen Version veröffentlicht
-wird; die alte bleibt wegen des [Go 1 Kompatibilitätsversprechens](https://go.dev/doc/go1compat)
-weiterhin vorhanden.
 
 [Alle Nachrichten](News)
 

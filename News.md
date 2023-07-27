@@ -2,6 +2,10 @@
 
 ## 2023
 
+* 27.07.2023 - Am kommenden Dienstag (1. August) sollen Go 1.20.7 und 1.19.12
+  freigegeben werden. Darin sind Sicherheitsprobleme rund um den
+  [CVE-2023-29409](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29409)
+  behoben.
 * 12.07.2023 - Heute wurden Go 1.20.6 und 1.19.11 veröffentlicht. Darin ist ein
   sicherheitsrelevanter Bugfix für den
   [CVE-2023-29406](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29406)
