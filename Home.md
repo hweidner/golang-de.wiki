@@ -28,7 +28,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 27.07.2023 - Am kommenden Dienstag (1. August) sollen Go 1.20.7 und 1.19.12
 freigegeben werden. Darin sind Sicherheitsprobleme rund um den
 [CVE-2023-29409](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29409)
-behoben.
+behoben. Am gleichen Tag sollen auch Fixes für die Packages
+[golang.org/x/net/html](https://pkg.go.dev/golang.org/x/net/html) (Schwachstelle 
+[CVE-2023-3978](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-3978))
+sowie [golang.org/x/image/tiff](https://pkg.go.dev/golang.org/x/image/tiff)
+([CVE-2023-29407](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29407)
+und [CVE-2023-29408](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29408))
+erscheinen.
 
 12.07.2023 - Heute wurden Go 1.20.6 und 1.19.11 veröffentlicht. Darin ist ein
 sicherheitsrelevanter Bugfix für den
