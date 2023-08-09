@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+09.08.2023 - Gestern wurde [Go 1.21.0 freigegeben](https://go.dev/blog/go1.21).
+Anders als bei früheren Releases (z.B. Go 1.20) hat ab jetzt auch die "nullte"
+Veröffentlichung eine aus drei Zahlen bestehende Versionsnummer.
+
 27.07.2023 - Am kommenden Dienstag (1. August) sollen Go 1.20.7 und 1.19.12
 freigegeben werden. Darin sind Sicherheitsprobleme rund um den
 [CVE-2023-29409](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29409)
