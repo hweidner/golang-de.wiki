@@ -31,6 +31,8 @@ Einführung und Tutorials
 Weiterführende Artikel
 ----------------------
 
+### Allgemeines
+
 - [Go Cheat Sheet](http://www.weltchecker.de/go-cheat-sheet-kurzreferenz-fur-golang/)
 - [Go Kurzreferenz](http://www.weltchecker.de/media/gallery/kurzreferenz.pdf)
 - Artikel
@@ -43,19 +45,33 @@ Weiterführende Artikel
   [Effective Go](http://golang.org/doc/effective_go.html) und
   [The Go Programming Language Specification](http://golang.org/ref/spec)).
 - [Pro und Contra Go](http://helmbold.de/artikel/pro-contra-go)
-- [Objektorientierung mit Go](https://www.innoq.com/de/blog/golang-objektorientierung/)
 - [Go-Kategorie im PAL-Blog](http://www.pal-blog.de/entwicklung/go/)
 - [Vorteile und Nachteile von
   Golang](https://www.yuhiro.de/vorteile-und-nachteile-von-golang-go-die-google-programmiersprache/)
-- [Hidden Champion - SQLite Datenbanken in Go](https://www.innoq.com/de/blog/sqlite-and-go/)
-- [Interfaces in Go: reine Typsache](https://heise.de/-5027258)
+
+### Nebenläufigkeit und Parallelität
+
 - [Concurrency in Go](https://heise.de/-7152320)
-- [Go Modules: Was es mit den neuen Modulen in Go auf sich hat](https://entwickler.de/go/go-modules-was-es-mit-den-neuen-modulen-in-go-auf-sich-hat/)
-- [Programmiersprache Go bekommt integriertes Schwachstellenmanagement ](https://heise.de/-7255474)
+- [Channels in Go: Bequem parallel](https://heise.de/-9229651)
+
+### Typen, Objektorentierung und Generics
+
+- [Objektorientierung mit Go](https://www.innoq.com/de/blog/golang-objektorientierung/)
+- [Interfaces in Go: reine Typsache](https://heise.de/-5027258)
 - [Generics in Go](https://heise.de/-5054380)
 - [Generics in Golang](https://www.source-fellows.com/golang-generics/)
-- [RESTful APIs in Go](https://entwickler.de/api/restful-apis-in-go)
 
+### Module und Toolchain
+
+- [Go Modules: Was es mit den neuen Modulen in Go auf sich hat](https://entwickler.de/go/go-modules-was-es-mit-den-neuen-modulen-in-go-auf-sich-hat/)
+- [Programmiersprache Go bekommt integriertes Schwachstellenmanagement ](https://heise.de/-7255474)
+
+### Netzwerkprogrammierung, Datenbanken und APIs
+
+- [RESTful APIs in Go](https://entwickler.de/api/restful-apis-in-go)
+- [Hidden Champion - SQLite Datenbanken in Go](https://www.innoq.com/de/blog/sqlite-and-go/)
+
+ 
 Vorträge auf FLOSS-Events
 -------------------------
 
