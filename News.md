@@ -2,6 +2,11 @@
 
 ## 2023
 
+* 14.08.2023 - In einem [Beitrag im Go-Blog](https://go.dev/blog/compat) erläutert
+  Go-Teammitlied Russ Cox seine Erfahrungen mit dem
+  [Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat), wie API-Änderungen
+  abwärtskompatibel eingeführt werden und warum es keinen kompletten Neuanfang in
+  Form eines Go 2 geben wird.
 * 09.08.2023 - Gestern wurde [Go 1.21.0 freigegeben](https://go.dev/blog/go1.21).
   Anders als bei früheren Releases (z.B. Go 1.20) hat ab jetzt auch die "nullte"
   Veröffentlichung eine aus drei Zahlen bestehende Versionsnummer.
