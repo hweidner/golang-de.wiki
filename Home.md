@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+15.08.2023 - Eine [Diskussion auf GitHub](https://github.com/golang/go/issues/61372)
+hat den Vorschlag von Russ Cox zur Einführung einer neuen, vordefinieren Konstante
+`zero` angenommen. `zero` soll für den Defaultwert (zero value) einer Variablen
+stehen und genau dann nutzbar sein, wenn es keinen expliziten Defaultwert wie
+`0`, `0.0`, `""` oder `nil` gibt. Das schließt insbesondere generische Typparameter
+mit dem Contraint `any` ein.
+
 14.08.2023 - In einem [Beitrag im Go-Blog](https://go.dev/blog/compat) erläutert
 Go-Teammitlied Russ Cox seine Erfahrungen mit dem
 [Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat), wie API-Änderungen
@@ -45,11 +52,6 @@ sowie [golang.org/x/image/tiff](https://pkg.go.dev/golang.org/x/image/tiff)
 ([CVE-2023-29407](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29407)
 und [CVE-2023-29408](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29408))
 erscheinen.
-
-12.07.2023 - Heute wurden Go 1.20.6 und 1.19.11 veröffentlicht. Darin ist ein
-sicherheitsrelevanter Bugfix für den
-[CVE-2023-29406](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29406)
-enthalten.
 
 [Alle Nachrichten](News)
 

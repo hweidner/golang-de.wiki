@@ -2,6 +2,12 @@
 
 ## 2023
 
+* 15.08.2023 - Eine [Diskussion auf GitHub](https://github.com/golang/go/issues/61372)
+  hat den Vorschlag von Russ Cox zur Einführung einer neuen, vordefinieren Konstante
+  `zero` angenommen. `zero` soll für den Defaultwert (zero value) einer Variablen
+  stehen und genau dann nutzbar sein, wenn es keinen expliziten Defaultwert wie
+  `0`, `0.0`, `""` oder `nil` gibt. Das schließt insbesondere generische Typparameter
+  mit dem Contraint `any` ein.
 * 14.08.2023 - In einem [Beitrag im Go-Blog](https://go.dev/blog/compat) erläutert
   Go-Teammitlied Russ Cox seine Erfahrungen mit dem
   [Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat), wie API-Änderungen
