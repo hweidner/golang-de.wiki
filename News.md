@@ -2,6 +2,11 @@
 
 ## 2023
 
+* 25.08.2023 - Die Infrastructure-as-Code Plattform Terraform gehörte zeitweise zu
+  den Vorzeigeprojekten, die in Go geschrieben sind. Nach dem kurzfristigen
+  [Lizenzwechsel](https://heise.de/-9243497) weg von Open Source
+  wurde nun ein Fork [OpenTF](https://opentf.org/announcement)
+  angekündigt, der auf der letzten Open Source (MPLv2) Version beruht.
 * 15.08.2023 - Eine [Diskussion auf GitHub](https://github.com/golang/go/issues/61372)
   hat den Vorschlag von Russ Cox zur Einführung einer neuen, vordefinieren Konstante
   `zero` angenommen. `zero` soll für den Defaultwert (zero value) einer Variablen

@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+25.08.2023 - Die Infrastructure-as-Code Plattform Terraform gehörte zeitweise zu
+den Vorzeigeprojekten, die in Go geschrieben sind. Nach dem kurzfristigen
+[Lizenzwechsel](https://heise.de/-9243497) weg von Open Source
+wurde nun ein Fork [OpenTF](https://opentf.org/announcement)
+angekündigt, der auf der letzten Open Source (MPLv2) Version beruht.
+
 15.08.2023 - Eine [Diskussion auf GitHub](https://github.com/golang/go/issues/61372)
 hat den Vorschlag von Russ Cox zur Einführung einer neuen, vordefinieren Konstante
 `zero` angenommen. `zero` soll für den Defaultwert (zero value) einer Variablen
@@ -41,17 +47,6 @@ Form eines Go 2 geben wird.
 09.08.2023 - Gestern wurde [Go 1.21.0 freigegeben](https://go.dev/blog/go1.21).
 Anders als bei früheren Releases (z.B. Go 1.20) hat ab jetzt auch die "nullte"
 Veröffentlichung eine aus drei Zahlen bestehende Versionsnummer.
-
-27.07.2023 - Am kommenden Dienstag (1. August) sollen Go 1.20.7 und 1.19.12
-freigegeben werden. Darin sind Sicherheitsprobleme rund um den
-[CVE-2023-29409](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29409)
-behoben. Am gleichen Tag sollen auch Fixes für die Packages
-[golang.org/x/net/html](https://pkg.go.dev/golang.org/x/net/html) (Schwachstelle 
-[CVE-2023-3978](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-3978))
-sowie [golang.org/x/image/tiff](https://pkg.go.dev/golang.org/x/image/tiff)
-([CVE-2023-29407](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29407)
-und [CVE-2023-29408](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-29408))
-erscheinen.
 
 [Alle Nachrichten](News)
 
