@@ -2,6 +2,11 @@
 
 ## 2023
 
+* 01.09.2023 - Im [IEEE Top Programming Languages 2023
+  Ranking](https://spectrum.ieee.org/the-top-programming-languages-2023)
+  belegt Go den achten Platz. Das Ranking bewertet Programmiersprachen nach
+  verschiedenen Kriterien wie Verbreitung, Erwähnung in den Medien und
+  Stellenangeboten.
 * 25.08.2023 - Die Infrastructure-as-Code Plattform Terraform gehörte zeitweise zu
   den Vorzeigeprojekten, die in Go geschrieben sind. Nach dem kurzfristigen
   [Lizenzwechsel](https://heise.de/-9243497) weg von Open Source

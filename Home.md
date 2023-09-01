@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+01.09.2023 - Im [IEEE Top Programming Languages 2023
+Ranking](https://spectrum.ieee.org/the-top-programming-languages-2023)
+belegt Go den achten Platz. Das Ranking bewertet Programmiersprachen nach
+verschiedenen Kriterien wie Verbreitung, Erwähnung in den Medien und
+Stellenangeboten.
+
 25.08.2023 - Die Infrastructure-as-Code Plattform Terraform gehörte zeitweise zu
 den Vorzeigeprojekten, die in Go geschrieben sind. Nach dem kurzfristigen
 [Lizenzwechsel](https://heise.de/-9243497) weg von Open Source
@@ -43,10 +49,6 @@ Go-Teammitlied Russ Cox seine Erfahrungen mit dem
 [Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat), wie API-Änderungen
 abwärtskompatibel eingeführt werden und warum es keinen kompletten Neuanfang in
 Form eines Go 2 geben wird.
-
-09.08.2023 - Gestern wurde [Go 1.21.0 freigegeben](https://go.dev/blog/go1.21).
-Anders als bei früheren Releases (z.B. Go 1.20) hat ab jetzt auch die "nullte"
-Veröffentlichung eine aus drei Zahlen bestehende Versionsnummer.
 
 [Alle Nachrichten](News)
 
