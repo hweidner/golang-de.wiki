@@ -52,7 +52,7 @@ stehen und genau dann nutzbar sein, wenn es keinen expliziten Defaultwert wie
 mit dem Contraint `any` ein.
 
 14.08.2023 - In einem [Beitrag im Go-Blog](https://go.dev/blog/compat) erläutert
-Go-Teammitlied Russ Cox seine Erfahrungen mit dem
+Go-Teammitglied Russ Cox seine Erfahrungen mit dem
 [Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat), wie API-Änderungen
 abwärtskompatibel eingeführt werden und warum es keinen kompletten Neuanfang in
 Form eines Go 2 geben wird.
