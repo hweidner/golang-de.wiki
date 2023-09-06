@@ -2,6 +2,12 @@
 
 ## 2023
 
+* 06.09.2023 - Heute sollen Go 1.21.1 und 1.20.8 veröffentlicht werden. Die Releases
+  beheben die Sicherheitslücken, die (später) in
+  [CVE-2023-39318](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-39318),
+  [CVE-2023-39319](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-39319) und
+  [CVE-2023-39320](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-39320)
+  dokumentiert werden.
 * 01.09.2023 - Im [IEEE Top Programming Languages 2023
   Ranking](https://spectrum.ieee.org/the-top-programming-languages-2023)
   belegt Go den achten Platz. Das Ranking bewertet Programmiersprachen nach
