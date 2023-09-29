@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+29.09.2023 - Am kommenden Dienstag (5. Okt.) sollen Go 1.21.2 und 1.20.9 veröffentlicht
+werden. Darin soll die (noch nicht näher beschriebene) Schwachstelle
+CVE-2023-39323](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-39323),
+behoben sein.
+
 06.09.2023 - Heute sollen Go 1.21.1 und 1.20.8 veröffentlicht werden. Die Releases
 beheben die Sicherheitslücken, die (später) in
 [CVE-2023-39318](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-39318),
@@ -37,25 +42,6 @@ Ranking](https://spectrum.ieee.org/the-top-programming-languages-2023)
 belegt Go den achten Platz. Das Ranking bewertet Programmiersprachen nach
 verschiedenen Kriterien wie Verbreitung, Erwähnung in den Medien und
 Stellenangeboten.
-
-25.08.2023 - Die Infrastructure-as-Code Plattform Terraform gehörte zeitweise zu
-den Vorzeigeprojekten, die in Go geschrieben sind. Nach dem kurzfristigen
-[Lizenzwechsel](https://heise.de/-9243497) weg von Open Source
-wurde nun ein Fork [OpenTF](https://opentf.org/announcement)
-angekündigt, der auf der letzten Open Source (MPLv2) Version beruht.
-
-15.08.2023 - Eine [Diskussion auf GitHub](https://github.com/golang/go/issues/61372)
-hat den Vorschlag von Russ Cox zur Einführung einer neuen, vordefinieren Konstante
-`zero` angenommen. `zero` soll für den Defaultwert (zero value) einer Variablen
-stehen und genau dann nutzbar sein, wenn es keinen expliziten Defaultwert wie
-`0`, `0.0`, `""` oder `nil` gibt. Das schließt insbesondere generische Typparameter
-mit dem Contraint `any` ein.
-
-14.08.2023 - In einem [Beitrag im Go-Blog](https://go.dev/blog/compat) erläutert
-Go-Teammitglied Russ Cox seine Erfahrungen mit dem
-[Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat), wie API-Änderungen
-abwärtskompatibel eingeführt werden und warum es keinen kompletten Neuanfang in
-Form eines Go 2 geben wird.
 
 [Alle Nachrichten](News)
 

@@ -2,6 +2,10 @@
 
 ## 2023
 
+* 29.09.2023 - Am kommenden Dienstag (5. Okt.) sollen Go 1.21.2 und 1.20.9 veröffentlicht
+  werden. Darin soll die (noch nicht näher beschriebene) Schwachstelle
+  CVE-2023-39323](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-39323),
+  behoben sein.
 * 06.09.2023 - Heute sollen Go 1.21.1 und 1.20.8 veröffentlicht werden. Die Releases
   beheben die Sicherheitslücken, die (später) in
   [CVE-2023-39318](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-39318),
