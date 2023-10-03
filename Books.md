@@ -67,6 +67,8 @@ online gelesen werden.
 
 ## Internationale Bücher
 
-Eine
-[Liste von Büchern in allen Sprachen](https://github.com/golang/go/wiki/Books)
-gibt es im Go Wiki.
+* [Liste von Büchern in allen Sprachen](https://github.com/golang/go/wiki/Books)
+  im Go Wiki
+* Kategorie [e-books](https://awesome-go.com/#e-books) in der Linksammlung
+  [Awesome Go](https://awesome-go.com/)
+
