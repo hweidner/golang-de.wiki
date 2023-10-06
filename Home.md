@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+05.10.2023 - Unmittelbar nach dem gestrigen Release wurde ein weiteres Security
+Update angekündigt: die Go Versionen 1.21.3 und 1.20.10 sollen die später in
+[CVE-2023-39325](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-39325)
+beschriebene Schwachstelle beheben.
+
 29.09.2023 - Am kommenden Donnerstag (5. Okt.) sollen Go 1.21.2 und 1.20.9 veröffentlicht
 werden. Darin soll die (noch nicht näher beschriebene) Schwachstelle
 [CVE-2023-39323](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-39323)
