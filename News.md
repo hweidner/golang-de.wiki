@@ -2,6 +2,15 @@
 
 ## 2023
 
+* 30.10.2023 - Ein [Blogbeitrag](https://dev.to/eminetto/new-in-go-121-toolchains-5gn0)
+  erläutert das in Go 1.21 neu hinzugekommene Feature "Toolchains".
+* 30.10.2023 - In einem [Blogartikel](https://research.swtch.com/nih) beleutet Russ
+  Cox, einer der aktivsten Entwickler des Go-Compilers, die Möglichkeit, eine Backdoor
+  in den Go-Compiler einzubauen, die anschließend im Quelltext nicht nachvollziehbar
+  ist, beim Compilieren des Go-Compilers mit sich selbst aber erhalten bleibt.
+  Die Technik basiert auf einem 40 Jahre alten
+  [Vortrag](https://dl.acm.org/doi/pdf/10.1145/358198.358210)
+  von Ken Thompson anlässlich der Verleihung des Turing Award.
 * 05.10.2023 - Unmittelbar nach dem gestrigen Release wurde ein weiteres Security
   Update angekündigt: die Go Versionen 1.21.3 und 1.20.10 sollen die später in
   [CVE-2023-39325](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-39325)
