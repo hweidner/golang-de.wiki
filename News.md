@@ -2,6 +2,12 @@
 
 ## 2023
 
+* 02.11.2023 - Am kommenden Dienstag (07.11.23) sollen die Go Versionen 1.21.4
+  und 1.20.11 veröffentlicht werden. Darin werden die (wie immer bisher noch
+  nicht näher benannten) Schwachstellen
+  [CVE-2023-45283](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-45283) und
+  [CVE-2023-45284](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-45284)
+  behoben sein.
 * 30.10.2023 - Ein [Blogbeitrag](https://dev.to/eminetto/new-in-go-121-toolchains-5gn0)
   erläutert das in Go 1.21 neu hinzugekommene Feature "Toolchains".
 * 30.10.2023 - In einem [Blogartikel](https://research.swtch.com/nih) beleutet Russ
