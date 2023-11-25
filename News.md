@@ -2,6 +2,9 @@
 
 ## 2023
 
+* 25.11.2023 - Anlässlich des 14. Jahrestages der ersten Open Source Veröffentlichung
+  von Go blickt Russ Cox vom Go Team bei Google auf die [Ereignisse des letzten Jahres
+  und die beiden letzten Releases 1.21 und 1.20](https://go.dev/blog/14years) zurück.
 * 02.11.2023 - Am kommenden Dienstag (07.11.23) sollen die Go Versionen 1.21.4
   und 1.20.11 veröffentlicht werden. Darin werden die (wie immer bisher noch
   nicht näher benannten) Schwachstellen

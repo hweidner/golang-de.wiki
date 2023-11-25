@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+25.11.2023 - Anlässlich des 14. Jahrestages der ersten Open Source Veröffentlichung
+von Go blickt Russ Cox vom Go Team bei Google auf die [Ereignisse des letzten Jahres
+und die beiden letzten Releases 1.21 und 1.20](https://go.dev/blog/14years) zurück.
+
 02.11.2023 - Am kommenden Dienstag (07.11.23) sollen die Go Versionen 1.21.4
 und 1.20.11 veröffentlicht werden. Darin werden die (wie immer bisher noch
 nicht näher benannten) Schwachstellen
@@ -42,11 +46,6 @@ ist, beim Compilieren des Go-Compilers mit sich selbst aber erhalten bleibt.
 Die Technik basiert auf einem 40 Jahre alten
 [Vortrag](https://dl.acm.org/doi/pdf/10.1145/358198.358210)
 von Ken Thompson anlässlich der Verleihung des Turing Award.
-
-05.10.2023 - Unmittelbar nach dem gestrigen Release wurde ein weiteres Security
-Update angekündigt: die Go Versionen 1.21.3 und 1.20.10 sollen die später in
-[CVE-2023-39325](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-39325)
-beschriebene Schwachstelle beheben.
 
 [Alle Nachrichten](News)
 
