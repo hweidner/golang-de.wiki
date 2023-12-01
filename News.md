@@ -2,6 +2,12 @@
 
 ## 2023
 
+* 001.12.2023 - Am kommenden Dienstag (05.12.2023) soll wieder ein Security Update
+  in Form der Go Versionen 1.21.5 und 1.20.12 erscheinen.
+  Darin wird die (wie immer bisher dahin nicht näher benannte) Schwachstelle
+  [CVE-2023-39326](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-39326)
+  behoben sein. Die kleine CVE-Nummer deutet darauf hin, dass das Problem schon seit
+  längerer Zeit bekannt ist.
 * 25.11.2023 - Anlässlich des 14. Jahrestages der ersten Open Source Veröffentlichung
   von Go blickt Russ Cox vom Go Team bei Google auf die [Ereignisse des letzten Jahres
   und die beiden letzten Releases 1.21 und 1.20](https://go.dev/blog/14years) zurück.
