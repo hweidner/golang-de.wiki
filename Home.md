@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+13.12.2023 - Fehler in der Speicherverwaltung sind die häufigsten Ursachen von
+Sicherheitsproblemen. Sicherheitsbehörden in den USA fordern deshalb nun den
+[Umstieg auf speichersichere Sprachen](https://heise.de/-9573379) wie Go, Rust
+oder Swift.
+
 01.12.2023 - Am kommenden Dienstag (05.12.2023) soll wieder ein Security Update
 in Form der Go Versionen 1.21.5 und 1.20.12 erscheinen.
 Darin wird die (wie immer bisher dahin nicht näher benannte) Schwachstelle
@@ -35,9 +40,6 @@ längerer Zeit bekannt ist.
 25.11.2023 - Anlässlich des 14. Jahrestages der ersten Open Source Veröffentlichung
 von Go blickt Russ Cox vom Go Team bei Google auf die [Ereignisse des letzten Jahres
 und die beiden letzten Releases 1.21 und 1.20](https://go.dev/blog/14years) zurück.
-
-30.10.2023 - Ein [Blogbeitrag](https://dev.to/eminetto/new-in-go-121-toolchains-5gn0)
-erläutert das in Go 1.21 neu hinzugekommene Feature "Toolchains".
 
 [Alle Nachrichten](News)
 

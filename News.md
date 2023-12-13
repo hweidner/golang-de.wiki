@@ -2,6 +2,10 @@
 
 ## 2023
 
+* 13.12.2023 - Fehler in der Speicherverwaltung sind die häufigsten Ursachen von
+  Sicherheitsproblemen. Sicherheitsbehörden in den USA fordern deshalb nun den
+  [Umstieg auf speichersichere Sprachen](https://heise.de/-9573379) wie Go, Rust
+  oder Swift.
 * 001.12.2023 - Am kommenden Dienstag (05.12.2023) soll wieder ein Security Update
   in Form der Go Versionen 1.21.5 und 1.20.12 erscheinen.
   Darin wird die (wie immer bisher dahin nicht näher benannte) Schwachstelle
