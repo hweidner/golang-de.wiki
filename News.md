@@ -2,6 +2,16 @@
 
 ## 2023
 
+* 14.12.2023 - Am kommenden Montag (18.12.) soll eine neue Version des Package
+  [golang.org/x/crypto/ssh](https://pkg.go.dev/golang.org/x/crypto/ssh)
+  veröffentlicht werden, um die (wie immer bisher nicht näher beschriebene)
+  Sicherheitslücke
+  [CVE-2023-48795](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-48795)
+  zu beheben. Packages unterhalb von golang.org/x gehören nicht zum Lieferumfang
+  der Go Kerndistribution und unterliegen nicht deren Versionsnummerierung und
+  Releasezyklus, sind aber Projektbestandteil und vom
+  [Go Security Process](https://go.dev/doc/security/policy)
+  abgedeckt.
 * 13.12.2023 - Fehler in der Speicherverwaltung sind die häufigsten Ursachen von
   Sicherheitsproblemen. Sicherheitsbehörden in den USA fordern deshalb nun den
   [Umstieg auf speichersichere Sprachen](https://heise.de/-9573379) wie Go, Rust
