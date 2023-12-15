@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+15.12.2023 - Das Tool [Deadcode](https://go.dev/blog/deadcode) findet
+unerreichbare Codeteile in Go-Quelltexten.
+
 14.12.2023 - Am kommenden Montag (18.12.) soll eine neue Version des Package
 [golang.org/x/crypto/ssh](https://pkg.go.dev/golang.org/x/crypto/ssh)
 veröffentlicht werden, um die (wie immer bisher nicht näher beschriebene)
