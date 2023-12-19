@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+19.12.2023 - [SCC](https://github.com/boyter/scc) ist ein in Go geschriebenes
+Werkzeug zum Ermitteln der Codegröße eines Projektes.
+Neben der Anzahl an Codezeilen werden
+auch die Code-Komplexität und der "Wert" des Projektes nach der
+[COCOMO](https://de.wikipedia.org/wiki/COCOMO) Methode berechnet.
+
 15.12.2023 - Das Tool [Deadcode](https://go.dev/blog/deadcode) findet
 unerreichbare Codeteile in Go-Quelltexten.
 
@@ -43,17 +49,6 @@ abgedeckt.
 Sicherheitsproblemen. Sicherheitsbehörden in den USA fordern deshalb nun den
 [Umstieg auf speichersichere Sprachen](https://heise.de/-9573379) wie Go, Rust
 oder Swift.
-
-01.12.2023 - Am kommenden Dienstag (05.12.2023) soll wieder ein Security Update
-in Form der Go Versionen 1.21.5 und 1.20.12 erscheinen.
-Darin wird die (wie immer bisher dahin nicht näher benannte) Schwachstelle
-[CVE-2023-39326](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-39326)
-behoben sein. Die kleine CVE-Nummer deutet darauf hin, dass das Problem schon seit
-längerer Zeit bekannt ist.
-
-25.11.2023 - Anlässlich des 14. Jahrestages der ersten Open Source Veröffentlichung
-von Go blickt Russ Cox vom Go Team bei Google auf die [Ereignisse des letzten Jahres
-und die beiden letzten Releases 1.21 und 1.20](https://go.dev/blog/14years) zurück.
 
 [Alle Nachrichten](News)
 

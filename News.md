@@ -2,6 +2,11 @@
 
 ## 2023
 
+* 19.12.2023 - [SCC](https://github.com/boyter/scc) ist ein in Go geschriebenes
+  Werkzeug zum Ermitteln der Codegröße eines Projektes.
+  Neben der Anzahl an Codezeilen werden
+  auch die Code-Komplexität und der "Wert" des Projektes nach der
+  [COCOMO](https://de.wikipedia.org/wiki/COCOMO) Methode berechnet.
 * 15.12.2023 - Das Tool [Deadcode](https://go.dev/blog/deadcode) findet
   unerreichbare Codeteile in Go-Quelltexten.
 * 14.12.2023 - Am kommenden Montag (18.12.) soll eine neue Version des Package
