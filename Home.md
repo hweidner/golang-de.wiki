@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+20.12.2023 - Heute wurde ein erster Release Candidate von Go 1.22 veröffentlicht.
+Die Neuerungen werden nach und nach in den
+[vorläufigen Release Notes](https://tip.golang.org/doc/go1.22) dokumentiert.
+
 19.12.2023 - [SCC](https://github.com/boyter/scc) ist ein in Go geschriebenes
 Werkzeug zum Ermitteln der Codegröße eines Projektes.
 Neben der Anzahl an Codezeilen werden
