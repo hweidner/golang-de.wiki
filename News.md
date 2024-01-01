@@ -1,5 +1,10 @@
 # Aktuelles über Go
 
+## 2024
+
+* 01.01.2024 - Das [Programm des Go Developer Room](https://fosdem.org/2024/schedule/track/go/)
+  auf der [FOSDEM 2024](https://fosdem.org/2024/) ist online.
+
 ## 2023
 
 * 20.12.2023 - Heute wurde ein erster Release Candidate von Go 1.22 veröffentlicht.

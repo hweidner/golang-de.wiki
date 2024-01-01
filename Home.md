@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+01.01.2024 - Das [Programm des Go Developer Room](https://fosdem.org/2024/schedule/track/go/)
+auf der [FOSDEM 2024](https://fosdem.org/2024/) ist online.
+
 20.12.2023 - Heute wurde ein erster Release Candidate von Go 1.22 veröffentlicht.
 Die Neuerungen werden nach und nach in den
 [vorläufigen Release Notes](https://tip.golang.org/doc/go1.22) dokumentiert.
