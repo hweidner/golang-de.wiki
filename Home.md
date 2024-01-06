@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.01.2024 - [Gotenberg](https://github.com/gotenberg/gotenberg) ist ein in Go
+geschriebener API-Server zum Konvertieren verschiedenster Dokumentenformate nach
+PDF. Die Anwendung ist vollständig stateless und kann somit je nach Bedarf beliebig
+horizontal skaliert werden.
+
 01.01.2024 - Das [Programm des Go Developer Room](https://fosdem.org/2024/schedule/track/go/)
 auf der [FOSDEM 2024](https://fosdem.org/2024/) ist online.
 
@@ -51,11 +56,6 @@ der Go Kerndistribution und unterliegen nicht deren Versionsnummerierung und
 Releasezyklus, sind aber Projektbestandteil und vom
 [Go Security Process](https://go.dev/doc/security/policy)
 abgedeckt.
-
-13.12.2023 - Fehler in der Speicherverwaltung sind die häufigsten Ursachen von
-Sicherheitsproblemen. Sicherheitsbehörden in den USA fordern deshalb nun den
-[Umstieg auf speichersichere Sprachen](https://heise.de/-9573379) wie Go, Rust
-oder Swift.
 
 [Alle Nachrichten](News)
 
