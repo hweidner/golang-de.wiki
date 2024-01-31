@@ -103,6 +103,7 @@ Videos
   von der Konferenz JAX 2019.
 - [Go/Golang: ein Einführung in 130 Minuten](https://www.youtube.com/watch?v=eqSjKOPt7dg)
 - [Go programmieren lernen in 14 Minuten](https://www.youtube.com/watch?v=FkNGGul82Z4)
+- [Go Concurrency verstehen in 10 Minuten](https://www.youtube.com/watch?v=kURniG4BHZ0)
 - [Go Tutorial für Anfänger: Lerne Go in 60 Minuten](https://www.youtube.com/watch?v=ms8PPjZS6rw)
 - [Go als Programmiersprache für Backend und Frontend: Interview mit Frank Müller](https://www.youtube.com/watch?v=LGqlkqqsJO0)
 - [Die Progammiersprache Go](https://media.ccc.de/v/fsacgn.2019.11.go), Vortrag am Freier-Software-Abend Köln 2019
