@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+03.02.2024 - [RIP](https://github.com/dolanor/rip) vereinfacht das Schreiben von
+RESTful APIs und erspart das Ausformulieren von Boilerplate-Code.
+
 06.01.2024 - [Gotenberg](https://github.com/gotenberg/gotenberg) ist ein in Go
 geschriebener API-Server zum Konvertieren verschiedenster Dokumentenformate nach
 PDF. Die Anwendung ist vollständig stateless und kann somit je nach Bedarf beliebig
@@ -42,20 +45,6 @@ Werkzeug zum Ermitteln der Codegröße eines Projektes.
 Neben der Anzahl an Codezeilen werden
 auch die Code-Komplexität und der "Wert" des Projektes nach der
 [COCOMO](https://de.wikipedia.org/wiki/COCOMO) Methode berechnet.
-
-15.12.2023 - Das Tool [Deadcode](https://go.dev/blog/deadcode) findet
-unerreichbare Codeteile in Go-Quelltexten.
-
-14.12.2023 - Am kommenden Montag (18.12.) soll eine neue Version des Package
-[golang.org/x/crypto/ssh](https://pkg.go.dev/golang.org/x/crypto/ssh)
-veröffentlicht werden, um die (wie immer bisher nicht näher beschriebene)
-Sicherheitslücke
-[CVE-2023-48795](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-48795)
-zu beheben. Packages unterhalb von golang.org/x gehören nicht zum Lieferumfang
-der Go Kerndistribution und unterliegen nicht deren Versionsnummerierung und
-Releasezyklus, sind aber Projektbestandteil und vom
-[Go Security Process](https://go.dev/doc/security/policy)
-abgedeckt.
 
 [Alle Nachrichten](News)
 
