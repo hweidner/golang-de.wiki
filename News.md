@@ -2,6 +2,8 @@
 
 ## 2024
 
+* 03.02.2024 - [RIP](https://github.com/dolanor/rip) vereinfacht das Schreiben von
+  RESTful APIs und erspart das Ausformulieren von Boilerplate-Code.
 * 06.01.2024 - [Gotenberg](https://github.com/gotenberg/gotenberg) ist ein in Go
   geschriebener API-Server zum Konvertieren verschiedenster Dokumentenformate nach
   PDF. Die Anwendung ist vollständig stateless und kann somit je nach Bedarf beliebig
@@ -11,8 +13,6 @@
 
 ## 2023
 
-* 03.02.2024 - [RIP](https://github.com/dolanor/rip) vereinfacht das Schreiben von
-  RESTful APIs und erspart das Ausformulieren von Boilerplate-Code.
 * 20.12.2023 - Heute wurde ein erster Release Candidate von Go 1.22 veröffentlicht.
   Die Neuerungen werden nach und nach in den
   [vorläufigen Release Notes](https://tip.golang.org/doc/go1.22) dokumentiert.
