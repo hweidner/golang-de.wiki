@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+07.02.2023 - Fast zeitgleich wurden heute Go 1.22.0, 1.21.7 und 1.20.14 veröffentlicht.
+Wie immer fasst ein [Blogartikel die Neuerungen von Go 1.22](https://go.dev/blog/go1.22)
+zusammen, die [Release Notes](https://go.dev/doc/go1.22) beschreiben sie ausführlicher.
+1.20.14 dürfte die letzte Version der 1.20er Serie sein, da mit dem Erscheinen einer
+neuen Version der Support für die vorletzte endet.
+
 03.02.2024 - [RIP](https://github.com/dolanor/rip) vereinfacht das Schreiben von
 RESTful APIs und erspart das Ausformulieren von Boilerplate-Code.
 
@@ -39,12 +45,6 @@ auf der [FOSDEM 2024](https://fosdem.org/2024/) ist online.
 20.12.2023 - Heute wurde ein erster Release Candidate von Go 1.22 veröffentlicht.
 Die Neuerungen werden nach und nach in den
 [vorläufigen Release Notes](https://tip.golang.org/doc/go1.22) dokumentiert.
-
-19.12.2023 - [SCC](https://github.com/boyter/scc) ist ein in Go geschriebenes
-Werkzeug zum Ermitteln der Codegröße eines Projektes.
-Neben der Anzahl an Codezeilen werden
-auch die Code-Komplexität und der "Wert" des Projektes nach der
-[COCOMO](https://de.wikipedia.org/wiki/COCOMO) Methode berechnet.
 
 [Alle Nachrichten](News)
 

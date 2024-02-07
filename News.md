@@ -2,6 +2,11 @@
 
 ## 2024
 
+* 07.02.2023 - Fast zeitgleich wurden heute Go 1.22.0, 1.21.7 und 1.20.14 veröffentlicht.
+  Wie immer fasst ein [Blogartikel die Neuerungen von Go 1.22](https://go.dev/blog/go1.22)
+  zusammen, die [Release Notes](https://go.dev/doc/go1.22) beschreiben sie ausführlicher.
+  1.20.14 dürfte die letzte Version der 1.20er Serie sein, da mit dem Erscheinen einer
+  neuen Version der Support für die vorletzte endet.
 * 03.02.2024 - [RIP](https://github.com/dolanor/rip) vereinfacht das Schreiben von
   RESTful APIs und erspart das Ausformulieren von Boilerplate-Code.
 * 06.01.2024 - [Gotenberg](https://github.com/gotenberg/gotenberg) ist ein in Go
