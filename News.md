@@ -2,7 +2,7 @@
 
 ## 2024
 
-* 13.02.2023 - Auf den [Chemnitzer Linuxtagen 2024](https://chemnitzer.linux-tage.de/2024/)
+* 13.02.2024 - Auf den [Chemnitzer Linuxtagen 2024](https://chemnitzer.linux-tage.de/2024/)
   gibt es einen dreistündigen Einführungsworkshop in das
   [Programmieren mit Go](https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/308).
   Daneben behandeln die Vorträge
@@ -12,7 +12,7 @@
   sowie der Workshop
   [Kubernetes Architektur: Wie man eine Distribution baut](https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/207)
   in Go geschriebene Software.
-* 07.02.2023 - Fast zeitgleich wurden heute Go 1.22.0, 1.21.7 und 1.20.14 veröffentlicht.
+* 07.02.2024 - Fast zeitgleich wurden heute Go 1.22.0, 1.21.7 und 1.20.14 veröffentlicht.
   Wie immer fasst ein [Blogartikel die Neuerungen von Go 1.22](https://go.dev/blog/go1.22)
   zusammen, die [Release Notes](https://go.dev/doc/go1.22) beschreiben sie ausführlicher.
   1.20.14 dürfte die letzte Version der 1.20er Serie sein, da mit dem Erscheinen einer
