@@ -114,3 +114,4 @@ Embedded Systems
   AVR-Plattformen sowie WebAssembly unterstützt.
 - [TamaGo](https://github.com/f-secure-foundry/tamago) - Go auf Bare Metal
   ARM Systemen
+

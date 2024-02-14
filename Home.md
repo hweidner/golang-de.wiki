@@ -25,6 +25,17 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+13.02.2023 - Auf den [Chemnitzer Linuxtagen 2024](https://chemnitzer.linux-tage.de/2024/)
+gibt es einen dreistündigen Einführungsworkshop in das
+[Programmieren mit Go](https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/308).
+Daneben behandeln die Vorträge
+[RocketLang - Mein eigener kleiner BER](https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/112)
+und
+[Static Website am Beispiel Hugo](https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/249)
+sowie der Workshop
+[Kubernetes Architektur: Wie man eine Distribution baut](https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/207)
+in Go geschriebene Software.
+
 07.02.2023 - Fast zeitgleich wurden heute Go 1.22.0, 1.21.7 und 1.20.14 veröffentlicht.
 Wie immer fasst ein [Blogartikel die Neuerungen von Go 1.22](https://go.dev/blog/go1.22)
 zusammen, die [Release Notes](https://go.dev/doc/go1.22) beschreiben sie ausführlicher.
