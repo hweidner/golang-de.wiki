@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+17.02.2024 - Ein Beitrag im Go Blog erläutert die
+[Verbesserungen im URL Routing net/http](https://go.dev/blog/routing-enhancements)
+in Go 1.22.
+
 13.02.2024 - Auf den [Chemnitzer Linuxtagen 2024](https://chemnitzer.linux-tage.de/2024/)
 gibt es einen dreistündigen Einführungsworkshop in das
 [Programmieren mit Go](https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/308).
@@ -44,11 +48,6 @@ neuen Version der Support für die vorletzte endet.
 
 03.02.2024 - [RIP](https://github.com/dolanor/rip) vereinfacht das Schreiben von
 RESTful APIs und erspart das Ausformulieren von Boilerplate-Code.
-
-06.01.2024 - [Gotenberg](https://github.com/gotenberg/gotenberg) ist ein in Go
-geschriebener API-Server zum Konvertieren verschiedenster Dokumentenformate nach
-PDF. Die Anwendung ist vollständig stateless und kann somit je nach Bedarf beliebig
-horizontal skaliert werden.
 
 [Alle Nachrichten](News)
 

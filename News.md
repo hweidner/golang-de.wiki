@@ -2,6 +2,9 @@
 
 ## 2024
 
+* 17.02.2024 - Ein Beitrag im Go Blog erläutert die
+  [Verbesserungen im URL Routing net/http](https://go.dev/blog/routing-enhancements)
+  in Go 1.22.
 * 13.02.2024 - Auf den [Chemnitzer Linuxtagen 2024](https://chemnitzer.linux-tage.de/2024/)
   gibt es einen dreistündigen Einführungsworkshop in das
   [Programmieren mit Go](https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/308).
