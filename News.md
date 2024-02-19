@@ -2,6 +2,10 @@
 
 ## 2024
 
+* 19.02.2024 - [DBShield](https://github.com/nim4/DBShield) und
+  [Acra](https://github.com/cossacklabs/acra)
+  sind in Go geschriebene freie SQL Firewalls für MariaDB/MySQL und PostgreSQL.
+  DBShield unterstützt außerdem auch Oracle und DB2.
 * 19.02.2024 - [DBShield](https://nim4.github.io/DBShield/) ist eine in Go geschriebene SQL
   Firewall für MariaDB/MySQL, PostgreSQL, Oracle und DB2.
 * 17.02.2024 - Ein Beitrag im Go Blog erläutert die
