@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+19.02.2024 - [DBShield](https://nim4.github.io/DBShield/) ist eine in Go geschriebene SQL
+Firewall für MariaDB/MySQL, PostgreSQL, Oracle und DB2.
+
 17.02.2024 - Ein Beitrag im Go Blog erläutert die
 [Verbesserungen im URL Routing net/http](https://go.dev/blog/routing-enhancements)
 in Go 1.22.
