@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+20.02.2024 - In der Februar-Ausgabe des [TIOBE Index](https://www.tiobe.com/tiobe-index/)
+erreicht Go Platz 8 und damit die bislang beste Platzierung. TIOBE nimmt dies zum Anlass
+für einen langen Absatz über die Geschichte von Go.
+
 19.02.2024 - [DBShield](https://github.com/nim4/DBShield) und
 [Acra](https://github.com/cossacklabs/acra)
 sind in Go geschriebene freie SQL Firewalls für MariaDB/MySQL und PostgreSQL.
