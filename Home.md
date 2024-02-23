@@ -61,9 +61,6 @@ zusammen, die [Release Notes](https://go.dev/doc/go1.22) beschreiben sie ausfüh
 1.20.14 dürfte die letzte Version der 1.20er Serie sein, da mit dem Erscheinen einer
 neuen Version der Support für die vorletzte endet.
 
-03.02.2024 - [RIP](https://github.com/dolanor/rip) vereinfacht das Schreiben von
-RESTful APIs und erspart das Ausformulieren von Boilerplate-Code.
-
 [Alle Nachrichten](News)
 
 ## Infrastruktur
