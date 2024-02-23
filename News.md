@@ -2,6 +2,11 @@
 
 ## 2024
 
+* 22.02.2024 - Ansible hat sich als System für das Konfigurationsmanagement gegen die
+  anderen Produkte durchgesetzt. Das offizielle graphische Verwaltungstool
+  [Ansible AWX](https://ansible.readthedocs.io/projects/awx/en/latest/) gilt vielen
+  jedoch als zu schwerfällig. Mit [Semaphore](https://www.semui.co/) etabliert sich
+  eine schlanke und leichtgewichtige Alternative.
 * 20.02.2024 - In der Februar-Ausgabe des [TIOBE Index](https://www.tiobe.com/tiobe-index/)
   erreicht Go Platz 8 und damit die bislang beste Platzierung. TIOBE nimmt dies zum Anlass
   für einen langen Absatz über die Geschichte von Go.
