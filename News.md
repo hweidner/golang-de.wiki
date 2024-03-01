@@ -4,7 +4,7 @@
 
 * 01.03.2024 - Nächsten Dienstag (5. März) sollen Go 1.22.1 und 1.21.8 veröffentlicht
   werden. Darin werden Sicherheitsprobleme für die Advisories
-  [CVE-2023-45289](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-45289), 
+  [CVE-2024-24783](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24783),
   [CVE-2023-45290](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-45290) und
   [CVE-2023-45289](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-45289)
   behoben. Weiterhin soll es einen Fix für das Package
