@@ -25,6 +25,17 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+01.03.2024 - Nächsten Dienstag (5. März) sollen Go 1.22.1 und 1.21.8 veröffentlicht
+werden. Darin werden Sicherheitsprobleme für die Advisories
+[CVE-2023-45289](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-45289), 
+[CVE-2023-45290](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-45290) und
+[CVE-2023-45289](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-45289)
+behoben. Weiterhin soll es einen Fix für das Package
+[google.golang.org/protobuf](https://pkg.go.dev/google.golang.org/protobuf)
+geben, der die Lücke
+[CVE-2024-24786](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24786)
+beseitigt.
+
 22.02.2024 - Ansible hat sich als System für das Konfigurationsmanagement gegen die
 anderen Produkte durchgesetzt. Das offizielle graphische Verwaltungstool
 [Ansible AWX](https://ansible.readthedocs.io/projects/awx/en/latest/) gilt vielen
