@@ -36,6 +36,12 @@ geben, der die Lücke
 [CVE-2024-24786](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24786)
 beseitigt.
 
+01.03.2024 - Das Go-Blog
+[erklärt die neuen Funktionen](https://go.dev/blog/generic-slice-functions)
+aus dem Package [slices](https://pkg.go.dev/slices). Die Funktionen Delete()
+und Compact() verkürzen nicht nur den Slice, sondern nullen auch die entfernten
+Elemente aus, so dass der Garbage Collector diese ggf. entfernen kann.
+
 22.02.2024 - Ansible hat sich als System für das Konfigurationsmanagement gegen die
 anderen Produkte durchgesetzt. Das offizielle graphische Verwaltungstool
 [Ansible AWX](https://ansible.readthedocs.io/projects/awx/en/latest/) gilt vielen
