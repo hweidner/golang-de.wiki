@@ -2,6 +2,9 @@
 
 ## 2024
 
+* 06.03.2024 - Wegen der Gefahren von nicht speichersicheren Programmiersprachen
+  [verabschiedet Google sich von C++](https://heise.de/-9646686) und gibt für
+  neue Projekte die Sprachen Java/Kotlin, Go, Rust oder Carbon vor.
 * 01.03.2024 - Nächsten Dienstag (5. März) sollen Go 1.22.1 und 1.21.8 veröffentlicht
   werden. Darin werden Sicherheitsprobleme für die Advisories
   [CVE-2024-24783](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24783),

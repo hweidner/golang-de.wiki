@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.03.2024 - Wegen der Gefahren von nicht speichersicheren Programmiersprachen
+[verabschiedet Google sich von C++](https://heise.de/-9646686) und gibt für
+neue Projekte die Sprachen Java/Kotlin, Go, Rust oder Carbon vor.
+
 01.03.2024 - Nächsten Dienstag (5. März) sollen Go 1.22.1 und 1.21.8 veröffentlicht
 werden. Darin werden Sicherheitsprobleme für die Advisories
 [CVE-2024-24783](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24783),
@@ -71,12 +75,6 @@ und
 sowie der Workshop
 [Kubernetes Architektur: Wie man eine Distribution baut](https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/207)
 in Go geschriebene Software.
-
-07.02.2024 - Fast zeitgleich wurden heute Go 1.22.0, 1.21.7 und 1.20.14 veröffentlicht.
-Wie immer fasst ein [Blogartikel die Neuerungen von Go 1.22](https://go.dev/blog/go1.22)
-zusammen, die [Release Notes](https://go.dev/doc/go1.22) beschreiben sie ausführlicher.
-1.20.14 dürfte die letzte Version der 1.20er Serie sein, da mit dem Erscheinen einer
-neuen Version der Support für die vorletzte endet.
 
 [Alle Nachrichten](News)
 
