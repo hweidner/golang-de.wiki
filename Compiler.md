@@ -86,7 +86,7 @@ Interpreter
   ist ein Interpreter, der Go Quelltext parst und direkt ausführt.
 - [gomacro](https://github.com/cosmos72/gomacro) ist ein interaktiver Go
   Interpreter und Debugger.
-- [Yaegi](https://github.com/containous/yaegi), ein anderer Go-Interpreter.
+- [Yaegi](https://github.com/traefik/yaegi), ein anderer Go-Interpreter.
 - [LGo](https://github.com/yunabe/lgo), ein Go-Kernel für Jupyter Notebook
 - [Gore](https://github.com/motemen/gore), ein REPL (read-eval-print-loop)
   zum interaktiven Testen von Go-Code

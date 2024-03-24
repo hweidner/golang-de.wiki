@@ -137,6 +137,7 @@ Java
   Antworzeiten wirbt.
 - [Why You Should Forget About Java and Python and All in
   Go](https://medium.com/@lordmoma/why-you-should-forget-about-java-and-python-and-all-in-go-b2b82d037763)
+- Video: [Why I Switched from Python to Go Lang for AI Deployment](https://www.youtube.com/watch?v=WEVO_KJtZys)
 
 Javascript / Node
 -----------------

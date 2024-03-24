@@ -2,6 +2,13 @@
 
 ## 2024
 
+* 26.03.2024 - Ein Blogartikel beschreibt, wie man auf GitHub automatisiert [Binaries zu Releases
+  von Go-Programmen](https://akrabat.com/using-github-actions-to-add-go-binaries-to-a-release/)
+  anbietet.
+* 25.03.2024 - Der Webserver [Caddy](https://caddyserver.com/) ist eine der
+  Vorzeigeanwendungen in Go.
+  [Try / Caddy in Y minutes](https://codapi.org/try/caddy/) gibt eine kurze
+  interaktive Einführung. Alle Beispiele können im Browser ausprobiert werden.
 * 06.03.2024 - Wegen der Gefahren von nicht speichersicheren Programmiersprachen
   [verabschiedet Google sich von C++](https://heise.de/-9646686) und gibt für
   neue Projekte die Sprachen Java/Kotlin, Go, Rust oder Carbon vor.

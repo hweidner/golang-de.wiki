@@ -25,6 +25,15 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+26.03.2024 - Ein Blogartikel beschreibt, wie man auf GitHub automatisiert [Binaries zu Releases
+von Go-Programmen](https://akrabat.com/using-github-actions-to-add-go-binaries-to-a-release/)
+anbietet.
+
+25.03.2024 - Der Webserver [Caddy](https://caddyserver.com/) ist eine der
+Vorzeigeanwendungen in Go.
+[Try / Caddy in Y minutes](https://codapi.org/try/caddy/) gibt eine kurze
+interaktive Einführung. Alle Beispiele können im Browser ausprobiert werden.
+
 06.03.2024 - Wegen der Gefahren von nicht speichersicheren Programmiersprachen
 [verabschiedet Google sich von C++](https://heise.de/-9646686) und gibt für
 neue Projekte die Sprachen Java/Kotlin, Go, Rust oder Carbon vor.
@@ -51,30 +60,6 @@ anderen Produkte durchgesetzt. Das offizielle graphische Verwaltungstool
 [Ansible AWX](https://ansible.readthedocs.io/projects/awx/en/latest/) gilt vielen
 jedoch als zu schwerfällig. Mit [Semaphore](https://www.semui.co/) etabliert sich
 eine schlanke und leichtgewichtige Alternative.
-
-20.02.2024 - In der Februar-Ausgabe des [TIOBE Index](https://www.tiobe.com/tiobe-index/)
-erreicht Go Platz 8 und damit die bislang beste Platzierung. TIOBE nimmt dies zum Anlass
-für einen langen Absatz über die Geschichte von Go.
-
-19.02.2024 - [DBShield](https://github.com/nim4/DBShield) und
-[Acra](https://github.com/cossacklabs/acra)
-sind in Go geschriebene freie SQL Firewalls für MariaDB/MySQL und PostgreSQL.
-DBShield unterstützt außerdem auch Oracle und DB2.
-
-17.02.2024 - Ein Beitrag im Go Blog erläutert die
-[Verbesserungen im URL Routing net/http](https://go.dev/blog/routing-enhancements)
-in Go 1.22.
-
-13.02.2024 - Auf den [Chemnitzer Linuxtagen 2024](https://chemnitzer.linux-tage.de/2024/)
-gibt es einen dreistündigen Einführungsworkshop in das
-[Programmieren mit Go](https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/308).
-Daneben behandeln die Vorträge
-[RocketLang - Mein eigener kleiner BER](https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/112)
-und
-[Static Website am Beispiel Hugo](https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/249)
-sowie der Workshop
-[Kubernetes Architektur: Wie man eine Distribution baut](https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/207)
-in Go geschriebene Software.
 
 [Alle Nachrichten](News)
 
