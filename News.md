@@ -2,6 +2,9 @@
 
 ## 2024
 
+* 27.03.2024 - Vom 11. bis 20. Juni 2024 findet in Berlin die
+  [GopherCon Europe](https://gophercon.eu/) statt.
+  Das [Programm](https://gophercon.eu/schedule/) wurde jetzt veröffentlicht.
 * 26.03.2024 - Ein Blogartikel beschreibt, wie man auf GitHub automatisiert [Binaries zu Releases
   von Go-Programmen](https://akrabat.com/using-github-actions-to-add-go-binaries-to-a-release/)
   anbietet.
