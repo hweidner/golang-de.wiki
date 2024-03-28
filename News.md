@@ -2,6 +2,15 @@
 
 ## 2024
 
+* 29.03.2024 - Das in Go gescshriebene Tool [Grype](https://github.com/anchore/grype)
+  ermittelt Schwachstellen in Softwareprojekten, die als Sourcecode oder Docker
+  Image vorliegen. Neben Go unterstützt es die Paketmanageer von Linux-Distributionen
+  wie Debian oder Red Hat sowie verschiedener Programmiersprachen.
+* 28.03.2024 - [Syft](https://github.com/anchore/syft) ist ein Tool zum Ermitteln
+  der _Software Bill of Materials (SBOM)_, einer rekursiven Liste von Abhängigkeiten
+  eines Softwareprojektes. Syft ist selber in Go geschrieben, "versteht" aber auch
+  zahlreiche andere Software-Ökosysteme und Paketverwaltungen wie DEB/RPM, Python,
+  Java oder Rust.
 * 27.03.2024 - Vom 11. bis 20. Juni 2024 findet in Berlin die
   [GopherCon Europe](https://gophercon.eu/) statt.
   Das [Programm](https://gophercon.eu/schedule/) wurde jetzt veröffentlicht.

@@ -25,6 +25,17 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+29.03.2024 - Das in Go gescshriebene Tool [Grype](https://github.com/anchore/grype)
+ermittelt Schwachstellen in Softwareprojekten, die als Sourcecode oder Docker
+Image vorliegen. Neben Go unterstützt es die Paketmanageer von Linux-Distributionen
+wie Debian oder Red Hat sowie verschiedener Programmiersprachen.
+
+28.03.2024 - [Syft](https://github.com/anchore/syft) ist ein Tool zum Ermitteln
+der _Software Bill of Materials (SBOM)_, einer rekursiven Liste von Abhängigkeiten
+eines Softwareprojektes. Syft ist selber in Go geschrieben, "versteht" aber auch
+zahlreiche andere Software-Ökosysteme und Paketverwaltungen wie DEB/RPM, Python,
+Java oder Rust.
+
 27.03.2024 - Vom 11. bis 20. Juni 2024 findet in Berlin die
 [GopherCon Europe](https://gophercon.eu/) statt.
 Das [Programm](https://gophercon.eu/schedule/) wurde jetzt veröffentlicht.
@@ -41,23 +52,6 @@ interaktive Einführung. Alle Beispiele können im Browser ausprobiert werden.
 06.03.2024 - Wegen der Gefahren von nicht speichersicheren Programmiersprachen
 [verabschiedet Google sich von C++](https://heise.de/-9646686) und gibt für
 neue Projekte die Sprachen Java/Kotlin, Go, Rust oder Carbon vor.
-
-01.03.2024 - Nächsten Dienstag (5. März) sollen Go 1.22.1 und 1.21.8 veröffentlicht
-werden. Darin werden Sicherheitsprobleme für die Advisories
-[CVE-2024-24783](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24783),
-[CVE-2023-45290](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-45290) und
-[CVE-2023-45289](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-45289)
-behoben. Weiterhin soll es einen Fix für das Package
-[google.golang.org/protobuf](https://pkg.go.dev/google.golang.org/protobuf)
-geben, der die Lücke
-[CVE-2024-24786](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24786)
-beseitigt.
-
-01.03.2024 - Das Go-Blog
-[erklärt die neuen Funktionen](https://go.dev/blog/generic-slice-functions)
-aus dem Package [slices](https://pkg.go.dev/slices). Die Funktionen Delete()
-und Compact() verkürzen nicht nur den Slice, sondern nullen auch die entfernten
-Elemente aus, so dass der Garbage Collector diese ggf. entfernen kann.
 
 [Alle Nachrichten](News)
 
