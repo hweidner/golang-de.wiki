@@ -2,6 +2,11 @@
 
 ## 2024
 
+* 30.03.2024 - Am kommenden Mittwoch (3.4.) steht die Veröffentlichung von Go
+  1.22.2 und 1.21.9 an. Damit wird die offensichtlich schon im letzten Jahr
+  entdeckte, aber bisher unveröffentlichte Sicherheitslücke
+  [CVE-2023-45288](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-45288)
+  behoben.
 * 29.03.2024 - Das webbasierte Git-Frontend [Gogs](https://github.com/gogs/gogs)
   war im März 2014 eine der frühen Vorzeigeanwendungen in Go.
   2016 wurde mit [Gitea](https://github.com/go-gitea/gitea) ein Fork gestartet,
