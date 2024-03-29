@@ -2,6 +2,14 @@
 
 ## 2024
 
+* 29.03.2024 - Das webbasierte Git-Frontend [Gogs](https://github.com/gogs/gogs)
+  war im März 2014 eine der frühen Vorzeigeanwendungen in Go.
+  2016 wurde mit [Gitea](https://github.com/go-gitea/gitea) ein Fork gestartet,
+  um die Community stärker in die Entwicklung einzubinden und schneller neue
+  Features zu implementieren. Nach der Gründung der Gitea Ltd. kam es zu einem
+  Soft-Fork [Forgejo](https://codeberg.org/forgejo/forgejo), auf dem auch die
+  Plattform [Codeberg](https://codeberg.org/) basiert.
+  [Nun wurde Forgejo zu einem Hard Fork](https://forgejo.org/2024-02-forking-forward/).
 * 29.03.2024 - Das in Go gescshriebene Tool [Grype](https://github.com/anchore/grype)
   ermittelt Schwachstellen in Softwareprojekten, die als Sourcecode oder Docker
   Image vorliegen. Neben Go unterstützt es die Paketmanageer von Linux-Distributionen
