@@ -317,6 +317,13 @@ Scala
 
 - [Scala vs. Go](https://www.quora.com/Scala-vs-Go-Could-people-help-compare-contrast-these-on-relative-merits-demerits)
 
+Swagger UI
+----------
+
+- [Implementing Swagger in Go Projects](https://medium.com/julotech/implementing-swagger-in-go-projects-8579a5fb955)
+  über die Einbindung mit den Tools [go-swagger](https://github.com/go-swagger/go-swagger) und
+  [swag](https://github.com/swaggo/swag).
+
 Swift
 -----
 
