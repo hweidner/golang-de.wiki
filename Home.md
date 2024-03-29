@@ -40,7 +40,7 @@ Soft-Fork [Forgejo](https://codeberg.org/forgejo/forgejo), auf dem auch die
 Plattform [Codeberg](https://codeberg.org/) basiert.
 [Nun wurde Forgejo zu einem Hard Fork](https://forgejo.org/2024-02-forking-forward/).
 
-29.03.2024 - Das in Go gescshriebene Tool [Grype](https://github.com/anchore/grype)
+29.03.2024 - Das in Go geschriebene Tool [Grype](https://github.com/anchore/grype)
 ermittelt Schwachstellen in Softwareprojekten, die als Sourcecode oder Docker
 Image vorliegen. Neben Go unterstützt es die Paketmanageer von Linux-Distributionen
 wie Debian oder Red Hat sowie verschiedener Programmiersprachen.
