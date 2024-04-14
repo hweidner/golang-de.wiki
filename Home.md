@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+14.04.2024 - [Die Ergebnisse der Go Entwicklerbefragung 2024 sind
+online.](https://go.dev/blog/survey2024-h1-results)
+
 13.04.2024 - [Dolt](https://github.com/dolthub/dolt) ist ein in Go geschriebenes
 MySQL-kompatibles Datenbankmanagementsystem. Zudem ermöglicht es das Versionieren
 von Tabellen, vergleichbar mit Git.
@@ -58,15 +61,6 @@ Java oder Rust.
 27.03.2024 - Vom 11. bis 20. Juni 2024 findet in Berlin die
 [GopherCon Europe](https://gophercon.eu/) statt.
 Das [Programm](https://gophercon.eu/schedule/) wurde jetzt veröffentlicht.
-
-26.03.2024 - Ein Blogartikel beschreibt, wie man auf GitHub automatisiert [Binaries zu Releases
-von Go-Programmen](https://akrabat.com/using-github-actions-to-add-go-binaries-to-a-release/)
-anbietet.
-
-25.03.2024 - Der Webserver [Caddy](https://caddyserver.com/) ist eine der
-Vorzeigeanwendungen in Go.
-[Try / Caddy in Y minutes](https://codapi.org/try/caddy/) gibt eine kurze
-interaktive Einführung. Alle Beispiele können im Browser ausprobiert werden.
 
 [Alle Nachrichten](News)
 

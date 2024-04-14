@@ -2,6 +2,8 @@
 
 ## 2024
 
+* 14.04.2024 - [Die Ergebnisse der Go Entwicklerbefragung 2024 sind
+  online.](https://go.dev/blog/survey2024-h1-results)
 * 13.04.2024 - [Dolt](https://github.com/dolthub/dolt) ist ein in Go geschriebenes
   MySQL-kompatibles Datenbankmanagementsystem. Zudem ermöglicht es das Versionieren
   von Tabellen, vergleichbar mit Git.
