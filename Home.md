@@ -25,7 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
-16.04.2024 - In der April-Ausgabe des [TIOBE Index](https://www.tiobe.com/tiobe-index/)
+16.04.2024 - Ein weiteres Mal ist Go die Sprache der Wahl für Datenbanken:
+[Redka](https://github.com/nalgeon/redka) ist eine
+Open Source Alternative zu Redis, basiert auf [SQLite](https://www.sqlite.org/)
+und bietet echte ACID Transaktionen.
+
+15.04.2024 - In der April-Ausgabe des [TIOBE Index](https://www.tiobe.com/tiobe-index/)
 belegt Go Platz 7 und damit eine neue Bestmarke.
 
 14.04.2024 - [Die Ergebnisse der Go Entwicklerbefragung 2024 sind
