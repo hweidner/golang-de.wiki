@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+16.04.2024 - In der April-Ausgabe des [TIOBE Index](https://www.tiobe.com/tiobe-index/)
+belegt Go Platz 7 und damit eine neue Bestmarke.
+
 14.04.2024 - [Die Ergebnisse der Go Entwicklerbefragung 2024 sind
 online.](https://go.dev/blog/survey2024-h1-results)
 
@@ -46,17 +49,6 @@ Features zu implementieren. Nach der Gründung der Gitea Ltd. kam es zu einem
 Soft-Fork [Forgejo](https://codeberg.org/forgejo/forgejo), auf dem auch die
 Plattform [Codeberg](https://codeberg.org/) basiert.
 [Nun wurde Forgejo zu einem Hard Fork](https://forgejo.org/2024-02-forking-forward/).
-
-29.03.2024 - Das in Go geschriebene Tool [Grype](https://github.com/anchore/grype)
-ermittelt Schwachstellen in Softwareprojekten, die als Sourcecode oder Docker
-Image vorliegen. Neben Go unterstützt es die Paketmanageer von Linux-Distributionen
-wie Debian oder Red Hat sowie verschiedener Programmiersprachen.
-
-28.03.2024 - [Syft](https://github.com/anchore/syft) ist ein Tool zum Ermitteln
-der _Software Bill of Materials (SBOM)_, einer rekursiven Liste von Abhängigkeiten
-eines Softwareprojektes. Syft ist selber in Go geschrieben, "versteht" aber auch
-zahlreiche andere Software-Ökosysteme und Paketverwaltungen wie DEB/RPM, Python,
-Java oder Rust.
 
 27.03.2024 - Vom 11. bis 20. Juni 2024 findet in Berlin die
 [GopherCon Europe](https://gophercon.eu/) statt.
