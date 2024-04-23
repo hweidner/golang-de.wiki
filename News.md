@@ -2,7 +2,11 @@
 
 ## 2024
 
-* 24.04.2024 - Ein [Performancevergleich von Go 1.0 bis
+* 24.04.2024 - Spiele waren bisher noch nicht eine Domäne von Go. Immerhin
+  gibt es mit [fyne-mines](https://github.com/mevdschee/fyne-mines) einen
+  [Minesweeper in Go](https://tqdev.com/2024-minesweeper-in-go-using-fyne) auf
+  Basis der [Fyne GUI Library](https://fyne.io/).
+* 23.04.2024 - Ein [Performancevergleich von Go 1.0 bis
   1.22](https://benhoyt.com/writings/go-version-performance-2024/)
   zeigt anschaulich die Entwicklung bei zwei ausgewählten Benchmarks.
   Die deutlichsten Verbesserungen brachten Go 1.3, 1.5, 1.7 und 1.12
