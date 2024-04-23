@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+24.04.2024 - [Microsoft startet ein Blog über
+Go](https://devblogs.microsoft.com/go/welcome-to-the-microsoft-for-go-developers-blog/).
+
 24.04.2024 - Spiele waren bisher noch nicht eine Domäne von Go. Immerhin
 gibt es mit [fyne-mines](https://github.com/mevdschee/fyne-mines) einen
 [Minesweeper in Go](https://tqdev.com/2024-minesweeper-in-go-using-fyne) auf
