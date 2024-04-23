@@ -25,13 +25,19 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+24.04.2024 - Ein [Performancevergleich von Go 1.0 bis
+1.22](https://benhoyt.com/writings/go-version-performance-2024/)
+zeigt anschaulich die Entwicklung bei zwei ausgewählten Benchmarks.
+Die deutlichsten Verbesserungen brachten Go 1.3, 1.5, 1.7 und 1.12
+für diesen Workload.
+
 16.04.2024 - Ein weiteres Mal ist Go die Sprache der Wahl für Datenbanken:
 [Redka](https://github.com/nalgeon/redka) ist eine
 Open Source Alternative zu Redis, basiert auf [SQLite](https://www.sqlite.org/)
 und bietet echte ACID Transaktionen.
 
 15.04.2024 - In der April-Ausgabe des [TIOBE Index](https://www.tiobe.com/tiobe-index/)
-belegt Go Platz 7 und damit eine neue Bestmarke.
+belegt Go Platz 7 und erreicht damit eine neue Bestmarke.
 
 14.04.2024 - [Die Ergebnisse der Go Entwicklerbefragung 2024 sind
 online.](https://go.dev/blog/survey2024-h1-results)
@@ -45,19 +51,6 @@ von Tabellen, vergleichbar mit Git.
 entdeckte, aber bisher unveröffentlichte Sicherheitslücke
 [CVE-2023-45288](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-45288)
 behoben.
-
-29.03.2024 - Das webbasierte Git-Frontend [Gogs](https://github.com/gogs/gogs)
-war im März 2014 eine der frühen Vorzeigeanwendungen in Go.
-2016 wurde mit [Gitea](https://github.com/go-gitea/gitea) ein Fork gestartet,
-um die Community stärker in die Entwicklung einzubinden und schneller neue
-Features zu implementieren. Nach der Gründung der Gitea Ltd. kam es zu einem
-Soft-Fork [Forgejo](https://codeberg.org/forgejo/forgejo), auf dem auch die
-Plattform [Codeberg](https://codeberg.org/) basiert.
-[Nun wurde Forgejo zu einem Hard Fork](https://forgejo.org/2024-02-forking-forward/).
-
-27.03.2024 - Vom 11. bis 20. Juni 2024 findet in Berlin die
-[GopherCon Europe](https://gophercon.eu/) statt.
-Das [Programm](https://gophercon.eu/schedule/) wurde jetzt veröffentlicht.
 
 [Alle Nachrichten](News)
 

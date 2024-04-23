@@ -2,12 +2,17 @@
 
 ## 2024
 
+* 24.04.2024 - Ein [Performancevergleich von Go 1.0 bis
+  1.22](https://benhoyt.com/writings/go-version-performance-2024/)
+  zeigt anschaulich die Entwicklung bei zwei ausgewählten Benchmarks.
+  Die deutlichsten Verbesserungen brachten Go 1.3, 1.5, 1.7 und 1.12
+  für diesen Workload.
 * 16.04.2024 - Ein weiteres Mal ist Go die Sprache der Wahl für Datenbanken:
   [Redka](https://github.com/nalgeon/redka) ist eine
   Open Source Alternative zu Redis, basiert auf [SQLite](https://www.sqlite.org/)
   und bietet echte ACID Transaktionen.
 * 15.04.2024 - In der April-Ausgabe des [TIOBE Index](https://www.tiobe.com/tiobe-index/)
-  belegt Go Platz 7 und damit eine neue Bestmarke.
+  belegt Go Platz 7 und erreicht damit eine neue Bestmarke.
 * 14.04.2024 - [Die Ergebnisse der Go Entwicklerbefragung 2024 sind
   online.](https://go.dev/blog/survey2024-h1-results)
 * 13.04.2024 - [Dolt](https://github.com/dolthub/dolt) ist ein in Go geschriebenes
