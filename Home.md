@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+26.04.2024 - Docker-Container gelten als eine schlanke und leichtgewichtige Lösung
+für die Kapselung von Workloads unter Linux, aber die bekannten Implementierungen
+wie Docker und Podman sind groß und ihr Quelltext schwer durchschaubar.
+[Gocker](https://github.com/shuveb/containers-the-hard-way) ist eine minimale
+Container-Engine mit dem Ziel, die Konzepte und ihre Implementierung verständlich
+zu machen.
+
 24.04.2024 - [Microsoft startet ein Blog über
 Go](https://devblogs.microsoft.com/go/welcome-to-the-microsoft-for-go-developers-blog/).
 
@@ -53,12 +60,6 @@ online.](https://go.dev/blog/survey2024-h1-results)
 13.04.2024 - [Dolt](https://github.com/dolthub/dolt) ist ein in Go geschriebenes
 MySQL-kompatibles Datenbankmanagementsystem. Zudem ermöglicht es das Versionieren
 von Tabellen, vergleichbar mit Git.
-
-30.03.2024 - Am kommenden Mittwoch (3.4.) steht die Veröffentlichung von Go
-1.22.2 und 1.21.9 an. Damit wird die offensichtlich schon im letzten Jahr
-entdeckte, aber bisher unveröffentlichte Sicherheitslücke
-[CVE-2023-45288](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-45288)
-behoben.
 
 [Alle Nachrichten](News)
 

@@ -2,6 +2,12 @@
 
 ## 2024
 
+* 26.04.2024 - Docker-Container gelten als eine schlanke und leichtgewichtige Lösung
+  für die Kapselung von Workloads unter Linux, aber die bekannten Implementierungen
+  wie Docker und Podman sind groß und ihr Quelltext schwer durchschaubar.
+  [Gocker](https://github.com/shuveb/containers-the-hard-way) ist eine minimale
+  Container-Engine mit dem Ziel, die Konzepte und ihre Implementierung verständlich
+  zu machen.
 * 24.04.2024 - [Microsoft startet ein Blog über
   Go](https://devblogs.microsoft.com/go/welcome-to-the-microsoft-for-go-developers-blog/).
 * 24.04.2024 - Spiele waren bisher noch nicht eine Domäne von Go. Immerhin
