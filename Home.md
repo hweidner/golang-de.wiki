@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+30.04.2024 - [hash](https://github.com/hrishiksh/hash) ist ein Go geschriebener
+Passwort-Manager für die Kommandozeile.
+
 26.04.2024 - Docker-Container gelten als eine schlanke und leichtgewichtige Lösung
 für die Kapselung von Workloads unter Linux, aber die bekannten Implementierungen
 wie Docker und Podman sind groß und ihr Quelltext schwer durchschaubar.
@@ -50,16 +53,6 @@ für diesen Workload.
 [Redka](https://github.com/nalgeon/redka) ist eine
 Open Source Alternative zu Redis, basiert auf [SQLite](https://www.sqlite.org/)
 und bietet echte ACID Transaktionen.
-
-15.04.2024 - In der April-Ausgabe des [TIOBE Index](https://www.tiobe.com/tiobe-index/)
-belegt Go Platz 7 und erreicht damit eine neue Bestmarke.
-
-14.04.2024 - [Die Ergebnisse der Go Entwicklerbefragung 2024 sind
-online.](https://go.dev/blog/survey2024-h1-results)
-
-13.04.2024 - [Dolt](https://github.com/dolthub/dolt) ist ein in Go geschriebenes
-MySQL-kompatibles Datenbankmanagementsystem. Zudem ermöglicht es das Versionieren
-von Tabellen, vergleichbar mit Git.
 
 [Alle Nachrichten](News)
 

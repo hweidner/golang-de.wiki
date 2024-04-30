@@ -2,6 +2,8 @@
 
 ## 2024
 
+* 30.04.2024 - [hash](https://github.com/hrishiksh/hash) ist ein Go geschriebener
+  Passwort-Manager für die Kommandozeile.
 * 26.04.2024 - Docker-Container gelten als eine schlanke und leichtgewichtige Lösung
   für die Kapselung von Workloads unter Linux, aber die bekannten Implementierungen
   wie Docker und Podman sind groß und ihr Quelltext schwer durchschaubar.
