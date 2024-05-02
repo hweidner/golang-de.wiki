@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+02.05.2024 - Am kommenden Dienstag (7. Mai) werden Go 1.22.3 und 1.21.10 veröffentlicht
+und damit das (offenbar seit Ende Januar bekannte) Sicherheitsproblem
+[CVE-2024-24787](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24787)
+behoben.
+
 30.04.2024 - [hash](https://github.com/hrishiksh/hash) ist ein Go geschriebener
 Passwort-Manager für die Kommandozeile.
 
@@ -49,10 +54,6 @@ zeigt anschaulich die Entwicklung bei zwei ausgewählten Benchmarks.
 Die deutlichsten Verbesserungen brachten Go 1.3, 1.5, 1.7 und 1.12
 für diesen Workload.
 
-16.04.2024 - Ein weiteres Mal ist Go die Sprache der Wahl für Datenbanken:
-[Redka](https://github.com/nalgeon/redka) ist eine
-Open Source Alternative zu Redis, basiert auf [SQLite](https://www.sqlite.org/)
-und bietet echte ACID Transaktionen.
 
 [Alle Nachrichten](News)
 

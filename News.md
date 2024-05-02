@@ -2,6 +2,10 @@
 
 ## 2024
 
+* 02.05.2024 - Am kommenden Dienstag (7. Mai) werden Go 1.22.3 und 1.21.10 veröffentlicht
+  und damit das (offenbar seit Ende Januar bekannte) Sicherheitsproblem
+  [CVE-2024-24787](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24787)
+  behoben.
 * 30.04.2024 - [hash](https://github.com/hrishiksh/hash) ist ein Go geschriebener
   Passwort-Manager für die Kommandozeile.
 * 26.04.2024 - Docker-Container gelten als eine schlanke und leichtgewichtige Lösung
