@@ -26,9 +26,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 ## News
 
 09.05.2024 - [go-libyear](https://github.com/nieomylnieja/go-libyear) ist ein Tool,
-das den "Alterungszustand" eines Go-Moduls berechnet. Es ermittelt bei den direkten
-Abhängigkeiten, wie weit die aktuelle von der in der `go.mod` referenzierten Version
-auseinanderliegen, und summiert die Differenzen (in Jahren) auf.
+das den [Alterungszustand](https://libyear.com/) eines Go-Moduls berechnet.
+Es ermittelt bei den direkten Abhängigkeiten, wie weit die aktuelle von der in der 
+`go.mod` referenzierten Version auseinanderliegen, und summiert die Differenzen
+(in Jahren) auf.
 
 02.05.2024 - Am kommenden Dienstag (7. Mai) werden Go 1.22.3 und 1.21.10 veröffentlicht
 und damit das (offenbar seit Ende Januar bekannte) Sicherheitsproblem
