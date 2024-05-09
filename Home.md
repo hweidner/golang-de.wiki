@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+09.05.2024 - [go-libyear](https://github.com/nieomylnieja/go-libyear) ist ein Tool,
+das den "Altererungszustand" eines Go-Moduls berechnet. Es ermittelt bei den direkten
+Abhängigkeiten, wie weit die aktuelle von der in der `go.mod` referenzierten Version
+auseinanderliegen, und summiert die Differenzen (in Jahren) auf.
+
 02.05.2024 - Am kommenden Dienstag (7. Mai) werden Go 1.22.3 und 1.21.10 veröffentlicht
 und damit das (offenbar seit Ende Januar bekannte) Sicherheitsproblem
 [CVE-2024-24787](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24787)
@@ -53,7 +58,6 @@ Basis der [Fyne GUI Library](https://fyne.io/).
 zeigt anschaulich die Entwicklung bei zwei ausgewählten Benchmarks.
 Die deutlichsten Verbesserungen brachten Go 1.3, 1.5, 1.7 und 1.12
 für diesen Workload.
-
 
 [Alle Nachrichten](News)
 
