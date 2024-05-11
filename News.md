@@ -2,6 +2,10 @@
 
 ## 2024
 
+* 11.05.2026 - [Lego](https://github.com/go-acme/lego) ist ein in Go geschriebener
+  Client und eine Library für das Anfordern von LetsEncrypt Zertifikaten. Für die
+  DNS-basierten Challenges, die man z.B. zum Ausstellen von Wildcard-Zertifikaten
+  benötigt, unterstützt Lego eine Vielzahl von DNS-Providern.
 * 11.05.2024 - Die Diskussionen um Rust als Alternative zu Go ist hält seit
   Jahren an. Mit [Borgo](https://github.com/borgo-lang/borgo) gibt es nun eine
   neue Sprache, die die Einfachheit von Go mit den syntaktischen Möglichkeiten
