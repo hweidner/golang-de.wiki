@@ -1,8 +1,6 @@
-Compiler für Go
-===============
+# Compiler für Go
 
-Gc
---
+## Gc
 
 [Gc](http://golang.org/cmd/gc/) ist der offizielle Compiler des Go-Projektes.
 Ein neues Go-Release beinhaltet immer den Gc.
@@ -42,8 +40,7 @@ zurückgreifen zu können. Der Artikel
 bechreibt, wie der Compiler hier genau vorgeht und wie man das Verhalten
 beeinflussen kann.
 
-GccGo
------
+## GccGo
 
 [GccGo](http://golang.org/doc/install/gccgo) ist ein Compiler auf Basis
 der GNU Compiler Collection. Das dazugehörige Debian-Paket ist
@@ -65,8 +62,7 @@ die folgenden Bibliotheken gelinkt:
         /lib64/ld-linux-x86-64.so.2 (0x00007fa707938000)
         libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007fa7041e7000)
 
-Weitere Compiler
-----------------
+## Weitere Compiler
 
 Neben den beiden oben genannten Compilern gibt es weitere
 Implementierungen von Go.
@@ -78,8 +74,7 @@ Implementierungen von Go.
 - [gollvm](https://go.googlesource.com/gollvm/) ist ein weiterer Go Compiler auf Basis
   von LLVM. Das Projekt ist relativ jung und wird von Google vorangetrieben.
 
-Interpreter
------------
+## Interpreter
 
 - Der [SSA
   Interpreter](https://godoc.org/golang.org/x/tools/go/ssa/interp)
@@ -91,8 +86,7 @@ Interpreter
 - [Gore](https://github.com/motemen/gore), ein REPL (read-eval-print-loop)
   zum interaktiven Testen von Go-Code
 
-Transpiler
-----------
+## Transpiler
 
 - [GopherJS](https://github.com/gopherjs/gopherjs) übersetzt Go-Quelltext
   nach Javascript, das im Browser ausgeführt werden kann. Damit lassen
@@ -104,8 +98,7 @@ Transpiler
   C oder C++.
 
 
-Embedded Systems
-----------------
+## Embedded Systems
 
 - [EmGo](https://github.com/ziutek/emgo) ist ein (Cross-)Compiler für
   Embedded Systems auf Basis von ARM Cotrex-M Prozessoren.
@@ -114,4 +107,10 @@ Embedded Systems
   AVR-Plattformen sowie WebAssembly unterstützt.
 - [TamaGo](https://github.com/f-secure-foundry/tamago) - Go auf Bare Metal
   ARM Systemen
+
+## Andere Sprachen
+
+- [Borgo](https://github.com/borgo-lang/borgo) ist ein Compiler für eine
+  Programmiersprache, die die Einfachheit von Go mit der Ausdrucksstärke von
+  Rust kombinieren soll. Der Compiler ist ein Transpiler nach Go.
 

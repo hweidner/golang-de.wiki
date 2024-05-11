@@ -2,6 +2,10 @@
 
 ## 2024
 
+* 11.05.2024 - Die Diskussionen um Rust als Alternative zu Go ist hält seit
+  Jahren an. Mit [Borgo](https://github.com/borgo-lang/borgo) gibt es nun eine
+  neue Sprache, die die Einfachheit von Go mit den syntaktischen Möglichkeiten
+  von Rust kombinieren soll. Der Compiler ist ein Transpiler nach Go.
 * 09.05.2024 - [go-libyear](https://github.com/nieomylnieja/go-libyear) ist ein Tool,
   das den [Alterungszustand](https://libyear.com/) eines Go-Moduls berechnet.
   Es ermittelt bei den direkten Abhängigkeiten, wie weit die aktuelle von der in der 

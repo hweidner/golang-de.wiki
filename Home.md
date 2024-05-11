@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+11.05.2024 - Die Diskussionen um Rust als Alternative zu Go ist hält seit
+Jahren an. Mit [Borgo](https://github.com/borgo-lang/borgo) gibt es nun eine
+neue Sprache, die die Einfachheit von Go mit den syntaktischen Möglichkeiten
+von Rust kombinieren soll. Der Compiler ist ein Transpiler nach Go.
+
 09.05.2024 - [go-libyear](https://github.com/nieomylnieja/go-libyear) ist ein Tool,
 das den [Alterungszustand](https://libyear.com/) eines Go-Moduls berechnet.
 Es ermittelt bei den direkten Abhängigkeiten, wie weit die aktuelle von der in der 
@@ -53,12 +58,6 @@ Go](https://devblogs.microsoft.com/go/welcome-to-the-microsoft-for-go-developers
 gibt es mit [fyne-mines](https://github.com/mevdschee/fyne-mines) einen
 [Minesweeper in Go](https://tqdev.com/2024-minesweeper-in-go-using-fyne) auf
 Basis der [Fyne GUI Library](https://fyne.io/).
-
-23.04.2024 - Ein [Performancevergleich von Go 1.0 bis
-1.22](https://benhoyt.com/writings/go-version-performance-2024/)
-zeigt anschaulich die Entwicklung bei zwei ausgewählten Benchmarks.
-Die deutlichsten Verbesserungen brachten Go 1.3, 1.5, 1.7 und 1.12
-für diesen Workload.
 
 [Alle Nachrichten](News)
 
