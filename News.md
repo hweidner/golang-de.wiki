@@ -6,7 +6,7 @@
   Client und eine Library für das Anfordern von LetsEncrypt Zertifikaten. Für die
   DNS-basierten Challenges, die man z.B. zum Ausstellen von Wildcard-Zertifikaten
   benötigt, unterstützt Lego eine Vielzahl von DNS-Providern.
-* 11.05.2024 - Die Diskussionen um Rust als Alternative zu Go ist hält seit
+* 11.05.2024 - Die Diskussionen um Rust als Alternative zu Go hält seit
   Jahren an. Mit [Borgo](https://github.com/borgo-lang/borgo) gibt es nun eine
   neue Sprache, die die Einfachheit von Go mit den syntaktischen Möglichkeiten
   von Rust kombinieren soll. Der Compiler ist ein Transpiler nach Go.

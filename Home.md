@@ -30,7 +30,7 @@ Client und eine Library für das Anfordern von LetsEncrypt Zertifikaten. Für di
 DNS-basierten Challenges, die man z.B. zum Ausstellen von Wildcard-Zertifikaten
 benötigt, unterstützt Lego eine Vielzahl von DNS-Providern.
 
-11.05.2024 - Die Diskussionen um Rust als Alternative zu Go ist hält seit
+11.05.2024 - Die Diskussionen um Rust als Alternative zu Go hält seit
 Jahren an. Mit [Borgo](https://github.com/borgo-lang/borgo) gibt es nun eine
 neue Sprache, die die Einfachheit von Go mit den syntaktischen Möglichkeiten
 von Rust kombinieren soll. Der Compiler ist ein Transpiler nach Go.
@@ -55,14 +55,6 @@ wie Docker und Podman sind groß und ihr Quelltext schwer durchschaubar.
 [Gocker](https://github.com/shuveb/containers-the-hard-way) ist eine minimale
 Container-Engine mit dem Ziel, die Konzepte und ihre Implementierung verständlich
 zu machen.
-
-24.04.2024 - [Microsoft startet ein Blog über
-Go](https://devblogs.microsoft.com/go/welcome-to-the-microsoft-for-go-developers-blog/).
-
-24.04.2024 - Spiele waren bisher noch nicht eine Domäne von Go. Immerhin
-gibt es mit [fyne-mines](https://github.com/mevdschee/fyne-mines) einen
-[Minesweeper in Go](https://tqdev.com/2024-minesweeper-in-go-using-fyne) auf
-Basis der [Fyne GUI Library](https://fyne.io/).
 
 [Alle Nachrichten](News)
 
