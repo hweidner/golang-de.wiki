@@ -206,6 +206,9 @@ PHP
 - [PHP-devs anonymous](https://eliasvo.wordpress.com/2017/11/27/php-devs-anonymous/)
   über den Wechsel von PHP zu Go.
 - [Goro](https://github.com/MagicalTux/goro), ein PHP-Interpreter in Go.
+- [FrankenPHP](https://frankenphp.dev/) ist ein in Go geschriebener Application
+  Server für PHP, basierend auf [Caddy](https://caddyserver.com/).
+  ([Artikel auf Heise](https://heise.de/-9570404))
 
 Prolog
 ------

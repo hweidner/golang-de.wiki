@@ -25,7 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
-11.05.2026 - [Lego](https://github.com/go-acme/lego) ist ein in Go geschriebener
+18.05.2024 - Auch PHP-Entwickler profitieren von Go: Der in Go geschriebene
+PHP Application Server [FrankenPHP](https://frankenphp.dev/) bietet
+[home Performance und moderne Features](https://heise.de/-9570404) und
+[unterstützt nun auch das beliebte PHP Framework
+Laravel](https://laravel-news.com/frankenphp-octane-out-of-beta).
+
+11.05.2024 - [Lego](https://github.com/go-acme/lego) ist ein in Go geschriebener
 Client und eine Library für das Anfordern von LetsEncrypt Zertifikaten. Für die
 DNS-basierten Challenges, die man z.B. zum Ausstellen von Wildcard-Zertifikaten
 benötigt, unterstützt Lego eine Vielzahl von DNS-Providern.
@@ -45,16 +51,6 @@ Es ermittelt bei den direkten Abhängigkeiten, wie weit die aktuelle von der in 
 und damit das (offenbar seit Ende Januar bekannte) Sicherheitsproblem
 [CVE-2024-24787](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24787)
 behoben.
-
-30.04.2024 - [hash](https://github.com/hrishiksh/hash) ist ein Go geschriebener
-Passwort-Manager für die Kommandozeile.
-
-26.04.2024 - Docker-Container gelten als eine schlanke und leichtgewichtige Lösung
-für die Kapselung von Workloads unter Linux, aber die bekannten Implementierungen
-wie Docker und Podman sind groß und ihr Quelltext schwer durchschaubar.
-[Gocker](https://github.com/shuveb/containers-the-hard-way) ist eine minimale
-Container-Engine mit dem Ziel, die Konzepte und ihre Implementierung verständlich
-zu machen.
 
 [Alle Nachrichten](News)
 

@@ -2,7 +2,12 @@
 
 ## 2024
 
-* 11.05.2026 - [Lego](https://github.com/go-acme/lego) ist ein in Go geschriebener
+* 18.05.2024 - Auch PHP-Entwickler profitieren von Go: Der in Go geschriebene
+  PHP Application Server [FrankenPHP](https://frankenphp.dev/) bietet
+  [home Performance und moderne Features](https://heise.de/-9570404) und
+  [unterstützt nun auch das beliebte PHP Framework
+  Laravel](https://laravel-news.com/frankenphp-octane-out-of-beta).
+* 11.05.2024 - [Lego](https://github.com/go-acme/lego) ist ein in Go geschriebener
   Client und eine Library für das Anfordern von LetsEncrypt Zertifikaten. Für die
   DNS-basierten Challenges, die man z.B. zum Ausstellen von Wildcard-Zertifikaten
   benötigt, unterstützt Lego eine Vielzahl von DNS-Providern.
