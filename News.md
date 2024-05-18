@@ -4,7 +4,7 @@
 
 * 18.05.2024 - Auch PHP-Entwickler profitieren von Go: Der in Go geschriebene
   PHP Application Server [FrankenPHP](https://frankenphp.dev/) bietet
-  [home Performance und moderne Features](https://heise.de/-9570404) und
+  [hohe Performance und moderne Features](https://heise.de/-9570404) und
   [unterstützt nun auch das beliebte PHP Framework
   Laravel](https://laravel-news.com/frankenphp-octane-out-of-beta).
 * 11.05.2024 - [Lego](https://github.com/go-acme/lego) ist ein in Go geschriebener

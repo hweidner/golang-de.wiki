@@ -27,7 +27,7 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 18.05.2024 - Auch PHP-Entwickler profitieren von Go: Der in Go geschriebene
 PHP Application Server [FrankenPHP](https://frankenphp.dev/) bietet
-[home Performance und moderne Features](https://heise.de/-9570404) und
+[hohe Performance und moderne Features](https://heise.de/-9570404) und
 [unterstützt nun auch das beliebte PHP Framework
 Laravel](https://laravel-news.com/frankenphp-octane-out-of-beta).
 
