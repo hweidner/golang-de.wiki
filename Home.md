@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+20.05.2024 - Mit dem Release von Go 1.20 wurden Anfang 2023 die Profile
+Guided Optimizations (PGO) eingehührt. In einem
+[Blogbeitrag](https://blog.cloudflare.com/reclaiming-cpu-for-free-with-pgo)
+berichtet Cloudflare von den dadurch gewonnenen substanziellen Einsparungen
+an CPU Leistung.
+
 18.05.2024 - Auch PHP-Entwickler profitieren von Go: Der in Go geschriebene
 PHP Application Server [FrankenPHP](https://frankenphp.dev/) bietet
 [hohe Performance und moderne Features](https://heise.de/-9570404) und
