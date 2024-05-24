@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+24.05.2025 - Der Feature Freeze für Go 1.23 hat begonnen, die neue Version soll
+planmäßig im August 2024 veröffentlicht werden.
+Die [Draft Release Notes](https://tip.golang.org/doc/go1.23) geben einen ersten
+Überblick über die Neuerungen. Dazu gehört das neue Package `iter`, das
+Interatoren in Go einführt.
+
 20.05.2024 - Mit dem Release von Go 1.20 wurden Anfang 2023 die Profile
 Guided Optimizations (PGO) eingehührt. In einem
 [Blogbeitrag](https://blog.cloudflare.com/reclaiming-cpu-for-free-with-pgo)
@@ -52,11 +58,6 @@ das den [Alterungszustand](https://libyear.com/) eines Go-Moduls berechnet.
 Es ermittelt bei den direkten Abhängigkeiten, wie weit die aktuelle von der in der 
 `go.mod` referenzierten Version auseinanderliegen, und summiert die Differenzen
 (in Jahren) auf.
-
-02.05.2024 - Am kommenden Dienstag (7. Mai) werden Go 1.22.3 und 1.21.10 veröffentlicht
-und damit das (offenbar seit Ende Januar bekannte) Sicherheitsproblem
-[CVE-2024-24787](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24787)
-behoben.
 
 [Alle Nachrichten](News)
 
