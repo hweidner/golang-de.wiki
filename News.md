@@ -2,7 +2,11 @@
 
 ## 2024
 
-* 24.05.2025 - Der Feature Freeze für Go 1.23 hat begonnen, die neue Version soll
+* 25.05.2024 - Mit Go alte Software recyclen:
+  [cpmulator](https://github.com/skx/cpmulator) ist ein Emulator für das
+  Betriebssystem CP/M auf Basis des Z80 Prozessors, mit dem Anwendungsprogramme
+  und Spiele ausgeführt werden können.
+* 24.05.2024 - Der Feature Freeze für Go 1.23 hat begonnen, die neue Version soll
   planmäßig im August 2024 veröffentlicht werden.
   Die [Draft Release Notes](https://tip.golang.org/doc/go1.23) geben einen ersten
   Überblick über die Neuerungen. Dazu gehört das neue Package

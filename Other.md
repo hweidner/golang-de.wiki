@@ -119,6 +119,10 @@ Clojure
 - [Rewriting an API Gateway Service from Clojure to Golang: AppsFlyer Experience
   Report](https://www.infoq.com/articles/api-gateway-clojure-golang)
 
+# eBPF
+
+- [An Applied Introduction to eBPF with Go](https://edgedelta.com/company/blog/applied-introduction-ebpf-go)
+
 Elixir
 ------
 
@@ -286,6 +290,8 @@ Ruby
 - [Learn a New Language: Ruby or Go? ](https://dev.to/m_nevin/learn-a-new-language-ruby-or-go-3ifh)
 - Video: [Why GitHub's CLI team switched from Ruby to Go](https://www.youtube.com/watch?v=fuYwyQllMpE) -
   `hub` ist das GitHub CLI Tool.
+- [Thruster](https://discuss.rubyonrails.org/t/explaining-thruster-a-new-37signals-gem-that-speeds-up-your-app/85567)
+  ist ein in Go geschriebener Application Server für Ruby on Rails Anwendungen.
 
 Rust
 ----
