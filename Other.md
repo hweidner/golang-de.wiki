@@ -137,7 +137,8 @@ Java
 - [GoJava - Java bindings for Go packages](https://github.com/sridharv/gojava)
 - [Go für Java-Entwickler](https://jaxenter.de/google-go-golang-java-55356)
   erklärt die Gemeinsamkeiten und Unterschiede.
-- [Quarkus Vs Golang APIs in AWS Lambda — A Comparative Study](https://blog.devgenius.io/quarkus-vs-golang-apis-in-aws-lambda-a-comparative-study-f8628503a14d) - Quarkus ein Web Application Framework für Java, das mit hoher Geschwindigkeit und geringen
+- [Quarkus Vs Golang APIs in AWS Lambda — A Comparative Study](https://blog.devgenius.io/quarkus-vs-golang-apis-in-aws-lambda-a-comparative-study-f8628503a14d) -
+  Quarkus ist ein Web Application Framework für Java, das mit hoher Geschwindigkeit und geringen
   Antworzeiten wirbt.
 - [Why You Should Forget About Java and Python and All in
   Go](https://medium.com/@lordmoma/why-you-should-forget-about-java-and-python-and-all-in-go-b2b82d037763)

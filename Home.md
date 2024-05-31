@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+31.05.2024 - Am kommenden Dienstag wird es wieder ein Security Update für Go
+geben: Go 1.22.4 und 1.21.11 fixen die Sicherheitslücke
+[CVE-2024-24790](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24790,
+deren Details wie immer bis zur Veröffentlichung zurückgehalten werden.
+
 25.05.2024 - Mit Go alte Software recyclen:
 [cpmulator](https://github.com/skx/cpmulator) ist ein Emulator für das
 Betriebssystem CP/M auf Basis des Z80 Prozessors, mit dem Anwendungsprogramme
@@ -47,22 +52,6 @@ PHP Application Server [FrankenPHP](https://frankenphp.dev/) bietet
 [hohe Performance und moderne Features](https://heise.de/-9570404) und
 [unterstützt nun auch das beliebte PHP Framework
 Laravel](https://laravel-news.com/frankenphp-octane-out-of-beta).
-
-11.05.2024 - [Lego](https://github.com/go-acme/lego) ist ein in Go geschriebener
-Client und eine Library für das Anfordern von LetsEncrypt Zertifikaten. Für die
-DNS-basierten Challenges, die man z.B. zum Ausstellen von Wildcard-Zertifikaten
-benötigt, unterstützt Lego eine Vielzahl von DNS-Providern.
-
-11.05.2024 - Die Diskussionen um Rust als Alternative zu Go hält seit
-Jahren an. Mit [Borgo](https://github.com/borgo-lang/borgo) gibt es nun eine
-neue Sprache, die die Einfachheit von Go mit den syntaktischen Möglichkeiten
-von Rust kombinieren soll. Der Compiler ist ein Transpiler nach Go.
-
-09.05.2024 - [go-libyear](https://github.com/nieomylnieja/go-libyear) ist ein Tool,
-das den [Alterungszustand](https://libyear.com/) eines Go-Moduls berechnet.
-Es ermittelt bei den direkten Abhängigkeiten, wie weit die aktuelle von der in der 
-`go.mod` referenzierten Version auseinanderliegen, und summiert die Differenzen
-(in Jahren) auf.
 
 [Alle Nachrichten](News)
 
