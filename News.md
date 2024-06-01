@@ -4,7 +4,7 @@
 
 * 31.05.2024 - Am kommenden Dienstag wird es wieder ein Security Update für Go
   geben: Go 1.22.4 und 1.21.11 fixen die Sicherheitslücke
-  [CVE-2024-24790](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24790,
+  [CVE-2024-24790](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24790),
   deren Details wie immer bis zur Veröffentlichung zurückgehalten werden.
 * 25.05.2024 - Mit Go alte Software recyclen:
   [cpmulator](https://github.com/skx/cpmulator) ist ein Emulator für das
