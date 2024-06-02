@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+02.06.2024 - Das in Go geschriebene Open Source Tool
+[Radius](https://github.com/radius-project/radius) ermöglicht es, im Team
+entwickelte Cloud-native Anwendungen auf einfache Weise in die Public Cloud
+zu bringen. Es wurde nun in den _Sandbox_ Status der [CNCF](https://www.cncf.io/)
+aufgenommen.
+
 31.05.2024 - Am kommenden Dienstag wird es wieder ein Security Update für Go
 geben: Go 1.22.4 und 1.21.11 fixen die Sicherheitslücke
 [CVE-2024-24790](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24790),
