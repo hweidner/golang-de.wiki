@@ -2,6 +2,10 @@
 
 ## 2024
 
+* 09.06.2024 - [dblab](https://github.com/danvergara/dblab) ist ein TUI (text user
+  interface) Tool zur Naviagion in MySQL, PostgreSQL und SQLite Datenbanken. Die
+  Bedienung erfolgt über Keyboard Shortcuts, einige Funktionen sind auch mit der
+  Maus bedienbar.
 * 02.06.2024 - Das in Go geschriebene Open Source Tool
   [Radius](https://github.com/radius-project/radius) ermöglicht es, im Team
   entwickelte Cloud-native Anwendungen auf einfache Weise in die Public Cloud

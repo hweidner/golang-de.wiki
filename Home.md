@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+09.06.2024 - [dblab](https://github.com/danvergara/dblab) ist ein TUI (text user
+interface) Tool zur Naviagion in MySQL, PostgreSQL und SQLite Datenbanken. Die
+Bedienung erfolgt über Keyboard Shortcuts, einige Funktionen sind auch mit der
+Maus bedienbar.
+
 02.06.2024 - Das in Go geschriebene Open Source Tool
 [Radius](https://github.com/radius-project/radius) ermöglicht es, im Team
 entwickelte Cloud-native Anwendungen auf einfache Weise in die Public Cloud
@@ -52,12 +57,6 @@ Guided Optimizations (PGO) eingehührt. In einem
 [Blogbeitrag](https://blog.cloudflare.com/reclaiming-cpu-for-free-with-pgo)
 berichtet Cloudflare von den dadurch gewonnenen substanziellen Einsparungen
 an CPU Leistung.
-
-18.05.2024 - Auch PHP-Entwickler profitieren von Go: Der in Go geschriebene
-PHP Application Server [FrankenPHP](https://frankenphp.dev/) bietet
-[hohe Performance und moderne Features](https://heise.de/-9570404) und
-[unterstützt nun auch das beliebte PHP Framework
-Laravel](https://laravel-news.com/frankenphp-octane-out-of-beta).
 
 [Alle Nachrichten](News)
 
