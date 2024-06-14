@@ -2,6 +2,11 @@
 
 ## 2024
 
+* 14.06.2024 - Das GitHub Repository
+  [go-hackers-delight](https://github.com/nikolaydubina/go-hackers-delight)
+  enthält die Algorithmen aus dem Buch
+  [Hackers Delight](https://www.oreilly.com/library/view/hackers-delight-second/9780133084993/),
+  einer Sammlung hochoptimierter Algorithmen für Berechnungen auf Bit-Ebene.
 * 09.06.2024 - [dblab](https://github.com/danvergara/dblab) ist ein TUI (text user
   interface) Tool zur Naviagion in MySQL, PostgreSQL und SQLite Datenbanken. Die
   Bedienung erfolgt über Keyboard Shortcuts, einige Funktionen sind auch mit der

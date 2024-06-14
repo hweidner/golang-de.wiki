@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+14.06.2024 - Das GitHub Repository
+[go-hackers-delight](https://github.com/nikolaydubina/go-hackers-delight)
+enthält die Algorithmen aus dem Buch
+[Hackers Delight](https://www.oreilly.com/library/view/hackers-delight-second/9780133084993/),
+einer Sammlung hochoptimierter Algorithmen für Berechnungen auf Bit-Ebene.
+
 09.06.2024 - [dblab](https://github.com/danvergara/dblab) ist ein TUI (text user
 interface) Tool zur Naviagion in MySQL, PostgreSQL und SQLite Datenbanken. Die
 Bedienung erfolgt über Keyboard Shortcuts, einige Funktionen sind auch mit der
@@ -51,12 +57,6 @@ planmäßig im August 2024 veröffentlicht werden.
 Die [Draft Release Notes](https://tip.golang.org/doc/go1.23) geben einen ersten
 Überblick über die Neuerungen. Dazu gehört das neue Package
 [`iter`](https://pkg.go.dev/iter@master), das Interatoren in Go einführt.
-
-20.05.2024 - Mit dem Release von Go 1.20 wurden Anfang 2023 die Profile
-Guided Optimizations (PGO) eingehührt. In einem
-[Blogbeitrag](https://blog.cloudflare.com/reclaiming-cpu-for-free-with-pgo)
-berichtet Cloudflare von den dadurch gewonnenen substanziellen Einsparungen
-an CPU Leistung.
 
 [Alle Nachrichten](News)
 
