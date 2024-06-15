@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+15.06.2024 - [k0smotron](https://k0smotron.io/), ein Verwaltungstool
+für [k0s](https://k0sproject.io/) Kubernetes-Cluster, wurde in der Version 1.0
+freigegeben. k0smotron ist in Go geschrieben und steht unter der Apache License.
+
 14.06.2024 - Das GitHub Repository
 [go-hackers-delight](https://github.com/nikolaydubina/go-hackers-delight)
 enthält die Algorithmen aus dem Buch
@@ -51,12 +55,6 @@ deren Details wie immer bis zur Veröffentlichung zurückgehalten werden.
 [cpmulator](https://github.com/skx/cpmulator) ist ein Emulator für das
 Betriebssystem CP/M auf Basis des Z80 Prozessors, mit dem Anwendungsprogramme
 und Spiele ausgeführt werden können.
-
-24.05.2024 - Der Feature Freeze für Go 1.23 hat begonnen, die neue Version soll
-planmäßig im August 2024 veröffentlicht werden.
-Die [Draft Release Notes](https://tip.golang.org/doc/go1.23) geben einen ersten
-Überblick über die Neuerungen. Dazu gehört das neue Package
-[`iter`](https://pkg.go.dev/iter@master), das Interatoren in Go einführt.
 
 [Alle Nachrichten](News)
 

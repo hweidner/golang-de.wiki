@@ -2,6 +2,9 @@
 
 ## 2024
 
+* 15.06.2024 - [k0smotron](https://k0smotron.io/), ein Verwaltungstool
+  für [k0s](https://k0sproject.io/) Kubernetes-Cluster, wurde in der Version 1.0
+  freigegeben. k0smotron ist in Go geschrieben und steht unter der Apache License.
 * 14.06.2024 - Das GitHub Repository
   [go-hackers-delight](https://github.com/nikolaydubina/go-hackers-delight)
   enthält die Algorithmen aus dem Buch
