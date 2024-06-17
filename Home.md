@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+17.06.2024 - [gol](https://github.com/kevincobain2000/gol) ist ein CLI Tool zur
+Echtzeiit-Darstellung von Logfiles im Webbrowser. Es kommt ohne Infrastrukturdienste
+wie Elasticsearch aus.
+
 15.06.2024 - [k0smotron](https://k0smotron.io/), ein Verwaltungstool
 für [k0s](https://k0sproject.io/) Kubernetes-Cluster, wurde in der Version 1.0
 freigegeben. k0smotron ist in Go geschrieben und steht unter der Apache License.
@@ -50,11 +54,6 @@ aufgenommen.
 geben: Go 1.22.4 und 1.21.11 fixen die Sicherheitslücke
 [CVE-2024-24790](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24790),
 deren Details wie immer bis zur Veröffentlichung zurückgehalten werden.
-
-25.05.2024 - Mit Go alte Software recyclen:
-[cpmulator](https://github.com/skx/cpmulator) ist ein Emulator für das
-Betriebssystem CP/M auf Basis des Z80 Prozessors, mit dem Anwendungsprogramme
-und Spiele ausgeführt werden können.
 
 [Alle Nachrichten](News)
 

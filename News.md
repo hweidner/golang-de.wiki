@@ -2,6 +2,9 @@
 
 ## 2024
 
+* 17.06.2024 - [gol](https://github.com/kevincobain2000/gol) ist ein CLI Tool zur
+  Echtzeiit-Darstellung von Logfiles im Webbrowser. Es kommt ohne Infrastrukturdienste
+  wie Elasticsearch aus.
 * 15.06.2024 - [k0smotron](https://k0smotron.io/), ein Verwaltungstool
   für [k0s](https://k0sproject.io/) Kubernetes-Cluster, wurde in der Version 1.0
   freigegeben. k0smotron ist in Go geschrieben und steht unter der Apache License.
