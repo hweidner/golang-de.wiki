@@ -2,6 +2,9 @@
 
 ## 2024
 
+* 26.06.2024 - Letze Woche wurde ein erster Release Candidate von Go 1.23 freigegeben.
+  Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.23) informieren
+  über die Neuerungen.
 * 17.06.2024 - [gol](https://github.com/kevincobain2000/gol) ist ein CLI Tool zur
   Echtzeiit-Darstellung von Logfiles im Webbrowser. Es kommt ohne Infrastrukturdienste
   wie Elasticsearch aus.

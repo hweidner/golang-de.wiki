@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+26.06.2024 - Letze Woche wurde ein erster Release Candidate von Go 1.23 freigegeben.
+Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.23) informieren
+über die Neuerungen.
+
 17.06.2024 - [gol](https://github.com/kevincobain2000/gol) ist ein CLI Tool zur
 Echtzeiit-Darstellung von Logfiles im Webbrowser. Es kommt ohne Infrastrukturdienste
 wie Elasticsearch aus.
@@ -49,11 +53,6 @@ Maus bedienbar.
 entwickelte Cloud-native Anwendungen auf einfache Weise in die Public Cloud
 zu bringen. Es wurde nun in den _Sandbox_ Status der [CNCF](https://www.cncf.io/)
 aufgenommen.
-
-31.05.2024 - Am kommenden Dienstag wird es wieder ein Security Update für Go
-geben: Go 1.22.4 und 1.21.11 fixen die Sicherheitslücke
-[CVE-2024-24790](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24790),
-deren Details wie immer bis zur Veröffentlichung zurückgehalten werden.
 
 [Alle Nachrichten](News)
 
