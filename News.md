@@ -2,6 +2,10 @@
 
 ## 2024
 
+* 27.06.2024 - Nächsten Dienstag (2. Juli) sollen Go 1.22.5 und 1.21.12 veröffentlicht
+  werden. Darin soll die (wie immer vorher nicht näher benannte) Sicherheitslücke
+  [CVE-2024-24791](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24791)
+  geschlossen werden.
 * 26.06.2024 - Letze Woche wurde ein erster Release Candidate von Go 1.23 freigegeben.
   Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.23) informieren
   über die Neuerungen.

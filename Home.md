@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+27.06.2024 - Nächsten Dienstag (2. Juli) sollen Go 1.22.5 und 1.21.12 veröffentlicht
+werden. Darin soll die (wie immer vorher nicht näher benannte) Sicherheitslücke
+[CVE-2024-24791](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24791)
+geschlossen werden.
+
 26.06.2024 - Letze Woche wurde ein erster Release Candidate von Go 1.23 freigegeben.
 Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.23) informieren
 über die Neuerungen.
@@ -47,12 +52,6 @@ einer Sammlung hochoptimierter Algorithmen für Berechnungen auf Bit-Ebene.
 interface) Tool zur Naviagion in MySQL, PostgreSQL und SQLite Datenbanken. Die
 Bedienung erfolgt über Keyboard Shortcuts, einige Funktionen sind auch mit der
 Maus bedienbar.
-
-02.06.2024 - Das in Go geschriebene Open Source Tool
-[Radius](https://github.com/radius-project/radius) ermöglicht es, im Team
-entwickelte Cloud-native Anwendungen auf einfache Weise in die Public Cloud
-zu bringen. Es wurde nun in den _Sandbox_ Status der [CNCF](https://www.cncf.io/)
-aufgenommen.
 
 [Alle Nachrichten](News)
 
