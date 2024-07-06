@@ -73,6 +73,10 @@ Implementierungen von Go.
   ihn in den Standard-Lieferumfang von LLVM zu integrieren.
 - [gollvm](https://go.googlesource.com/gollvm/) ist ein weiterer Go Compiler auf Basis
   von LLVM. Das Projekt ist relativ jung und wird von Google vorangetrieben.
+- [Mugo](https://github.com/benhoyt/mugo) ist ein experimenteller Compiler für einen
+  Subset von Go. Er erzeugt ausschließlich X86-64 Assembler für Linux und unterstützt
+  einen gerade so großen Anteil von Go, dass er sich selber übersetzen kann
+  ([Artikel dazu](https://benhoyt.com/writings/mugo/)).
 
 ## Interpreter
 
@@ -113,4 +117,6 @@ Implementierungen von Go.
 - [Borgo](https://github.com/borgo-lang/borgo) ist ein Compiler für eine
   Programmiersprache, die die Einfachheit von Go mit der Ausdrucksstärke von
   Rust kombinieren soll. Der Compiler ist ein Transpiler nach Go.
+- [GoAWK](https://benhoyt.com/writings/goawk/) ist ein POSIX-kompatibler
+  AWK-Interpreter, geschrieben in Go.
 
