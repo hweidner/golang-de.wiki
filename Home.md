@@ -25,6 +25,16 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+09.07.2024 - In den letzten Jahren gab es mehrere Softwareprojekte, die von einer
+Open Source Lizenz auf eine proprietäre "source available" Lizenz geschwenkt sind;
+zu den prominentesten Beispielen gehören die [Produkte von Hashicorp](https://heise.de/-9243497).
+Anfang Juni ist auch das Microservice-Framework [go-micro](https://github.com/micro/go-micro)
+zur Business Source License (BSL)
+[gewechselt](https://github.com/micro/go-micro/pull/2712/commits/4342302d1c6a6f37990929239906fb3410749006).
+Doch dieser Schritt wurde nach einem Monat
+[rückgängig gemacht](https://github.com/micro/go-micro/commit/b56cfaf818e28b634918a37d80f1b3f5c26a3b92),
+das Framework steht wieder unter der Apache License 2.0.
+
 27.06.2024 - Nächsten Dienstag (2. Juli) sollen Go 1.22.5 und 1.21.12 veröffentlicht
 werden. Darin soll die (wie immer vorher nicht näher benannte) Sicherheitslücke
 [CVE-2024-24791](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24791)
@@ -47,11 +57,6 @@ freigegeben. k0smotron ist in Go geschrieben und steht unter der Apache License.
 enthält die Algorithmen aus dem Buch
 [Hackers Delight](https://www.oreilly.com/library/view/hackers-delight-second/9780133084993/),
 einer Sammlung hochoptimierter Algorithmen für Berechnungen auf Bit-Ebene.
-
-09.06.2024 - [dblab](https://github.com/danvergara/dblab) ist ein TUI (text user
-interface) Tool zur Naviagion in MySQL, PostgreSQL und SQLite Datenbanken. Die
-Bedienung erfolgt über Keyboard Shortcuts, einige Funktionen sind auch mit der
-Maus bedienbar.
 
 [Alle Nachrichten](News)
 
