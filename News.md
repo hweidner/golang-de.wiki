@@ -2,6 +2,8 @@
 
 ## 2024
 
+* 14.07.2024 - [tau](https://github.com/taubyte/tau) ist eine interessantes neues
+  PaaS System zum Deployment selbst entwickelter Software.
 * 09.07.2024 - In den letzten Jahren gab es mehrere Softwareprojekte, die von einer
   Open Source Lizenz auf eine proprietäre "source available" Lizenz geschwenkt sind;
   zu den prominentesten Beispielen gehören die [Produkte von Hashicorp](https://heise.de/-9243497).
@@ -19,7 +21,7 @@
   Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.23) informieren
   über die Neuerungen.
 * 17.06.2024 - [gol](https://github.com/kevincobain2000/gol) ist ein CLI Tool zur
-  Echtzeiit-Darstellung von Logfiles im Webbrowser. Es kommt ohne Infrastrukturdienste
+  Echtzeit-Darstellung von Logfiles im Webbrowser. Es kommt ohne Infrastrukturdienste
   wie Elasticsearch aus.
 * 15.06.2024 - [k0smotron](https://k0smotron.io/), ein Verwaltungstool
   für [k0s](https://k0sproject.io/) Kubernetes-Cluster, wurde in der Version 1.0

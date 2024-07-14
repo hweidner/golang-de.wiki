@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+14.07.2024 - [tau](https://github.com/taubyte/tau) ist eine interessantes neues
+PaaS System zum Deployment selbst entwickelter Software.
+
 09.07.2024 - In den letzten Jahren gab es mehrere Softwareprojekte, die von einer
 Open Source Lizenz auf eine proprietäre "source available" Lizenz geschwenkt sind;
 zu den prominentesten Beispielen gehören die [Produkte von Hashicorp](https://heise.de/-9243497).
@@ -45,18 +48,12 @@ Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.23) informieren
 über die Neuerungen.
 
 17.06.2024 - [gol](https://github.com/kevincobain2000/gol) ist ein CLI Tool zur
-Echtzeiit-Darstellung von Logfiles im Webbrowser. Es kommt ohne Infrastrukturdienste
+Echtzeit-Darstellung von Logfiles im Webbrowser. Es kommt ohne Infrastrukturdienste
 wie Elasticsearch aus.
 
 15.06.2024 - [k0smotron](https://k0smotron.io/), ein Verwaltungstool
 für [k0s](https://k0sproject.io/) Kubernetes-Cluster, wurde in der Version 1.0
 freigegeben. k0smotron ist in Go geschrieben und steht unter der Apache License.
-
-14.06.2024 - Das GitHub Repository
-[go-hackers-delight](https://github.com/nikolaydubina/go-hackers-delight)
-enthält die Algorithmen aus dem Buch
-[Hackers Delight](https://www.oreilly.com/library/view/hackers-delight-second/9780133084993/),
-einer Sammlung hochoptimierter Algorithmen für Berechnungen auf Bit-Ebene.
 
 [Alle Nachrichten](News)
 
