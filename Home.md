@@ -24,8 +24,9 @@ Informationquellen. Wenn ihr Vorschläge oder Informationen habt, die hier publi
 sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://t.me/hweidner).
 
 ## News
+
 29.07.2024 - Auf der diesjährigen Open Source Konferenz [FrOSCon](https://froscon.org/),
-die am 17./18. ugust in St. ugustin bei Bonn stattfindet, gibt es mit
+die am 17./18.8.2024 in St. Augustin bei Bonn stattfindet, gibt es mit
 [Hugo](https://programm.froscon.org/2024/events/3108.html),
 [Strategies for Efficient Log Management in Large-Scale Kubernetes Clusters](https://programm.froscon.org/2024/events/3069.html),
 ["Day 2 Ops" Linux for Kubernetes and Container Workloads](https://programm.froscon.org/2024/events/3103.html),
