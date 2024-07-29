@@ -24,6 +24,15 @@ Informationquellen. Wenn ihr Vorschläge oder Informationen habt, die hier publi
 sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://t.me/hweidner).
 
 ## News
+29.07.2024 - Auf der diesjährigen Open Source Konferenz [FrOSCon](https://froscon.org/),
+die am 17./18. ugust in St. ugustin bei Bonn stattfindet, gibt es mit
+[Hugo](https://programm.froscon.org/2024/events/3108.html),
+[Strategies for Efficient Log Management in Large-Scale Kubernetes Clusters](https://programm.froscon.org/2024/events/3069.html),
+["Day 2 Ops" Linux for Kubernetes and Container Workloads](https://programm.froscon.org/2024/events/3103.html),
+[Erfolgreiche Phishing Awareness Projekte mit Gophish](https://programm.froscon.org/2024/events/3050.html),
+[A Comparative Analysis of Embedded Container Runtimes](https://programm.froscon.org/2024/events/3028.html) und
+[Flatcar Linux: what's new in this Container OS?](https://programm.froscon.org/2024/events/3038.html)
+mehrere Vorträge zu in Go geschriebener Software.
 
 14.07.2024 - [tau](https://github.com/taubyte/tau) ist eine interessantes neues
 PaaS System zum Deployment selbst entwickelter Software.
@@ -46,14 +55,6 @@ geschlossen werden.
 26.06.2024 - Letze Woche wurde ein erster Release Candidate von Go 1.23 freigegeben.
 Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.23) informieren
 über die Neuerungen.
-
-17.06.2024 - [gol](https://github.com/kevincobain2000/gol) ist ein CLI Tool zur
-Echtzeit-Darstellung von Logfiles im Webbrowser. Es kommt ohne Infrastrukturdienste
-wie Elasticsearch aus.
-
-15.06.2024 - [k0smotron](https://k0smotron.io/), ein Verwaltungstool
-für [k0s](https://k0sproject.io/) Kubernetes-Cluster, wurde in der Version 1.0
-freigegeben. k0smotron ist in Go geschrieben und steht unter der Apache License.
 
 [Alle Nachrichten](News)
 

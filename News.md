@@ -2,6 +2,15 @@
 
 ## 2024
 
+* 29.07.2024 - Auf der diesjährigen Open Source Konferenz [FrOSCon](https://froscon.org/),
+  die am 17./18. ugust in St. ugustin bei Bonn stattfindet, gibt es mit
+  [Hugo](https://programm.froscon.org/2024/events/3108.html),
+  [Strategies for Efficient Log Management in Large-Scale Kubernetes Clusters](https://programm.froscon.org/2024/events/3069.html),
+  ["Day 2 Ops" Linux for Kubernetes and Container Workloads](https://programm.froscon.org/2024/events/3103.html),
+  [Erfolgreiche Phishing Awareness Projekte mit Gophish](https://programm.froscon.org/2024/events/3050.html),
+  [A Comparative Analysis of Embedded Container Runtimes](https://programm.froscon.org/2024/events/3028.html) und
+  [Flatcar Linux: what's new in this Container OS?](https://programm.froscon.org/2024/events/3038.html)
+  mehrere Vorträge zu in Go geschriebener Software.
 * 14.07.2024 - [tau](https://github.com/taubyte/tau) ist eine interessantes neues
   PaaS System zum Deployment selbst entwickelter Software.
 * 09.07.2024 - In den letzten Jahren gab es mehrere Softwareprojekte, die von einer
