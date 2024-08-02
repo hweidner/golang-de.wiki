@@ -2,6 +2,15 @@
 
 ## 2024
 
+* 02.08.2024 - In einer
+  [E-Mail an die Liste golang-dev](https://groups.google.com/g/golang-dev/c/0OqBkS2RzWw)
+  hat Russ Cox nach 12 Jahren seinen Abschied als Leiter des Go-Projektes und des
+  Go-Teams bei Google bekannt gegeben. Seine Aufgaben übernimmt Austin Clemens,
+  bisher Leiter des Go Core Teams, in dem die Kernbestandteile Compiler, Runtime,
+  Toolchain und Standard Library entwickelt werden, für die der sechsmonatige
+  Releasezyklus gilt. Neuer Leiter des Core Teams wird Cherry Mui.
+  Russ Cox wird sich vemehrt in das Projekt [Oscar](https://go.dev/s/oscar) einbringen,
+  ein KI-gestütztes Assistenzsystem für die Open Source Entwicklung.
 * 29.07.2024 - Auf der diesjährigen Open Source Konferenz [FrOSCon](https://froscon.org/),
   die am 17./18.8.2024 in St. Augustin bei Bonn stattfindet, gibt es mit
   [Hugo](https://programm.froscon.org/2024/events/3108.html),

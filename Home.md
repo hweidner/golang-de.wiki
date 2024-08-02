@@ -25,6 +25,16 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+02.08.2024 - In einer
+[E-Mail an die Liste golang-dev](https://groups.google.com/g/golang-dev/c/0OqBkS2RzWw)
+hat Russ Cox nach 12 Jahren seinen Abschied als Leiter des Go-Projektes und des
+Go-Teams bei Google bekannt gegeben. Seine Aufgaben übernimmt Austin Clemens,
+bisher Leiter des Go Core Teams, in dem die Kernbestandteile Compiler, Runtime,
+Toolchain und Standard Library entwickelt werden, für die der sechsmonatige
+Releasezyklus gilt. Neuer Leiter des Core Teams wird Cherry Mui.
+Russ Cox wird sich vemehrt in das Projekt [Oscar](https://go.dev/s/oscar) einbringen,
+ein KI-gestütztes Assistenzsystem für die Open Source Entwicklung.
+
 29.07.2024 - Auf der diesjährigen Open Source Konferenz [FrOSCon](https://froscon.org/),
 die am 17./18.8.2024 in St. Augustin bei Bonn stattfindet, gibt es mit
 [Hugo](https://programm.froscon.org/2024/events/3108.html),
@@ -47,15 +57,6 @@ zur Business Source License (BSL)
 Doch dieser Schritt wurde nach einem Monat
 [rückgängig gemacht](https://github.com/micro/go-micro/commit/b56cfaf818e28b634918a37d80f1b3f5c26a3b92),
 das Framework steht wieder unter der Apache License 2.0.
-
-27.06.2024 - Nächsten Dienstag (2. Juli) sollen Go 1.22.5 und 1.21.12 veröffentlicht
-werden. Darin soll die (wie immer vorher nicht näher benannte) Sicherheitslücke
-[CVE-2024-24791](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-24791)
-geschlossen werden.
-
-26.06.2024 - Letze Woche wurde ein erster Release Candidate von Go 1.23 freigegeben.
-Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.23) informieren
-über die Neuerungen.
 
 [Alle Nachrichten](News)
 
