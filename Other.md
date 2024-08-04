@@ -131,7 +131,6 @@ englisch).
   Antworzeiten wirbt.
 - [Why You Should Forget About Java and Python and All in
   Go](https://medium.com/@lordmoma/why-you-should-forget-about-java-and-python-and-all-in-go-b2b82d037763)
-- Video: [Why I Switched from Python to Go Lang for AI Deployment](https://www.youtube.com/watch?v=WEVO_KJtZys)
 
 ## Javascript / Node
 
@@ -258,6 +257,7 @@ englisch).
 - [Golang vs Python: Complete Comparison with their Top Frameworks](https://www.brsoftech.com/blog/golang-vs-python-with-frameworks/)
 - [Faster Python with Go shared objects (the easy way)](https://blog.kchung.co/faster-python-with-go-shared-objects/)
 - [Writing a Simple CLI Program: Python vs Go](https://dev.to/jidicula/writing-a-simple-cli-program-python-vs-go-59kf)
+- Video: [Why I Switched from Python to Go Lang for AI Deployment](https://www.youtube.com/watch?v=WEVO_KJtZys)
 
 ## Ruby
 
