@@ -1,12 +1,10 @@
-Go und andere Sprachen
-======================
+# Go und andere Sprachen
 
 Artikel über Vergleiche zwischen Go und anderen Sprachen,
 Interoperabilität mit anderen Sprachen und Migration (größtenteils
 englisch).
 
-Allgemeines
------------
+## Allgemeines
 
 - [Benchmark Game](https://benchmarksgame-team.pages.debian.net/benchmarksgame/)
   vergleicht Codegröße, Speicherverbrauch und Geschwindigkeit diverser
@@ -42,29 +40,25 @@ Allgemeines
 - [Battle of the Serverless — Part 1.5: Rust vs Go vs Kotlin vs F# vs C# vs Python vs TypeScript/Node.js](https://shouldroforion.medium.com/battle-of-the-serverless-part-1-5-608a73c5f9fa)
   erweitert den o.g. Vergleich um die Skriptsprachen Python und Typescript.
 
-Algol
------
+## Algol
 
 - [On Go](http://cowlark.com/2009-11-15-go/) beschreibt Go in Form
   eines Vergleichs mit einer Sprache names “Brand X”; gemeint ist
   ALGOL-68.
 
-Assembler
----------
+## Assembler
 
 - [A Quick Guide to Go’s Assembler](http://tip.golang.org/doc/asm)
   behandelt die Einbindung von Assemblercode in Go.
 - [A Foray Into Go Assembly Programming](https://blog.sgmansfield.com/2017/04/a-foray-into-go-assembly-programming/)
   über Assembler in Go-Programmen
 
-AWK
----
+## AWK
 
 - [GoAWK](https://github.com/benhoyt/goawk) ist ein in Go geschriebener
   AWK Interpreter
 
-C
----
+## C
 
 - [How to include C code in your Go
   package](http://dave.cheney.net/2013/09/07/how-to-include-c-code-in-your-go-package)
@@ -75,8 +69,7 @@ C
 - [C, Go - a side by side reference sheet](http://hyperpolyglot.org/c) stellt die Syntax von
   C und Go tabellarisch nebeneinander dar.
 
-C++
----
+## C++
 
 - [Rewriting a Large Production System in
   Go](http://matt-welsh.blogspot.de/2013/08/rewriting-large-production-system-in-go.html)
@@ -103,8 +96,7 @@ C++
 - [Migrating Passenger from C++ to Go?](https://blog.phusion.nl/2018/09/18/migrating-passenger-from-cxx-to-go/)
   über die potenzielle Migration des bekannten Ruby Application Servers.
 
-C#
----
+## C#
 
 - [Go vs. C#](https://medium.com/@alexyakunin/go-vs-c-part-1-goroutines-vs-async-await-ac909c651c11)
   ist eine mehrteilige Artikelserie. In Teil 1 geht um Nebenläufigkeit, in
@@ -112,24 +104,21 @@ C#
 - [Lessons Learned after 1 year of programming in Go as a C#
   developer](https://pajak.home.blog/2020/02/28/lessons-learned-after-1-year-of-programming-in-go-as-a-c-developer/)
 
-Clojure
--------
+## Clojure
 
 - [Processing data with Clojure and Go](https://cjohansen.no/processing-data-with-clojure-and-golang/)
 - [Rewriting an API Gateway Service from Clojure to Golang: AppsFlyer Experience
   Report](https://www.infoq.com/articles/api-gateway-clojure-golang)
 
-# eBPF
+## eBPF
 
 - [An Applied Introduction to eBPF with Go](https://edgedelta.com/company/blog/applied-introduction-ebpf-go)
 
-Elixir
-------
+## Elixir
 
 -  [Comparing Elixir and Go](https://blog.codeship.com/comparing-elixir-go/)
 
-Java
-----
+## Java
 
 - [Go vs Java: Decoding Billions of Integers Per Second](http://zhen.org/blog/go-vs-java-decoding-billions-of-integers-per-second/)
   ist ein älterer Artikel aus der Zeit von Go 1.1. Die Zahlen sind nicht mehr gültig, die Methoden der Optimierung aber schon.
@@ -144,8 +133,7 @@ Java
   Go](https://medium.com/@lordmoma/why-you-should-forget-about-java-and-python-and-all-in-go-b2b82d037763)
 - Video: [Why I Switched from Python to Go Lang for AI Deployment](https://www.youtube.com/watch?v=WEVO_KJtZys)
 
-Javascript / Node
------------------
+## Javascript / Node
 
 - [From Node.js To Go, Why One Startup Made The
   Switch](http://thenewstack.io/from-node-js-to-go-why-one-startup-made-the-switch/)
@@ -171,28 +159,24 @@ Javascript / Node
 - [Moving From NodeJs To Go – Doing More, Faster For
   Less](https://similarweb.engineering/moving-from-nodejs-to-go-doing-more-faster-for-less/)
 
-Kotlin
-------
+## Kotlin
 
 - [Programmiersprachen für Cloud-native Anwendungen:
   Golang und Kotlin im Vergleich](https://www.dev-insider.de/golang-und-kotlin-im-vergleich-a-929695/)
   (anderer Link mit selbem Text:
   [Golang und Kotlin im Vergleich](https://www.embedded-software-engineering.de/golang-und-kotlin-im-vergleich-a-934642/))
 
-Lisp
-----
+## Lisp
 
 - [A LISP Toolkit for Go applications](https://github.com/spy16/slurp)
 
-Lua
----
+## Lua
 
 - [Implementing Lua Coroutines in
   Go](http://0value.com/implementing-lua-coroutines-in-Go)
 - [go-lua](https://github.com/Shopify/go-lua) ist ein LUA Interpreter in Go.
 
-Perl
-----
+## Perl
 
 - [DNS Servers in
   Go](http://news.ntppool.org/2012/10/new-dns-server.html) über die
@@ -204,8 +188,7 @@ Perl
 - [Calling Go Code from Perl](http://perladvent.org/2019/2019-12-04.html)
   aus dem Perl-Adventskalender 2019.
 
-PHP
----
+## PHP
 
 - [Moving from PHP to Go](https://dannyvankooten.com/laravel-to-golang/)
 - [PHP-devs anonymous](https://eliasvo.wordpress.com/2017/11/27/php-devs-anonymous/)
@@ -215,16 +198,14 @@ PHP
   Server für PHP, basierend auf [Caddy](https://caddyserver.com/).
   ([Artikel auf Heise](https://heise.de/-9570404))
 
-Prolog
-------
+## Prolog
 
 - Paket [golog](https://github.com/mndrix/golog), eine Prolog
   Engine in Go
 - Paket [ut](https://github.com/kuba--/ut) - ein Unifikationsalgorithmus,
   wie er in der logischen Programmierung verwendet wird, in Go.
 
-Python
-------
+## Python
 
 - [From Python to Go: migrating our entire API](https://www.repustate.com/blog/migrating-entire-api-go-python/)
   beschreibt die Motivation und Erfahrungen aus einer Migration einer
@@ -278,8 +259,7 @@ Python
 - [Faster Python with Go shared objects (the easy way)](https://blog.kchung.co/faster-python-with-go-shared-objects/)
 - [Writing a Simple CLI Program: Python vs Go](https://dev.to/jidicula/writing-a-simple-cli-program-python-vs-go-59kf)
 
-Ruby
-----
+## Ruby
 
 - [How we went from 30 servers to
   2](http://blog.iron.io/2013/03/how-we-went-from-30-servers-to-2-go.html)
@@ -294,8 +274,7 @@ Ruby
 - [Thruster](https://discuss.rubyonrails.org/t/explaining-thruster-a-new-37signals-gem-that-speeds-up-your-app/85567)
   ist ein in Go geschriebener Application Server für Ruby on Rails Anwendungen.
 
-Rust
-----
+## Rust
 
 - [Go and Rust - objects without class](https://lwn.net/Articles/548560/).
 - [Evaluation of performance and productivity metrics of potential
@@ -322,20 +301,16 @@ Rust
 - [Go vs. Rust - Different horses for different courses](https://blog.digitalnephology.com/2021/11/22/go-vs-rust-different-horses-for-different-courses/)
 - [Rust Versus Go - Which Is My Preferred Language?](https://medium.com/pragmatic-programmers/rust-versus-go-ac4a30cb7033)
 
-Scala
------
+## Scala
 
 - [Scala vs. Go](https://www.quora.com/Scala-vs-Go-Could-people-help-compare-contrast-these-on-relative-merits-demerits)
 
-Swagger UI
-----------
+## Swagger UI
 
 - [Implementing Swagger in Go Projects](https://medium.com/julotech/implementing-swagger-in-go-projects-8579a5fb955)
   über die Einbindung mit den Tools [go-swagger](https://github.com/go-swagger/go-swagger) und
   [swag](https://github.com/swaggo/swag).
 
-Swift
------
+## Swift
 
 - [Go vs. Swift - The Languages of The Modern Tech Giants](http://jakerockland.com/go-vs-swift.pdf)
-
