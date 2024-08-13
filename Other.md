@@ -6,39 +6,47 @@ englisch).
 
 ## Allgemeines
 
-- [Benchmark Game](https://benchmarksgame-team.pages.debian.net/benchmarksgame/)
-  vergleicht Codegröße, Speicherverbrauch und Geschwindigkeit diverser
-  Programmiersprachen anhand einem Dutzend ausgewählter Benchmarks.
 - [From X to Go](https://github.com/golang/go/wiki/FromXToGo) aus dem
   offiziellen Go Wiki enthält Erfahrungsberichte bei der Migration von
   anderen Programmiersprachen nach Go.
-- [Loop Recognition in
-  C++/Java/Go/Scala](https://days2011.scala-lang.org/sites/days2011/files/ws3-1-Hundt.pdf),
-  ein Benchmark eines Graphen-Algorithmus mit C, Java, Scala und Go
-  ([Sourcecode](https://github.com/hundt98847/multi-language-bench)).
 - Russ Cox vom Go Projekt beschreibt in [Profiling Go
   Programs](http://blog.golang.org/profiling-go-programs), wie man das
   Programm mittels des Profiles aus der Go Toolchain analysiert,
   optimiert und dadurch nahezu die Performance des C++
   Gegenstücks erreicht.
-- [Comparing compilation time of random code in C++, D, Go, Pascal and Rust](http://imgur.com/a/jQUav)
-  vergleicht die Compilierzeiten synthetisch generierter Funktionen von Visual C++, Rust, D, GNU Pascal
-  und Go unter Windows.
 - [Dockerizing Java, Ruby, Go, Elixir, and Crystal: A Comparative
   Exercise](https://medium.com/@alistairisrael/dockerizing-java-ruby-go-elixir-and-crystal-a-comparative-exercise-part-1-4a077ba71e99)
   vergleicht Go, Java, Ruby, Elixir und Crystal bei der Dockerisierung einfacher Anwendungen.
-- [Server-side I/O Performance: Node vs. PHP vs. Java vs. Go](https://www.toptal.com/back-end/server-side-io-performance-node-php-java-go)
+- [Web Framework Benchmarks](https://www.techempower.com/benchmarks/) vergleicht Web Frameworks
+  in verschiedenen Programmiersprachen miteinander.
+- [Battle of the Serverless — Part 1: Rust vs Go vs Kotlin vs F# vs
+  C#](https://shouldroforion.medium.com/battle-of-the-serverless-part-1-rust-vs-go-vs-kotlin-vs-f-vs-c-32a66613f919)
+  vergleicht die Antwortzeiten der genannten Sprachen in AWS Lambda.
+- [Battle of the Serverless — Part 1.5: Rust vs Go vs Kotlin vs F# vs C# vs Python vs
+  TypeScript/Node.js](https://shouldroforion.medium.com/battle-of-the-serverless-part-1-5-608a73c5f9fa)
+  erweitert den o.g. Vergleich um die Skriptsprachen Python und Typescript.
+
+## Performance (Vergleich mehrerer Sprachen)
+
+- [Benchmark Game](https://benchmarksgame-team.pages.debian.net/benchmarksgame/)
+  vergleicht Codegröße, Speicherverbrauch und Geschwindigkeit diverser
+  Programmiersprachen anhand einem Dutzend ausgewählter Benchmarks.
+- [Loop Recognition in
+  C++/Java/Go/Scala](https://days2011.scala-lang.org/sites/days2011/files/ws3-1-Hundt.pdf),
+  ein Benchmark eines Graphen-Algorithmus mit C, Java, Scala und Go
+  ([Sourcecode](https://github.com/hundt98847/multi-language-bench)).
+- [Comparing compilation time of random code in C++, D, Go, Pascal and Rust](http://imgur.com/a/jQUav)
+  vergleicht die Compilierzeiten synthetisch generierter Funktionen von Visual C++, Rust, D, GNU Pascal
+  und Go unter Windows.
+- [Server-side I/O Performance: Node vs. PHP vs. Java vs.
+  Go](https://www.toptal.com/back-end/server-side-io-performance-node-php-java-go)
 - [A comparison of three programming languages for a full-fledged next-generation sequencing
   tool](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-2903-5)
   vergleicht Laufzeitverhalten und Speicherverbrauch einer Bio-Informatik-Anwendung zwischen
   C++17, Java und Go.
-- [Web Framework Benchmarks](https://www.techempower.com/benchmarks/) vergleicht Web Frameworks
-  in verschiedenen Programmiersprachen miteinander.
 - [Performance comparison: counting words in Python, Go, C++, C, AWK, Forth, and Rust](https://benhoyt.com/writings/count-words/)
-- [Battle of the Serverless — Part 1: Rust vs Go vs Kotlin vs F# vs C#](https://shouldroforion.medium.com/battle-of-the-serverless-part-1-rust-vs-go-vs-kotlin-vs-f-vs-c-32a66613f919)
-  vergleicht die Antwortzeiten der genannten Sprachen in AWS Lambda.
-- [Battle of the Serverless — Part 1.5: Rust vs Go vs Kotlin vs F# vs C# vs Python vs TypeScript/Node.js](https://shouldroforion.medium.com/battle-of-the-serverless-part-1-5-608a73c5f9fa)
-  erweitert den o.g. Vergleich um die Skriptsprachen Python und Typescript.
+- [Benchmarking CSV File Processing: Golang vs NestJS vs PHP vs
+  Python](https://dev.to/rocklinda/benchmarking-csv-file-processing-golang-vs-nestjs-vs-php-vs-python-332e)
 
 ## Algol
 
