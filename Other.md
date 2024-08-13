@@ -17,14 +17,6 @@ englisch).
 - [Dockerizing Java, Ruby, Go, Elixir, and Crystal: A Comparative
   Exercise](https://medium.com/@alistairisrael/dockerizing-java-ruby-go-elixir-and-crystal-a-comparative-exercise-part-1-4a077ba71e99)
   vergleicht Go, Java, Ruby, Elixir und Crystal bei der Dockerisierung einfacher Anwendungen.
-- [Web Framework Benchmarks](https://www.techempower.com/benchmarks/) vergleicht Web Frameworks
-  in verschiedenen Programmiersprachen miteinander.
-- [Battle of the Serverless — Part 1: Rust vs Go vs Kotlin vs F# vs
-  C#](https://shouldroforion.medium.com/battle-of-the-serverless-part-1-rust-vs-go-vs-kotlin-vs-f-vs-c-32a66613f919)
-  vergleicht die Antwortzeiten der genannten Sprachen in AWS Lambda.
-- [Battle of the Serverless — Part 1.5: Rust vs Go vs Kotlin vs F# vs C# vs Python vs
-  TypeScript/Node.js](https://shouldroforion.medium.com/battle-of-the-serverless-part-1-5-608a73c5f9fa)
-  erweitert den o.g. Vergleich um die Skriptsprachen Python und Typescript.
 
 ## Performance (Vergleich mehrerer Sprachen)
 
@@ -45,6 +37,14 @@ englisch).
   vergleicht Laufzeitverhalten und Speicherverbrauch einer Bio-Informatik-Anwendung zwischen
   C++17, Java und Go.
 - [Performance comparison: counting words in Python, Go, C++, C, AWK, Forth, and Rust](https://benhoyt.com/writings/count-words/)
+- [Web Framework Benchmarks](https://www.techempower.com/benchmarks/) vergleicht Web Frameworks
+  in verschiedenen Programmiersprachen miteinander.
+- [Battle of the Serverless — Part 1: Rust vs Go vs Kotlin vs F# vs
+  C#](https://shouldroforion.medium.com/battle-of-the-serverless-part-1-rust-vs-go-vs-kotlin-vs-f-vs-c-32a66613f919)
+  vergleicht die Antwortzeiten der genannten Sprachen in AWS Lambda.
+- [Battle of the Serverless — Part 1.5: Rust vs Go vs Kotlin vs F# vs C# vs Python vs
+  TypeScript/Node.js](https://shouldroforion.medium.com/battle-of-the-serverless-part-1-5-608a73c5f9fa)
+  erweitert den o.g. Vergleich um die Skriptsprachen Python und Typescript.
 - [Benchmarking CSV File Processing: Golang vs NestJS vs PHP vs
   Python](https://dev.to/rocklinda/benchmarking-csv-file-processing-golang-vs-nestjs-vs-php-vs-python-332e)
 
