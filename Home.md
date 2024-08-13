@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+13.08.2024 - Heute wurde Go 1.23 veröffentlicht. Die [Release Notes](https://go.dev/doc/go1.23)
+informieren über die Neuerungen, deren wichtigste wahrscheinlich die Unterstützung von
+Iteratoren ist.
+
 02.08.2024 - In einer
 [E-Mail an die Liste golang-dev](https://groups.google.com/g/golang-dev/c/0OqBkS2RzWw)
 hat Russ Cox nach 12 Jahren seinen Abschied als Leiter des Go-Projektes und des
@@ -47,16 +51,6 @@ mehrere Vorträge zu in Go geschriebener Software.
 
 14.07.2024 - [tau](https://github.com/taubyte/tau) ist eine interessantes neues
 PaaS System zum Deployment selbst entwickelter Software.
-
-09.07.2024 - In den letzten Jahren gab es mehrere Softwareprojekte, die von einer
-Open Source Lizenz auf eine proprietäre "source available" Lizenz geschwenkt sind;
-zu den prominentesten Beispielen gehören die [Produkte von Hashicorp](https://heise.de/-9243497).
-Anfang Juni ist auch das Microservice-Framework [go-micro](https://github.com/micro/go-micro)
-zur Business Source License (BSL)
-[gewechselt](https://github.com/micro/go-micro/pull/2712/commits/4342302d1c6a6f37990929239906fb3410749006).
-Doch dieser Schritt wurde nach einem Monat
-[rückgängig gemacht](https://github.com/micro/go-micro/commit/b56cfaf818e28b634918a37d80f1b3f5c26a3b92),
-das Framework steht wieder unter der Apache License 2.0.
 
 [Alle Nachrichten](News)
 

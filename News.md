@@ -2,6 +2,9 @@
 
 ## 2024
 
+* 13.08.2024 - Heute wurde Go 1.23 veröffentlicht. Die [Release Notes](https://go.dev/doc/go1.23)
+  informieren über die Neuerungen, deren wichtigste wahrscheinlich die Unterstützung von
+  Iteratoren ist.
 * 02.08.2024 - In einer
   [E-Mail an die Liste golang-dev](https://groups.google.com/g/golang-dev/c/0OqBkS2RzWw)
   hat Russ Cox nach 12 Jahren seinen Abschied als Leiter des Go-Projektes und des
