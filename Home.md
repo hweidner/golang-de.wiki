@@ -27,7 +27,8 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 13.08.2024 - Heute wurde Go 1.23 veröffentlicht. Die [Release Notes](https://go.dev/doc/go1.23)
 informieren über die Neuerungen, deren wichtigste wahrscheinlich die Unterstützung von
-Iteratoren ist.
+Iteratoren ist. Weitere Informationen gibt es im [Go Blog](https://go.dev/blog/go1.23)
+und bei [Heise](https://heise.de/-9834099).
 
 02.08.2024 - In einer
 [E-Mail an die Liste golang-dev](https://groups.google.com/g/golang-dev/c/0OqBkS2RzWw)
