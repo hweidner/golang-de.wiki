@@ -2,6 +2,8 @@
 
 ## 2024
 
+* 22.08.2024 - Ein [Beitrag im Go Blog](https://go.dev/blog/range-functions)
+  erklärt die Nutzung von Iteratoren, einem neuen Feature in Go 1.23.
 * 13.08.2024 - Heute wurde Go 1.23 veröffentlicht. Die [Release Notes](https://go.dev/doc/go1.23)
   informieren über die Neuerungen, deren wichtigste wahrscheinlich die Unterstützung von
   Iteratoren ist. Weitere Informationen gibt es im [Go Blog](https://go.dev/blog/go1.23)

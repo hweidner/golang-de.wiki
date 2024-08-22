@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+22.08.2024 - Ein [Beitrag im Go Blog](https://go.dev/blog/range-functions)
+erklärt die Nutzung von Iteratoren, einem neuen Feature in Go 1.23.
+
 13.08.2024 - Heute wurde Go 1.23 veröffentlicht. Die [Release Notes](https://go.dev/doc/go1.23)
 informieren über die Neuerungen, deren wichtigste wahrscheinlich die Unterstützung von
 Iteratoren ist. Weitere Informationen gibt es im [Go Blog](https://go.dev/blog/go1.23)
@@ -39,19 +42,6 @@ Toolchain und Standard Library entwickelt werden, für die der sechsmonatige
 Releasezyklus gilt. Neuer Leiter des Core Teams wird Cherry Mui.
 Russ Cox wird sich vemehrt in das Projekt [Oscar](https://go.dev/s/oscar) einbringen,
 ein KI-gestütztes Assistenzsystem für die Open Source Entwicklung.
-
-29.07.2024 - Auf der diesjährigen Open Source Konferenz [FrOSCon](https://froscon.org/),
-die am 17./18.8.2024 in St. Augustin bei Bonn stattfindet, gibt es mit
-[Hugo](https://programm.froscon.org/2024/events/3108.html),
-[Strategies for Efficient Log Management in Large-Scale Kubernetes Clusters](https://programm.froscon.org/2024/events/3069.html),
-["Day 2 Ops" Linux for Kubernetes and Container Workloads](https://programm.froscon.org/2024/events/3103.html),
-[Erfolgreiche Phishing Awareness Projekte mit Gophish](https://programm.froscon.org/2024/events/3050.html),
-[A Comparative Analysis of Embedded Container Runtimes](https://programm.froscon.org/2024/events/3028.html) und
-[Flatcar Linux: what's new in this Container OS?](https://programm.froscon.org/2024/events/3038.html)
-mehrere Vorträge zu in Go geschriebener Software.
-
-14.07.2024 - [tau](https://github.com/taubyte/tau) ist eine interessantes neues
-PaaS System zum Deployment selbst entwickelter Software.
 
 [Alle Nachrichten](News)
 
