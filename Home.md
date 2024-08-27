@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+27.08.2024 - Im aktuellen
+[IEEE Programmiersprachen-Ranking](https://spectrum.ieee.org/top-programming-languages-2024)
+belegt Go in den Kategorien "Spectrum", "Trending" und "Jobs" die Plätze 8, 7 und 14.
+Die Bewertungen setzen sich aus mehreren, jeweils unterschiedlich gewichteten Kriterien
+zusammen und sollen die Verbreitung, Beliebtheit und Nachfrage auf dem Arbeitsmarkt
+widerspiegeln.
+
 22.08.2024 - Ein [Beitrag im Go Blog](https://go.dev/blog/range-functions)
 erklärt die Nutzung von Iteratoren, einem neuen Feature in Go 1.23.
 
