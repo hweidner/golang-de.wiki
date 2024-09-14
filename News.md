@@ -2,6 +2,8 @@
 
 ## 2024
 
+* 14.09.2024 - Wie jedes Jahr bittet das Go Team die Nutzer wieder um die Teilnahme an der
+  jährlichen [Go Entwicklerbefragung](https://go.dev/blog/survey2024-h2).
 * 30.08.2024 - Am kommenden Donnerstag (5. September) sollen die neuen Go-Versionen 1.23.1
   und 1.22.7 veröffentlicht werden. Darin werden Sicherheitsprobleme zu den Advisories
   [CVE-2024-34155](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-34155),
