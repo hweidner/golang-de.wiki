@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+15.09.2024 - [Readeck](https://codeberg.org/readeck/readeck) ist eine Open Source
+(AGPLv3) Webanwendung in Go zum Archivieren und späteren Lesen von Webseiten und
+potenziell flüchtigem Content.
+
 14.09.2024 - Wie jedes Jahr bittet das Go Team die Nutzer wieder um die Teilnahme an der
 jährlichen [Go Entwicklerbefragung](https://go.dev/blog/survey2024-h2).
 
@@ -43,21 +47,6 @@ widerspiegeln.
 
 22.08.2024 - Ein [Beitrag im Go Blog](https://go.dev/blog/range-functions)
 erklärt die Nutzung von Iteratoren, einem neuen Feature in Go 1.23.
-
-13.08.2024 - Heute wurde Go 1.23 veröffentlicht. Die [Release Notes](https://go.dev/doc/go1.23)
-informieren über die Neuerungen, deren wichtigste wahrscheinlich die Unterstützung von
-Iteratoren ist. Weitere Informationen gibt es im [Go Blog](https://go.dev/blog/go1.23)
-und bei [Heise](https://heise.de/-9834099).
-
-02.08.2024 - In einer
-[E-Mail an die Liste golang-dev](https://groups.google.com/g/golang-dev/c/0OqBkS2RzWw)
-hat Russ Cox nach 12 Jahren seinen Abschied als Leiter des Go-Projektes und des
-Go-Teams bei Google bekannt gegeben. Seine Aufgaben übernimmt Austin Clemens,
-bisher Leiter des Go Core Teams, in dem die Kernbestandteile Compiler, Runtime,
-Toolchain und Standard Library entwickelt werden, für die der sechsmonatige
-Releasezyklus gilt. Neuer Leiter des Core Teams wird Cherry Mui.
-Russ Cox wird sich vemehrt in das Projekt [Oscar](https://go.dev/s/oscar) einbringen,
-ein KI-gestütztes Assistenzsystem für die Open Source Entwicklung.
 
 [Alle Nachrichten](News)
 

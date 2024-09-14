@@ -2,6 +2,9 @@
 
 ## 2024
 
+* 15.09.2024 - [Readeck](https://codeberg.org/readeck/readeck) ist eine Open Source
+  (AGPLv3) Webanwendung in Go zum Archivieren und späteren Lesen von Webseiten und
+  potenziell flüchtigem Content.
 * 14.09.2024 - Wie jedes Jahr bittet das Go Team die Nutzer wieder um die Teilnahme an der
   jährlichen [Go Entwicklerbefragung](https://go.dev/blog/survey2024-h2).
 * 30.08.2024 - Am kommenden Donnerstag (5. September) sollen die neuen Go-Versionen 1.23.1
