@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+15.09.2024 - Jupyter Notebook ist ein vor allem in der Python-Welt beliebtes
+Tool zur Dokumentation von Codeschnipseln, Entwürfen und Lehrmaterialien.
+Seit 2018 unterstützt es auch Go.
+Mit [GoNB](https://github.com/janpfeifer/gonb) steht ein weiterer, moderner Go
+Kernel zur Verfügung.
+
 15.09.2024 - [Readeck](https://codeberg.org/readeck/readeck) ist eine Open Source
 (AGPLv3) Webanwendung in Go zum Archivieren und späteren Lesen von Webseiten und
 potenziell flüchtigem Content.
