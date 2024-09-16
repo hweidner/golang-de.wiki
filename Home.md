@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+16.09.2024 - Seitdem Redis durch die Abkehr von seiner Open Source Lizenz an
+Popularität verliert, mehren sich die Alternativen.
+[DragonFly](https://github.com/dragonflydb/dragonfly) will vor allem mit
+Performance und Skalierbarkeit punkten, steht allerdings auch unter einer
+unfreien "source available" Lizenz (BSL 1.1).
+
 15.09.2024 - Jupyter Notebook ist ein vor allem in der Python-Welt beliebtes
 Tool zur Dokumentation von Codeschnipseln, Entwürfen und Lehrmaterialien.
 Seit 2018 unterstützt es auch Go.
@@ -43,13 +49,6 @@ und 1.22.7 veröffentlicht werden. Darin werden Sicherheitsprobleme zu den Advis
 [CVE-2024-34155](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-34155),
 [CVE-2024-34156](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-34156) und
 [CVE-2024-34158](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-34158) behoben.
-
-27.08.2024 - Im aktuellen
-[IEEE Programmiersprachen-Ranking](https://spectrum.ieee.org/top-programming-languages-2024)
-belegt Go in den Kategorien "Spectrum", "Trending" und "Jobs" die Plätze 8, 7 und 14.
-Die Bewertungen setzen sich aus mehreren, jeweils unterschiedlich gewichteten Kriterien
-zusammen und sollen die Verbreitung, Beliebtheit und Nachfrage auf dem Arbeitsmarkt
-widerspiegeln.
 
 22.08.2024 - Ein [Beitrag im Go Blog](https://go.dev/blog/range-functions)
 erklärt die Nutzung von Iteratoren, einem neuen Feature in Go 1.23.

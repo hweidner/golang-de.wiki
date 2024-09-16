@@ -2,6 +2,11 @@
 
 ## 2024
 
+* 16.09.2024 - Seitdem Redis durch die Abkehr von seiner Open Source Lizenz an
+  Popularität verliert, mehren sich die Alternativen.
+  [DragonFly](https://github.com/dragonflydb/dragonfly) will vor allem mit
+  Performance und Skalierbarkeit punkten, steht allerdings auch unter einer
+  unfreien "source available" Lizenz (BSL 1.1).
 * 15.09.2024 - Jupyter Notebook ist ein vor allem in der Python-Welt beliebtes
   Tool zur Dokumentation von Codeschnipseln, Entwürfen und Lehrmaterialien.
   Seit 2018 unterstützt es auch Go.
