@@ -2,6 +2,12 @@
 
 ## 2024
 
+* 17.09.2024 - Im [State of Open Source Report
+  2024](https://www.openlogic.com/sites/default/files/pdfs/report-ol-state-of-oss-2024.pdf),
+  der auf einer Anwenderbefragung im Herbst 2023 basiert, liegt Go als Sprache für
+  Eigenentwicklungen auf Platz 10. In Go geschriebene Anwendungen und Technologien
+  wie Docker, Kubernetes, Prometheus, Terraform oder Podman sind ebenfalls überwiegend
+  auf den vorderen Plätzen der jeweiligen Kategorien vertreten.
 * 16.09.2024 - Seitdem Redis durch die Abkehr von seiner Open Source Lizenz an
   Popularität verliert, mehren sich die Alternativen.
   [DragonFly](https://github.com/dragonflydb/dragonfly) will vor allem mit
