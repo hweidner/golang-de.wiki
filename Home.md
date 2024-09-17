@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+17.09.2024 - Der Markt an Linux-Distributionen und dazugehöriger Paketmanager ist
+unübersichtlich. Hinzu kommen distributionsübergreifende Lösungen wie Appimage.
+[App](https://github.com/hkdb/app) ist ein in Go geschriebenes Tool, das die
+Funktionen zahlreicher Paketmanager unter einem einzigen CLI Tool vereint.
+
 17.09.2024 - Im [State of Open Source Report
 2024](https://www.openlogic.com/sites/default/files/pdfs/report-ol-state-of-oss-2024.pdf),
 der auf einer Anwenderbefragung im Herbst 2023 basiert, liegt Go als Sprache für
@@ -50,12 +55,6 @@ potenziell flüchtigem Content.
 
 14.09.2024 - Wie jedes Jahr bittet das Go Team die Nutzer wieder um die Teilnahme an der
 jährlichen [Go Entwicklerbefragung](https://go.dev/blog/survey2024-h2).
-
-30.08.2024 - Am kommenden Donnerstag (5. September) sollen die neuen Go-Versionen 1.23.1
-und 1.22.7 veröffentlicht werden. Darin werden Sicherheitsprobleme zu den Advisories
-[CVE-2024-34155](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-34155),
-[CVE-2024-34156](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-34156) und
-[CVE-2024-34158](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-34158) behoben.
 
 [Alle Nachrichten](News)
 

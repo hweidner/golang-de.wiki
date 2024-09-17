@@ -2,6 +2,10 @@
 
 ## 2024
 
+* 17.09.2024 - Der Markt an Linux-Distributionen und dazugehöriger Paketmanager ist
+  unübersichtlich. Hinzu kommen distributionsübergreifende Lösungen wie Appimage.
+  [App](https://github.com/hkdb/app) ist ein in Go geschriebenes Tool, das die
+  Funktionen zahlreicher Paketmanager unter einem einzigen CLI Tool vereint.
 * 17.09.2024 - Im [State of Open Source Report
   2024](https://www.openlogic.com/sites/default/files/pdfs/report-ol-state-of-oss-2024.pdf),
   der auf einer Anwenderbefragung im Herbst 2023 basiert, liegt Go als Sprache für
