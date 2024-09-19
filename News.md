@@ -2,6 +2,11 @@
 
 ## 2024
 
+* 19.09.2024 - Ein neues Feature der nächsten Version Go 1.24, die im Februar 2025
+  erscheinen soll, werden Typ-Aliase für parametrisierten (generischen) Typen sein.
+  In einem [Artikel im Go-Blog](https://go.dev/blog/alias-names) beschreibt Robert
+  Griesemer, worum es genau geht, warum das Feature benötigt wird und wie man es
+  heute schon testen kann.
 * 17.09.2024 - Der Markt an Linux-Distributionen und dazugehöriger Paketmanager ist
   unübersichtlich. Hinzu kommen distributionsübergreifende Lösungen wie Appimage.
   [App](https://github.com/hkdb/app) ist ein in Go geschriebenes Tool, das die
@@ -26,7 +31,8 @@
   (AGPLv3) Webanwendung in Go zum Archivieren und späteren Lesen von Webseiten und
   potenziell flüchtigem Content.
 * 14.09.2024 - Wie jedes Jahr bittet das Go Team die Nutzer wieder um die Teilnahme an der
-  jährlichen [Go Entwicklerbefragung](https://go.dev/blog/survey2024-h2).
+  jährlichen [Go Entwicklerbefragung](https://go.dev/blog/survey2024-h2). Sie ist
+  noch bis zum 23. September geöffnet.
 * 30.08.2024 - Am kommenden Donnerstag (5. September) sollen die neuen Go-Versionen 1.23.1
   und 1.22.7 veröffentlicht werden. Darin werden Sicherheitsprobleme zu den Advisories
   [CVE-2024-34155](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-34155),
