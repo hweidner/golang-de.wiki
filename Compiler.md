@@ -121,4 +121,6 @@ Implementierungen von Go.
 - [GoAWK](https://benhoyt.com/writings/goawk/) ist ein POSIX-kompatibler
   AWK-Interpreter, geschrieben in Go.
 - [cxgo](https://github.com/gotranspile/cxgo) ist ein Transpiler von C nach Go.
+- [GoJa](https://github.com/dop251/goja) ist eine Javascript Runtime in Go.
+
 
