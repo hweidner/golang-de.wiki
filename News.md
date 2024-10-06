@@ -2,6 +2,10 @@
 
 ## 2024
 
+* 06.10.2024 - Google hat die Verfügbarkeit einer Alpha-Version von [Firebase Genkit für Go
+  angekündigt](https://developers.googleblog.com/en/introducing-genkit-for-go-build-scalable-ai-powered-apps-in-go/).
+  Damit lassen sich KI-Funktionen in Go-Code nutzen.
+  ([Artikel bei Heise](https://heise.de/-9962288))
 * 19.09.2024 - Ein neues Feature der nächsten Version Go 1.24, die im Februar 2025
   erscheinen soll, werden Typ-Aliase für parametrisierten (generischen) Typen sein.
   In einem [Artikel im Go-Blog](https://go.dev/blog/alias-names) beschreibt Robert

@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.10.2024 - Google hat die Verfügbarkeit einer Alpha-Version von [Firebase Genkit für Go
+angekündigt](https://developers.googleblog.com/en/introducing-genkit-for-go-build-scalable-ai-powered-apps-in-go/).
+Damit lassen sich KI-Funktionen in Go-Code nutzen.
+([Artikel bei Heise](https://heise.de/-9962288))
+
 19.09.2024 - Ein neues Feature der nächsten Version Go 1.24, die im Februar 2025
 erscheinen soll, werden Typ-Aliase für parametrisierten (generischen) Typen sein.
 In einem [Artikel im Go-Blog](https://go.dev/blog/alias-names) beschreibt Robert
@@ -48,20 +53,6 @@ Popularität verliert, mehren sich die Alternativen.
 [DragonFly](https://github.com/dragonflydb/dragonfly) will vor allem mit
 Performance und Skalierbarkeit punkten, steht allerdings auch unter einer
 unfreien "source available" Lizenz (BSL 1.1).
-
-15.09.2024 - Jupyter Notebook ist ein vor allem in der Python-Welt beliebtes
-Tool zur Dokumentation von Codeschnipseln, Entwürfen und Lehrmaterialien.
-Seit 2018 unterstützt es auch Go.
-Mit [GoNB](https://github.com/janpfeifer/gonb) steht ein weiterer, moderner Go
-Kernel zur Verfügung.
-
-15.09.2024 - [Readeck](https://codeberg.org/readeck/readeck) ist eine Open Source
-(AGPLv3) Webanwendung in Go zum Archivieren und späteren Lesen von Webseiten und
-potenziell flüchtigem Content.
-
-14.09.2024 - Wie jedes Jahr bittet das Go Team die Nutzer wieder um die Teilnahme an der
-jährlichen [Go Entwicklerbefragung](https://go.dev/blog/survey2024-h2). Sie ist
-noch bis zum 23. September geöffnet.
 
 [Alle Nachrichten](News)
 
