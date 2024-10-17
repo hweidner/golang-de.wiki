@@ -2,6 +2,9 @@
 
 ## 2024
 
+* 17.10.2024 - [Portmaster](https://github.com/safing/portmaster) ist ein freier
+  (GPLv3) in Go geschriebener Privatspären-Proxy, der auf verschiedenen
+  Netzwerk-Layern arbeitet.
 * 06.10.2024 - Google hat die Verfügbarkeit einer Alpha-Version von [Firebase Genkit für Go
   angekündigt](https://developers.googleblog.com/en/introducing-genkit-for-go-build-scalable-ai-powered-apps-in-go/).
   Damit lassen sich KI-Funktionen in Go-Code nutzen.

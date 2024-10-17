@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+17.10.2024 - [Portmaster](https://github.com/safing/portmaster) ist ein freier
+(GPLv3) in Go geschriebener Privatspären-Proxy, der auf verschiedenen
+Netzwerk-Layern arbeitet.
+
 06.10.2024 - Google hat die Verfügbarkeit einer Alpha-Version von [Firebase Genkit für Go
 angekündigt](https://developers.googleblog.com/en/introducing-genkit-for-go-build-scalable-ai-powered-apps-in-go/).
 Damit lassen sich KI-Funktionen in Go-Code nutzen.
@@ -40,19 +44,6 @@ heute schon testen kann.
 unübersichtlich. Hinzu kommen distributionsübergreifende Lösungen wie Appimage.
 [App](https://github.com/hkdb/app) ist ein in Go geschriebenes Tool, das die
 Funktionen zahlreicher Paketmanager unter einem einzigen CLI Tool vereint.
-
-17.09.2024 - Im [State of Open Source Report
-2024](https://www.openlogic.com/sites/default/files/pdfs/report-ol-state-of-oss-2024.pdf),
-der auf einer Anwenderbefragung im Herbst 2023 basiert, liegt Go als Sprache für
-Eigenentwicklungen auf Platz 10. In Go geschriebene Anwendungen und Technologien
-wie Docker, Kubernetes, Prometheus, Terraform oder Podman sind ebenfalls überwiegend
-auf den vorderen Plätzen der jeweiligen Kategorien vertreten.
-
-16.09.2024 - Seitdem Redis durch die Abkehr von seiner Open Source Lizenz an
-Popularität verliert, mehren sich die Alternativen.
-[DragonFly](https://github.com/dragonflydb/dragonfly) will vor allem mit
-Performance und Skalierbarkeit punkten, steht allerdings auch unter einer
-unfreien "source available" Lizenz (BSL 1.1).
 
 [Alle Nachrichten](News)
 
