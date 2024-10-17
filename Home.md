@@ -26,7 +26,7 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 ## News
 
 17.10.2024 - [Portmaster](https://github.com/safing/portmaster) ist ein freier
-(GPLv3) in Go geschriebener Privatspären-Proxy, der auf verschiedenen
+(GPLv3) in Go geschriebener Privatsphären-Proxy, der auf verschiedenen
 Netzwerk-Layern arbeitet.
 
 06.10.2024 - Google hat die Verfügbarkeit einer Alpha-Version von [Firebase Genkit für Go
