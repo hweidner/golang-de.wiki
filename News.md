@@ -2,6 +2,13 @@
 
 ## 2024
 
+* 20.10.2024 - Multipath TCP ist ein seit 2009 entwickelter Standard für die Nutzung
+  unabhängiger Pfade zum Failover oder Kanalbündelung bei TCP-Verbindungen.
+  Seit [Linux 5.6](https://www.mptcp.dev/) kann MPTCP praktisch konfigurationsfrei
+  genutzt werden, wenn die beteiligten Anwendungen dies unterstützen.
+  Bei Go ist das seit Go 1.21 mit der Einstellung `GODEBUG=multipathtcp=1` der Fall.
+  Laut der [vorläufigen Go 1.24 Release Notes](https://tip.golang.org/doc/go1.24)
+  soll die Nutzung von MPTCP ab Go 1.24 für Serverapplikationen zum Default werden.
 * 17.10.2024 - [Portmaster](https://github.com/safing/portmaster) ist ein freier
   (GPLv3) in Go geschriebener Privatsphären-Proxy, der auf verschiedenen
   Netzwerk-Layern arbeitet.
