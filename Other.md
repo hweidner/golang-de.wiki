@@ -308,6 +308,7 @@ englisch).
 - [Why Go and not Rust?](https://medium.com/khanakia/why-go-and-not-rust-a8baeb3c55b)
 - [Go vs. Rust - Different horses for different courses](https://blog.digitalnephology.com/2021/11/22/go-vs-rust-different-horses-for-different-courses/)
 - [Rust Versus Go - Which Is My Preferred Language?](https://medium.com/pragmatic-programmers/rust-versus-go-ac4a30cb7033)
+- [Rust vs Go in 2024](https://bitfieldconsulting.com/posts/rust-vs-go)
 
 ## Scala
 
