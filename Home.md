@@ -25,6 +25,14 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+29.10.2024 - Anfang des Jahres schlug die
+[XZ-Utils Backdoor](https://en.wikipedia.org/wiki/XZ_Utils_backdoor)
+große Wellen, bei dem ein anonymer Contributor unter dem Pseudonym "Jia Tan"
+ausführbaren Binärcode in Testdateien versteckte.
+Der Blogbeitrag [Jia Tanning Go Code](https://www.arp242.net/jia-tan-go.html)
+beschreibt, wie sich bei Go-Projekten Code in vermeintlichen Unit Test Dateien
+verstecken lässt.
+
 20.10.2024 - Multipath TCP ist ein seit 2009 entwickelter Standard für die Nutzung
 unabhängiger Pfade zum Failover oder Kanalbündelung bei TCP-Verbindungen.
 Seit [Linux 5.6](https://www.mptcp.dev/) kann MPTCP praktisch konfigurationsfrei
@@ -41,12 +49,6 @@ Netzwerk-Layern arbeitet.
 angekündigt](https://developers.googleblog.com/en/introducing-genkit-for-go-build-scalable-ai-powered-apps-in-go/).
 Damit lassen sich KI-Funktionen in Go-Code nutzen.
 ([Artikel bei Heise](https://heise.de/-9962288))
-
-19.09.2024 - Ein neues Feature der nächsten Version Go 1.24, die im Februar 2025
-erscheinen soll, werden Typ-Aliase für parametrisierten (generischen) Typen sein.
-In einem [Artikel im Go-Blog](https://go.dev/blog/alias-names) beschreibt Robert
-Griesemer, worum es genau geht, warum das Feature benötigt wird und wie man es
-heute schon testen kann.
 
 [Alle Nachrichten](News)
 

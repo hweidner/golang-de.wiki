@@ -2,6 +2,13 @@
 
 ## 2024
 
+* 29.10.2024 - Anfang des Jahres schlug die
+  [XZ-Utils Backdoor](https://en.wikipedia.org/wiki/XZ_Utils_backdoor)
+  große Wellen, bei dem ein anonymer Contributor unter dem Pseudonym "Jia Tan"
+  ausführbaren Binärcode in Testdateien versteckte.
+  Der Blogbeitrag [Jia Tanning Go Code](https://www.arp242.net/jia-tan-go.html)
+  beschreibt, wie sich bei Go-Projekten Code in vermeintlichen Unit Test Dateien
+  verstecken lässt.
 * 20.10.2024 - Multipath TCP ist ein seit 2009 entwickelter Standard für die Nutzung
   unabhängiger Pfade zum Failover oder Kanalbündelung bei TCP-Verbindungen.
   Seit [Linux 5.6](https://www.mptcp.dev/) kann MPTCP praktisch konfigurationsfrei
