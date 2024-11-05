@@ -2,6 +2,11 @@
 
 ## 2024
 
+* 05.11.2024 - Der diesjährige
+  [GitHub Report](https://github.blog/news-insights/octoverse/octoverse-2024/)
+  listet Go auf Platz 10 der meistgenutzten Programmiersprachen und auf Platz 3
+  beim Wachstum. Bewertet wird die Anzahl der beitragenden Personen, nicht der
+  Beiträge selbst. ([Artikel bei Heise](https://heise.de/-10003572))
 * 29.10.2024 - Anfang des Jahres schlug die
   [XZ-Utils Backdoor](https://en.wikipedia.org/wiki/XZ_Utils_backdoor)
   große Wellen, bei dem ein anonymer Contributor unter dem Pseudonym "Jia Tan"

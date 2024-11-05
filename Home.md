@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+05.11.2024 - Der diesjährige
+[GitHub Report](https://github.blog/news-insights/octoverse/octoverse-2024/)
+listet Go auf Platz 10 der meistgenutzten Programmiersprachen und auf Platz 3
+beim Wachstum. Bewertet wird die Anzahl der beitragenden Personen, nicht der
+Beiträge selbst. ([Artikel bei Heise](https://heise.de/-10003572))
+
 29.10.2024 - Anfang des Jahres schlug die
 [XZ-Utils Backdoor](https://en.wikipedia.org/wiki/XZ_Utils_backdoor)
 große Wellen, bei dem ein anonymer Contributor unter dem Pseudonym "Jia Tan"
@@ -44,11 +50,6 @@ soll die Nutzung von MPTCP ab Go 1.24 für Serverapplikationen zum Default werde
 17.10.2024 - [Portmaster](https://github.com/safing/portmaster) ist ein freier
 (GPLv3) in Go geschriebener Privatsphären-Proxy, der auf verschiedenen
 Netzwerk-Layern arbeitet.
-
-06.10.2024 - Google hat die Verfügbarkeit einer Alpha-Version von [Firebase Genkit für Go
-angekündigt](https://developers.googleblog.com/en/introducing-genkit-for-go-build-scalable-ai-powered-apps-in-go/).
-Damit lassen sich KI-Funktionen in Go-Code nutzen.
-([Artikel bei Heise](https://heise.de/-9962288))
 
 [Alle Nachrichten](News)
 
