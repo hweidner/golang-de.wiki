@@ -1,6 +1,10 @@
 Bücher über Go
 ==============
 
+Philipp Sattler:
+[Go in der Praxis: Ein Leitfaden für Entwickler](https://books.google.de/books/about/Go_in_der_Praxis.html?id=0B_x0AEACAAJ&redir_esc=y).
+Verlagsunabhängige Publikation, September 2024.
+
 Christian Maurer:
 [Objektbasierte Programmierung mit Go](https://link.springer.com/book/10.1007/978-3-658-42014-7).
 2. Auflage, Springer Vieweg, Oktober 2023.
