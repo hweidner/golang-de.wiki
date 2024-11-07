@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+07.11.2024 - Auf der [FOSDEM 2025](https://fosdem.org/2025/) wird es wieder einen
+Go Developer Room geben. Gestern wurde dazu der
+[Call for Papers](https://lists.fosdem.org/pipermail/fosdem/2024q4/003613.html)
+veröffentlicht.
+
 05.11.2024 - Der diesjährige
 [GitHub Report](https://github.blog/news-insights/octoverse/octoverse-2024/)
 listet Go auf Platz 10 der meistgenutzten Programmiersprachen und auf Platz 3
