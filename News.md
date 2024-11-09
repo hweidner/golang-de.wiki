@@ -2,6 +2,9 @@
 
 ## 2024
 
+* 09.11.2024 - In der November-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
+  erreicht Go mit dem siebten Platz eine neue Bestmarke. Das Editorial stellt fest,
+  dass Go gekommen sei, um zu bleiben.
 * 07.11.2024 - Auf der [FOSDEM 2025](https://fosdem.org/2025/) wird es wieder einen
   Go Developer Room geben. Gestern wurde dazu der
   [Call for Papers](https://lists.fosdem.org/pipermail/fosdem/2024q4/003613.html)

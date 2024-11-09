@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+09.11.2024 - In der November-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
+erreicht Go mit dem siebten Platz eine neue Bestmarke. Das Editorial stellt fest,
+dass Go gekommen sei, um zu bleiben.
+
 07.11.2024 - Auf der [FOSDEM 2025](https://fosdem.org/2025/) wird es wieder einen
 Go Developer Room geben. Gestern wurde dazu der
 [Call for Papers](https://lists.fosdem.org/pipermail/fosdem/2024q4/003613.html)
@@ -51,10 +55,6 @@ genutzt werden, wenn die beteiligten Anwendungen dies unterstützen.
 Bei Go ist das seit Go 1.21 mit der Einstellung `GODEBUG=multipathtcp=1` der Fall.
 Laut der [vorläufigen Go 1.24 Release Notes](https://tip.golang.org/doc/go1.24)
 soll die Nutzung von MPTCP ab Go 1.24 für Serverapplikationen zum Default werden.
-
-17.10.2024 - [Portmaster](https://github.com/safing/portmaster) ist ein freier
-(GPLv3) in Go geschriebener Privatsphären-Proxy, der auf verschiedenen
-Netzwerk-Layern arbeitet.
 
 [Alle Nachrichten](News)
 
