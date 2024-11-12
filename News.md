@@ -2,6 +2,11 @@
 
 ## 2024
 
+* 12.11.2024 - Für den Betrieb von Anwendungen in Kubernetes oder auf Docker Hosts
+  wird eine Container Registry benötigt. Zwischen der Minimalimplementierung
+  [Docker Registry v2](https://hub.docker.com/_/registry) und Feature-Monstern wie
+  [Harbor](https://goharbor.io/) platziert sich
+  [Zot Registry](https://zotregistry.dev/) als guter Allrounder.
 * 09.11.2024 - In der November-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
   erreicht Go mit dem siebten Platz eine neue Bestmarke. Das Editorial stellt fest,
   dass Go gekommen sei, um zu bleiben.
