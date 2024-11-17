@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+16.11.2024 - [Go ist 15 Jahre alt](https://go.dev/blog/15years), wenn man die erste 
+öffentliche Version vom November 2009 als Geburtstag ansieht.
+
 12.11.2024 - Für den Betrieb von Anwendungen in Kubernetes oder auf Docker Hosts
 wird eine Container Registry benötigt. Zwischen der Minimalimplementierung
 [Docker Registry v2](https://hub.docker.com/_/registry) und Feature-Monstern wie
@@ -53,14 +56,6 @@ ausführbaren Binärcode in Testdateien versteckte.
 Der Blogbeitrag [Jia Tanning Go Code](https://www.arp242.net/jia-tan-go.html)
 beschreibt, wie sich bei Go-Projekten Code in vermeintlichen Unit Test Dateien
 verstecken lässt.
-
-20.10.2024 - Multipath TCP ist ein seit 2009 entwickelter Standard für die Nutzung
-unabhängiger Pfade zum Failover oder Kanalbündelung bei TCP-Verbindungen.
-Seit [Linux 5.6](https://www.mptcp.dev/) kann MPTCP praktisch konfigurationsfrei
-genutzt werden, wenn die beteiligten Anwendungen dies unterstützen.
-Bei Go ist das seit Go 1.21 mit der Einstellung `GODEBUG=multipathtcp=1` der Fall.
-Laut der [vorläufigen Go 1.24 Release Notes](https://tip.golang.org/doc/go1.24)
-soll die Nutzung von MPTCP ab Go 1.24 für Serverapplikationen zum Default werden.
 
 [Alle Nachrichten](News)
 

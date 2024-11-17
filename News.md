@@ -2,6 +2,8 @@
 
 ## 2024
 
+* 16.11.2024 - [Go ist 15 Jahre alt](https://go.dev/blog/15years), wenn man die erste 
+  öffentliche Version vom November 2009 als Geburtstag ansieht.
 * 12.11.2024 - Für den Betrieb von Anwendungen in Kubernetes oder auf Docker Hosts
   wird eine Container Registry benötigt. Zwischen der Minimalimplementierung
   [Docker Registry v2](https://hub.docker.com/_/registry) und Feature-Monstern wie
