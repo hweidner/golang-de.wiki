@@ -2,6 +2,9 @@
 
 ## 2024
 
+* 29.11.2024 - Mit dem MySQL-protokollkompatiblen
+  [WeScale](https://github.com/wesql/wescale) gibt es wieder eine interessante
+  freie (Apache 2) Datenbanksoftware in Go.
 * 16.11.2024 - [Go ist 15 Jahre alt](https://go.dev/blog/15years), wenn man die erste 
   öffentliche Version vom November 2009 als Geburtstag ansieht.
 * 12.11.2024 - Für den Betrieb von Anwendungen in Kubernetes oder auf Docker Hosts
