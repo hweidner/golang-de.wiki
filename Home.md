@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.12.2024 - Am kommenden Mittwoch (11.12.) wird es ein Sicherheitsupdate für
+das Package [golang.org/x/crypto/ssh](https://pkg.go.dev/golang.org/x/crypto/ssh)
+geben. Darin wird die (wie immer nicht vorab bekannte) Schwachstelle
+[CVE-2024-45337](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45337)
+behoben.
+
 29.11.2024 - Mit dem MySQL-protokollkompatiblen
 [WeScale](https://github.com/wesql/wescale) gibt es wieder eine interessante
 freie (Apache 2) Datenbanksoftware in Go.
@@ -46,20 +52,6 @@ dass Go gekommen sei, um zu bleiben.
 Go Developer Room geben. Gestern wurde dazu der
 [Call for Papers](https://lists.fosdem.org/pipermail/fosdem/2024q4/003613.html)
 veröffentlicht.
-
-05.11.2024 - Der diesjährige
-[GitHub Report](https://github.blog/news-insights/octoverse/octoverse-2024/)
-listet Go auf Platz 10 der meistgenutzten Programmiersprachen und auf Platz 3
-beim Wachstum. Bewertet wird die Anzahl der beitragenden Personen, nicht der
-Beiträge selbst. ([Artikel bei Heise](https://heise.de/-10003572))
-
-29.10.2024 - Anfang des Jahres schlug die
-[XZ-Utils Backdoor](https://en.wikipedia.org/wiki/XZ_Utils_backdoor)
-große Wellen, bei dem ein anonymer Contributor unter dem Pseudonym "Jia Tan"
-ausführbaren Binärcode in Testdateien versteckte.
-Der Blogbeitrag [Jia Tanning Go Code](https://www.arp242.net/jia-tan-go.html)
-beschreibt, wie sich bei Go-Projekten Code in vermeintlichen Unit Test Dateien
-verstecken lässt.
 
 [Alle Nachrichten](News)
 

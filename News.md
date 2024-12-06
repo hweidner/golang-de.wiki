@@ -2,6 +2,11 @@
 
 ## 2024
 
+* 06.12.2024 - Am kommenden Mittwoch (11.12.) wird es ein Sicherheitsupdate für
+  das Package [golang.org/x/crypto/ssh](https://pkg.go.dev/golang.org/x/crypto/ssh)
+  geben. Darin wird die (wie immer nicht vorab bekannte) Schwachstelle
+  [CVE-2024-45337](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45337)
+  behoben.
 * 29.11.2024 - Mit dem MySQL-protokollkompatiblen
   [WeScale](https://github.com/wesql/wescale) gibt es wieder eine interessante
   freie (Apache 2) Datenbanksoftware in Go.
