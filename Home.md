@@ -25,6 +25,15 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+13.12.2024 - Für nächsten Mittwoch (18.12.) ist ein Security Update des Package
+[golang.org/x/net](https://golang.org/x/net) angekündigt. Die darin behobene
+Sicherheitslücke ist
+[CVE-2024-45338](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45338).
+
+13.12.2024 - Seit heute gibt es einen ersten Release Candidate von Go 1.24.
+Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.24) erläutern
+die Neuerungen.
+
 06.12.2024 - Am kommenden Mittwoch (11.12.) wird es ein Sicherheitsupdate für
 das Package [golang.org/x/crypto/ssh](https://pkg.go.dev/golang.org/x/crypto/ssh)
 geben. Darin wird die (wie immer nicht vorab bekannte) Schwachstelle
