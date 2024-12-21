@@ -122,5 +122,5 @@ Implementierungen von Go.
   AWK-Interpreter, geschrieben in Go.
 - [cxgo](https://github.com/gotranspile/cxgo) ist ein Transpiler von C nach Go.
 - [GoJa](https://github.com/dop251/goja) ist eine Javascript Runtime in Go.
-
-
+- [Go+](https://github.com/goplus/gop) ist eine Spracherweiterung, die Go für
+  Schüler, wissenschaftliche Anwendungen und Skripting attraktiver machen soll.
