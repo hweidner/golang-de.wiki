@@ -25,6 +25,16 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+28.12.2024 - GNU parallel ist ein nützliches Hilfsmittel zur nebenläufigen
+Ausführung von Jobs, gilt aber als komplex und wenig performant. Mit
+[concur](https://github.com/ewosborne/concur) gibt es eine in Go geschriebene
+Alternative.
+
+27.12.2024 - Letzte Woche wurden die
+[Ergebnisse der Go Entwicklerbefragung 2024](https://go.dev/blog/survey2024-h2-results)
+veröffentlicht. Die Fragen bezogen sich erstmals stark auf den Einsatz von KI
+und LLMs.
+
 13.12.2024 - Für nächsten Mittwoch (18.12.) ist ein Security Update des Package
 [golang.org/x/net](https://golang.org/x/net) angekündigt. Die darin behobene
 Sicherheitslücke ist
@@ -43,19 +53,6 @@ behoben.
 29.11.2024 - Mit dem MySQL-protokollkompatiblen
 [WeScale](https://github.com/wesql/wescale) gibt es wieder eine interessante
 freie (Apache 2) Datenbanksoftware in Go.
-
-16.11.2024 - [Go ist 15 Jahre alt](https://go.dev/blog/15years), wenn man die erste 
-öffentliche Version vom November 2009 als Geburtstag ansieht.
-
-12.11.2024 - Für den Betrieb von Anwendungen in Kubernetes oder auf Docker Hosts
-wird eine Container Registry benötigt. Zwischen der Minimalimplementierung
-[Docker Registry v2](https://hub.docker.com/_/registry) und Feature-Monstern wie
-[Harbor](https://goharbor.io/) platziert sich
-[Zot Registry](https://zotregistry.dev/) als guter Allrounder.
-
-09.11.2024 - In der November-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
-erreicht Go mit dem siebten Platz eine neue Bestmarke. Das Editorial stellt fest,
-dass Go gekommen sei, um zu bleiben.
 
 07.11.2024 - Auf der [FOSDEM 2025](https://fosdem.org/2025/) wird es wieder einen
 Go Developer Room geben. Gestern wurde dazu der

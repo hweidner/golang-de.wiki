@@ -2,6 +2,14 @@
 
 ## 2024
 
+* 28.12.2024 - GNU parallel ist ein nützliches Hilfsmittel zur nebenläufigen
+  Ausführung von Jobs, gilt aber als komplex und wenig performant. Mit
+  [concur](https://github.com/ewosborne/concur) gibt es eine in Go geschriebene
+  Alternative.
+* 27.12.2024 - Letzte Woche wurden die
+  [Ergebnisse der Go Entwicklerbefragung 2024](https://go.dev/blog/survey2024-h2-results)
+  veröffentlicht. Die Fragen bezogen sich erstmals stark auf den Einsatz von KI
+  und LLMs.
 * 13.12.2024 - Für nächsten Mittwoch (18.12.) ist ein Security Update des Package
   [golang.org/x/net](https://golang.org/x/net) angekündigt. Die darin behobene
   Sicherheitslücke ist
