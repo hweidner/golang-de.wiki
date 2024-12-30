@@ -25,6 +25,17 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+30.12.2024 - Zum [Go Devroom](https://fosdem.org/2025/schedule/track/go/)
+auf der [FOSDEM 2025](https://fosdem.org/2025/) wurde das Vortragsprogramm
+bekannt gegeben.
+
+30.12.2024 - Im Februar soll Go 1.24 veröffentlicht werden. Eine
+[Präsentation](https://docs.google.com/presentation/d/1jvc0RzrshOOjkeEnsyea2jwjs_zVOcyETG558pqPOK0/edit#slide=id.g550f852d27_228_0)
+gibt eine Übersicht über die neuen Features und Änderungen. Ein
+[Blogbeitrag](https://golangnugget.com/p/what-to-expect-from-go-1-24-part-1)
+beschreibt die Hintergründe zu Type Aliases und Tool-Abhängigkeiten,
+weitere Teile sollen folgen.
+
 28.12.2024 - GNU parallel ist ein nützliches Hilfsmittel zur nebenläufigen
 Ausführung von Jobs, gilt aber als komplex und wenig performant. Mit
 [concur](https://github.com/ewosborne/concur) gibt es eine in Go geschriebene
@@ -49,15 +60,6 @@ das Package [golang.org/x/crypto/ssh](https://pkg.go.dev/golang.org/x/crypto/ssh
 geben. Darin wird die (wie immer nicht vorab bekannte) Schwachstelle
 [CVE-2024-45337](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45337)
 behoben.
-
-29.11.2024 - Mit dem MySQL-protokollkompatiblen
-[WeScale](https://github.com/wesql/wescale) gibt es wieder eine interessante
-freie (Apache 2) Datenbanksoftware in Go.
-
-07.11.2024 - Auf der [FOSDEM 2025](https://fosdem.org/2025/) wird es wieder einen
-Go Developer Room geben. Gestern wurde dazu der
-[Call for Papers](https://lists.fosdem.org/pipermail/fosdem/2024q4/003613.html)
-veröffentlicht.
 
 [Alle Nachrichten](News)
 
