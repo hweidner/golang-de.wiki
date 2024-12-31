@@ -124,5 +124,5 @@ Implementierungen von Go.
 - [GoJa](https://github.com/dop251/goja) ist eine Javascript Runtime in Go.
 - [Go+](https://github.com/goplus/gop) ist eine Spracherweiterung, die Go für
   Schüler, wissenschaftliche Anwendungen und Skripting attraktiver machen soll.
-- [Elvsh](https://elv.sh/) ist eine in Go geschriebene Shell.
+- [Elvish](https://elv.sh/) ist eine in Go geschriebene Shell.
 
