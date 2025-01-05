@@ -266,6 +266,11 @@ englisch).
 - [Faster Python with Go shared objects (the easy way)](https://blog.kchung.co/faster-python-with-go-shared-objects/)
 - [Writing a Simple CLI Program: Python vs Go](https://dev.to/jidicula/writing-a-simple-cli-program-python-vs-go-59kf)
 - Video: [Why I Switched from Python to Go Lang for AI Deployment](https://www.youtube.com/watch?v=WEVO_KJtZys)
+- [Go vs. Python: Web Service Performance](https://medium.com/@dmytro.misik/go-vs-python-web-service-performance-1e5c16dbde76)
+  vergleicht die Performance einer Web API, die mit einer selbst geschriebenen iterativen Quicksort
+  Implementierung Arrays sortiert.
+  Als Web Frameworks werden [FastAPI](https://fastapi.tiangolo.com/) und [GoFiber](https://gofiber.io/) verwendet,
+  getestet wird mit dem [K6 Test Framework](https://k6.io/) der Grafana Labs.
 
 ## Ruby
 
