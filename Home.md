@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+09.01.2025 - Am kommenden Montag (13.1.) soll es ein Security Update für das
+Package [github.com/golang/glog](github.com/golang/glog), einer Logging Library,
+geben, in dem die Sicherheitsschwäche
+[CVE-2024-45339](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45339)
+behoben wird.
+
 30.12.2024 - Zum [Go Devroom](https://fosdem.org/2025/schedule/track/go/)
 auf der [FOSDEM 2025](https://fosdem.org/2025/) wurde das Vortragsprogramm
 bekannt gegeben.
@@ -45,21 +51,6 @@ Alternative.
 [Ergebnisse der Go Entwicklerbefragung 2024](https://go.dev/blog/survey2024-h2-results)
 veröffentlicht. Die Fragen bezogen sich erstmals stark auf den Einsatz von KI
 und LLMs.
-
-13.12.2024 - Für nächsten Mittwoch (18.12.) ist ein Security Update des Package
-[golang.org/x/net](https://golang.org/x/net) angekündigt. Die darin behobene
-Sicherheitslücke ist
-[CVE-2024-45338](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45338).
-
-13.12.2024 - Seit heute gibt es einen ersten Release Candidate von Go 1.24.
-Die [vorläufigen Release Notes](https://tip.golang.org/doc/go1.24) erläutern
-die Neuerungen.
-
-06.12.2024 - Am kommenden Mittwoch (11.12.) wird es ein Sicherheitsupdate für
-das Package [golang.org/x/crypto/ssh](https://pkg.go.dev/golang.org/x/crypto/ssh)
-geben. Darin wird die (wie immer nicht vorab bekannte) Schwachstelle
-[CVE-2024-45337](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45337)
-behoben.
 
 [Alle Nachrichten](News)
 

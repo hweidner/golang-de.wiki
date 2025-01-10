@@ -1,5 +1,13 @@
 # Aktuelles über Go
 
+## 2025
+
+* 09.01.2025 - Am kommenden Montag (13.1.) soll es ein Security Update für das
+  Package [github.com/golang/glog](github.com/golang/glog), einer Logging Library,
+  geben, in dem die Sicherheitsschwäche
+  [CVE-2024-45339](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45339)
+  behoben wird.
+
 ## 2024
 
 * 30.12.2024 - Zum [Go Devroom](https://fosdem.org/2025/schedule/track/go/)
