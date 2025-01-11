@@ -2,6 +2,8 @@
 
 ## 2025
 
+* 11.01.2025 - [boring](https://github.com/alebeck/boring) ist ein in Go geschriebenes
+  Management-Tool für SSH Tunnels.
 * 09.01.2025 - Am kommenden Montag (13.1.) soll es ein Security Update für das
   Package [github.com/golang/glog](github.com/golang/glog), einer Logging Library,
   geben, in dem die Sicherheitsschwäche
