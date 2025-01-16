@@ -2,6 +2,12 @@
 
 ## 2025
 
+* 16.01.2025 - Heute wurden Go 1.23.5 und 1.22.11 freigegeben. Diese enthalten
+  Fixes zu den beiden Sicherheitsproblemen
+  [CVE-2024-45341](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45341) und
+  [CVE-2024-45336](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45336).
+  Zudem gibt es einen zweiten Release Candidate für Go 1.24, das Mitte Februar
+  finalisiert werden soll.
 * 11.01.2025 - [boring](https://github.com/alebeck/boring) ist ein in Go geschriebenes
   Management-Tool für SSH Tunnels.
 * 09.01.2025 - Am kommenden Montag (13.1.) soll es ein Security Update für das

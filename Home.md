@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+16.01.2025 - Heute wurden Go 1.23.5 und 1.22.11 freigegeben. Diese enthalten
+Fixes zu den beiden Sicherheitsproblemen
+[CVE-2024-45341](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45341) und
+[CVE-2024-45336](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45336).
+Zudem gibt es einen zweiten Release Candidate für Go 1.24, das Mitte Februar
+finalisiert werden soll.
+
 11.01.2025 - [boring](https://github.com/alebeck/boring) ist ein in Go geschriebenes
 Management-Tool für SSH Tunnels.
 
@@ -49,11 +56,6 @@ weitere Teile sollen folgen.
 Ausführung von Jobs, gilt aber als komplex und wenig performant. Mit
 [concur](https://github.com/ewosborne/concur) gibt es eine in Go geschriebene
 Alternative.
-
-27.12.2024 - Letzte Woche wurden die
-[Ergebnisse der Go Entwicklerbefragung 2024](https://go.dev/blog/survey2024-h2-results)
-veröffentlicht. Die Fragen bezogen sich erstmals stark auf den Einsatz von KI
-und LLMs.
 
 [Alle Nachrichten](News)
 
