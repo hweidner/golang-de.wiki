@@ -2,6 +2,9 @@
 
 ## 2025
 
+* 19.01.2025 - In der Januar-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
+  behält Go seinen stabilen siebten Platz. Programmiersprache des Jahres 2024 ist Python
+  mit über 9% Wachsum gegenüber dem Januar 2024, mit 1,24% belegt Go hier den vierten Platz.
 * 16.01.2025 - Heute wurden Go 1.23.5 und 1.22.11 freigegeben. Diese enthalten
   Fixes zu den beiden Sicherheitsproblemen
   [CVE-2024-45341](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45341) und

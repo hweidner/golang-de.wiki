@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+19.01.2025 - In der Januar-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
+behält Go seinen stabilen siebten Platz. Programmiersprache des Jahres 2024 ist Python
+mit über 9% Wachsum gegenüber dem Januar 2024, mit 1,24% belegt Go hier den vierten Platz.
+
 16.01.2025 - Heute wurden Go 1.23.5 und 1.22.11 freigegeben. Diese enthalten
 Fixes zu den beiden Sicherheitsproblemen
 [CVE-2024-45341](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45341) und
@@ -51,11 +55,6 @@ gibt eine Übersicht über die neuen Features und Änderungen. Ein
 [Blogbeitrag](https://golangnugget.com/p/what-to-expect-from-go-1-24-part-1)
 beschreibt die Hintergründe zu Type Aliases und Tool-Abhängigkeiten,
 weitere Teile sollen folgen.
-
-28.12.2024 - GNU parallel ist ein nützliches Hilfsmittel zur nebenläufigen
-Ausführung von Jobs, gilt aber als komplex und wenig performant. Mit
-[concur](https://github.com/ewosborne/concur) gibt es eine in Go geschriebene
-Alternative.
 
 [Alle Nachrichten](News)
 
