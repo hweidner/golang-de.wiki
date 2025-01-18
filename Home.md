@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+19.01.2025 - [Karmada](https://karmada.io/) ist ein Open Source (Apache 2.0 Lizenz)
+Tool zur Verteilung von Anwendungen auf mehrere Kubernetes Cluster.
+
 19.01.2025 - In der Januar-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
 behält Go seinen stabilen siebten Platz. Programmiersprache des Jahres 2024 ist Python
 mit über 9% Wachsum gegenüber dem Januar 2024, mit 1,24% belegt Go hier den vierten Platz.
