@@ -2,6 +2,11 @@
 
 ## 2025
 
+* 19.01.2025 - Der zweite Teil der Serie
+  [What To Expect From Go 1.24](https://golangnugget.com/p/what-to-expect-from-go-1-24-part-2-finializer-and-weak-pointers)
+  beshäftigt sich mit zwei Neuerungen in der Standard Library: runtime.AddCleanup()
+  als Alternative zum Finalizer für Go Objekte und Weak Pointer für Objekte, die vom
+  Garbage Collector weggeräumt werden können.
 * 19.01.2025 - [Karmada](https://karmada.io/) ist ein Open Source (Apache 2.0 Lizenz)
   Tool zur Verteilung von Anwendungen auf mehrere Kubernetes Cluster.
 * 19.01.2025 - In der Januar-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
