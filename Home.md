@@ -27,7 +27,7 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 19.01.2025 - Der zweite Teil der Serie
 [What To Expect From Go 1.24](https://golangnugget.com/p/what-to-expect-from-go-1-24-part-2-finializer-and-weak-pointers)
-beshäftigt sich mit zwei Neuerungen in der Standard Library: runtime.AddCleanup()
+beschäftigt sich mit zwei Neuerungen in der Standard Library: runtime.AddCleanup()
 als Alternative zum Finalizer für Go Objekte und Weak Pointer für Objekte, die vom
 Garbage Collector weggeräumt werden können.
 
@@ -57,13 +57,6 @@ behoben wird.
 30.12.2024 - Zum [Go Devroom](https://fosdem.org/2025/schedule/track/go/)
 auf der [FOSDEM 2025](https://fosdem.org/2025/) wurde das Vortragsprogramm
 bekannt gegeben.
-
-30.12.2024 - Im Februar soll Go 1.24 veröffentlicht werden. Eine
-[Präsentation](https://docs.google.com/presentation/d/1jvc0RzrshOOjkeEnsyea2jwjs_zVOcyETG558pqPOK0/edit#slide=id.g550f852d27_228_0)
-gibt eine Übersicht über die neuen Features und Änderungen. Ein
-[Blogbeitrag](https://golangnugget.com/p/what-to-expect-from-go-1-24-part-1)
-beschreibt die Hintergründe zu Type Aliases und Tool-Abhängigkeiten,
-weitere Teile sollen folgen.
 
 [Alle Nachrichten](News)
 
