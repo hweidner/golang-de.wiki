@@ -25,8 +25,8 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
-Der dritte Release Candidate für Go 1.24 soll am kommenden Mittwoch (5.2.)
-veröffentlicht werden. Darin wird der sicherheitskritische Fehler
+31.01.2024 - Der dritte Release Candidate für Go 1.24 soll am kommenden Mittwoch
+(5.2.) veröffentlicht werden. Darin wird der sicherheitskritische Fehler
 [CVE-2024-45341](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45341)
 behoben, der nur in den ersten beiden Go 1.24 RC Versionen vorhanden ist.
 
