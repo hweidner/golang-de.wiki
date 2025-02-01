@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+Der dritte Release Candidate für Go 1.24 soll am kommenden Mittwoch (5.2.)
+veröffentlicht werden. Darin wird der sicherheitskritische Fehler
+[CVE-2024-45341](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45341)
+behoben, der nur in den ersten beiden Go 1.24 RC Versionen vorhanden ist.
+
 19.01.2025 - Der zweite Teil der Serie
 [What To Expect From Go 1.24](https://golangnugget.com/p/what-to-expect-from-go-1-24-part-2-finializer-and-weak-pointers)
 beschäftigt sich mit zwei Neuerungen in der Standard Library: runtime.AddCleanup()
@@ -44,15 +49,6 @@ Fixes zu den beiden Sicherheitsproblemen
 [CVE-2024-45336](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45336).
 Zudem gibt es einen zweiten Release Candidate für Go 1.24, das Mitte Februar
 finalisiert werden soll.
-
-11.01.2025 - [boring](https://github.com/alebeck/boring) ist ein in Go geschriebenes
-Management-Tool für SSH Tunnels.
-
-09.01.2025 - Am kommenden Montag (13.1.) soll es ein Security Update für das
-Package [github.com/golang/glog](github.com/golang/glog), einer Logging Library,
-geben, in dem die Sicherheitsschwäche
-[CVE-2024-45339](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45339)
-behoben wird.
 
 30.12.2024 - Zum [Go Devroom](https://fosdem.org/2025/schedule/track/go/)
 auf der [FOSDEM 2025](https://fosdem.org/2025/) wurde das Vortragsprogramm

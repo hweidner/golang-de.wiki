@@ -2,6 +2,10 @@
 
 ## 2025
 
+* Der dritte Release Candidate für Go 1.24 soll am kommenden Mittwoch (5.2.)
+  veröffentlicht werden. Darin wird der sicherheitskritische Fehler
+  [CVE-2024-45341](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45341)
+  behoben, der nur in den ersten beiden Go 1.24 RC Versionen vorhanden ist.
 * 19.01.2025 - Der zweite Teil der Serie
   [What To Expect From Go 1.24](https://golangnugget.com/p/what-to-expect-from-go-1-24-part-2-finializer-and-weak-pointers)
   beschäftigt sich mit zwei Neuerungen in der Standard Library: runtime.AddCleanup()
