@@ -25,7 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
-31.01.2024 - Der dritte Release Candidate für Go 1.24 soll am kommenden Mittwoch
+11.02.2025 - Soeben wurde [Go 1.24](https://go.dev/doc/go1.24) freigegeben.
+
+31.01.2025 - Der dritte Release Candidate für Go 1.24 soll am kommenden Mittwoch
 (5.2.) veröffentlicht werden. Darin wird der sicherheitskritische Fehler
 [CVE-2024-45341](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45341)
 behoben, der nur in den ersten beiden Go 1.24 RC Versionen vorhanden ist.
@@ -49,10 +51,6 @@ Fixes zu den beiden Sicherheitsproblemen
 [CVE-2024-45336](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45336).
 Zudem gibt es einen zweiten Release Candidate für Go 1.24, das Mitte Februar
 finalisiert werden soll.
-
-30.12.2024 - Zum [Go Devroom](https://fosdem.org/2025/schedule/track/go/)
-auf der [FOSDEM 2025](https://fosdem.org/2025/) wurde das Vortragsprogramm
-bekannt gegeben.
 
 [Alle Nachrichten](News)
 
