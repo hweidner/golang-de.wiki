@@ -26,6 +26,7 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 ## News
 
 11.02.2025 - Soeben wurde [Go 1.24](https://go.dev/doc/go1.24) freigegeben.
+([Pressemeldung von Heise](https://heise.de/-10280985))
 
 31.01.2025 - Der dritte Release Candidate für Go 1.24 soll am kommenden Mittwoch
 (5.2.) veröffentlicht werden. Darin wird der sicherheitskritische Fehler
@@ -44,13 +45,6 @@ Tool zur Verteilung von Anwendungen auf mehrere Kubernetes Cluster.
 19.01.2025 - In der Januar-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
 behält Go seinen stabilen siebten Platz. Programmiersprache des Jahres 2024 ist Python
 mit über 9% Wachsum gegenüber dem Januar 2024, mit 1,24% belegt Go hier den vierten Platz.
-
-16.01.2025 - Heute wurden Go 1.23.5 und 1.22.11 freigegeben. Diese enthalten
-Fixes zu den beiden Sicherheitsproblemen
-[CVE-2024-45341](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45341) und
-[CVE-2024-45336](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45336).
-Zudem gibt es einen zweiten Release Candidate für Go 1.24, das Mitte Februar
-finalisiert werden soll.
 
 [Alle Nachrichten](News)
 

@@ -3,6 +3,7 @@
 ## 2025
 
 * 11.02.2025 - Soeben wurde [Go 1.24](https://go.dev/doc/go1.24) freigegeben.
+  ([Pressemeldung von Heise](https://heise.de/-10280985))
 * 31.01.2025 - Der dritte Release Candidate für Go 1.24 soll am kommenden Mittwoch
   (5.2.) veröffentlicht werden. Darin wird der sicherheitskritische Fehler
   [CVE-2024-45341](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45341)
