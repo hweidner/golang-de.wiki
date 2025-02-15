@@ -165,6 +165,7 @@ englisch).
   [Part 2](https://dev.to/kaleman15/from-javascript-to-go-ii-4cmo)
 - [Moving From NodeJs To Go – Doing More, Faster For
   Less](https://similarweb.engineering/moving-from-nodejs-to-go-doing-more-faster-for-less/)
+- [We Replaced Our React Frontend with Go and WebAssembly](https://dagger.io/blog/replaced-react-with-go)
 
 ## Kotlin
 

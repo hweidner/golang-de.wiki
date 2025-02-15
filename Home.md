@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+15.02.2025 - Der Telemetrie-Betreiber [dagger.io](https://dagger.io/)
+berichtet in seinem Blog von der Migration seiner Web-Frontends auf
+[Go und Web Assembly](https://dagger.io/blog/replaced-react-with-go).
+
 11.02.2025 - Soeben wurde [Go 1.24](https://go.dev/doc/go1.24) freigegeben.
 ([Pressemeldung von Heise](https://heise.de/-10280985))
 
