@@ -25,7 +25,16 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
-15.02.2025 - Der Telemetrie-Betreiber [dagger.io](https://dagger.io/)
+19.02.2025 - Am nächsten Montag (24.2.) werden neue Versionen der Packages
+[golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh) und
+[golang.org/x/uaoth2/jws](https://golang.org/x/uaoth2/jws)
+veröffentlicht, in denen die Sicherheitsschwächen
+[CVE-2025-22869](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22869)
+respektive
+[CVE-2025-22868](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22868)
+beseitigt werden.
+
+15.02.2025 - Der Telemetrie-Anbieter dagger.io
 berichtet in seinem Blog von der Migration seiner Web-Frontends auf
 [Go und Web Assembly](https://dagger.io/blog/replaced-react-with-go).
 
@@ -42,13 +51,6 @@ behoben, der nur in den ersten beiden Go 1.24 RC Versionen vorhanden ist.
 beschäftigt sich mit zwei Neuerungen in der Standard Library: runtime.AddCleanup()
 als Alternative zum Finalizer für Go Objekte und Weak Pointer für Objekte, die vom
 Garbage Collector weggeräumt werden können.
-
-19.01.2025 - [Karmada](https://karmada.io/) ist ein Open Source (Apache 2.0 Lizenz)
-Tool zur Verteilung von Anwendungen auf mehrere Kubernetes Cluster.
-
-19.01.2025 - In der Januar-Ausgabe des [Tiobe-Index](https://www.tiobe.com/tiobe-index/)
-behält Go seinen stabilen siebten Platz. Programmiersprache des Jahres 2024 ist Python
-mit über 9% Wachsum gegenüber dem Januar 2024, mit 1,24% belegt Go hier den vierten Platz.
 
 [Alle Nachrichten](News)
 

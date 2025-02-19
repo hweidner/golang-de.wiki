@@ -2,7 +2,15 @@
 
 ## 2025
 
-* 15.02.2025 - Der Telemetrie-Betreiber [dagger.io](https://dagger.io/)
+* 19.02.2025 - Am nächsten Montag (24.2.) werden neue Versionen der Packages
+  [golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh) und
+  [golang.org/x/uaoth2/jws](https://golang.org/x/uaoth2/jws)
+  veröffentlicht, in denen die Sicherheitsschwächen
+  [CVE-2025-22869](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22869)
+  respektive
+  [CVE-2025-22868](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22868)
+  beseitigt werden.
+* 15.02.2025 - Der Telemetrie-Anbieter dagger.io
   berichtet in seinem Blog von der Migration seiner Web-Frontends auf
   [Go und Web Assembly](https://dagger.io/blog/replaced-react-with-go).
 * 11.02.2025 - Soeben wurde [Go 1.24](https://go.dev/doc/go1.24) freigegeben.
