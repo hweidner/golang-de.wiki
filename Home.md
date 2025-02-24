@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+24.02.2025 - IRC ist eine der ältesten Chat-Standards im Internet.
+Mit [ErGo](https://github.com/ergochat/ergo) steht ein moderner, in Go
+geschriebener Server zur Verfügung.
+
 19.02.2025 - Am nächsten Montag (24.2.) werden neue Versionen der Packages
 [golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh) und
 [golang.org/x/uaoth2/jws](https://golang.org/x/uaoth2/jws)
@@ -40,17 +44,6 @@ berichtet in seinem Blog von der Migration seiner Web-Frontends auf
 
 11.02.2025 - Soeben wurde [Go 1.24](https://go.dev/doc/go1.24) freigegeben.
 ([Pressemeldung von Heise](https://heise.de/-10280985))
-
-31.01.2025 - Der dritte Release Candidate für Go 1.24 soll am kommenden Mittwoch
-(5.2.) veröffentlicht werden. Darin wird der sicherheitskritische Fehler
-[CVE-2024-45341](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-45341)
-behoben, der nur in den ersten beiden Go 1.24 RC Versionen vorhanden ist.
-
-19.01.2025 - Der zweite Teil der Serie
-[What To Expect From Go 1.24](https://golangnugget.com/p/what-to-expect-from-go-1-24-part-2-finializer-and-weak-pointers)
-beschäftigt sich mit zwei Neuerungen in der Standard Library: runtime.AddCleanup()
-als Alternative zum Finalizer für Go Objekte und Weak Pointer für Objekte, die vom
-Garbage Collector weggeräumt werden können.
 
 [Alle Nachrichten](News)
 

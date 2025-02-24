@@ -2,6 +2,9 @@
 
 ## 2025
 
+* 24.02.2025 - IRC ist eine der ältesten Chat-Standards im Internet.
+  Mit [ErGo](https://github.com/ergochat/ergo) steht ein moderner, in Go
+  geschriebener Server zur Verfügung.
 * 19.02.2025 - Am nächsten Montag (24.2.) werden neue Versionen der Packages
   [golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh) und
   [golang.org/x/uaoth2/jws](https://golang.org/x/uaoth2/jws)
