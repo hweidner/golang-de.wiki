@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+25.02.2025 - Die Filesharing- und Kollaborationsplattform
+[OpenCloud](https://github.com/opencloud-eu) wurde in Version 1.0 unter der
+Apache 2 Lizenz veröffentlicht. OpenCloud ist ein Fork von
+[ownCloud infinite scale (oCIS)](https://owncloud.dev/ocis/),
+einer vollständigen Neuimplementierung von ownCloud in Go auf Basis von
+Microservices.
+
 24.02.2025 - IRC ist eine der ältesten Chat-Standards im Internet.
 Mit [ErGo](https://github.com/ergochat/ergo) steht ein moderner, in Go
 geschriebener Server zur Verfügung.
