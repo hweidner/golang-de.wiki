@@ -2,6 +2,13 @@
 
 ## 2025
 
+* 28.02.2025 - Am kommenden Dienstag (4.3.) sollen Go 1.24.1 und 1.23.7 sowie
+  neue Versionen der Packages
+  [golang.org/x/net/proxy](https://pkg.go.dev/golang.org/x/net/proxy) und
+  [golang.org/x/net/http/httpproxy](https://pkg.go.dev/golang.org/x/net/http/httpproxy)
+  erscheinen. Darin wird die Sicherheitslücke
+  [CVE-2025-22870](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22870)
+  behoben.
 * 25.02.2025 - Die Filesharing- und Kollaborationsplattform
   [OpenCloud](https://github.com/opencloud-eu) wurde in Version 1.0 unter der
   Apache 2 Lizenz veröffentlicht. OpenCloud ist ein Fork von
