@@ -315,6 +315,7 @@ englisch).
 - [Go vs. Rust - Different horses for different courses](https://blog.digitalnephology.com/2021/11/22/go-vs-rust-different-horses-for-different-courses/)
 - [Rust Versus Go - Which Is My Preferred Language?](https://medium.com/pragmatic-programmers/rust-versus-go-ac4a30cb7033)
 - [Rust vs Go in 2024](https://bitfieldconsulting.com/posts/rust-vs-go)
+- [Rust vs. Go](https://medium.com/@mcgeehan/rust-vs-go-cdb75665047c)
 
 ## Scala
 
