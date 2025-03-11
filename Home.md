@@ -25,6 +25,21 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+10.03.2025 - Auf den Chemnitzer Linuxtagen am 22./23. März gibt es mit
+[Programmiersprache Golang: Langweilig und
+produktiv](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/281)
+einen Vortrag über Go.
+Weitere Vorträge betreffen in Go geschriebene Software, etwa
+[OpenCloud: Exzellentes
+File-Management](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/364),
+[Backups mit Restic und
+resticprofile](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/141),
+[Incus – ein System Container und Virtual Machine
+Manager](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/299)
+und
+[Kubernetes ist genial, aber ggf. brauche ich es gar
+nicht?](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/280)
+
 28.02.2025 - Am kommenden Dienstag (4.3.) sollen Go 1.24.1 und 1.23.7 sowie
 neue Versionen der Packages
 [golang.org/x/net/proxy](https://pkg.go.dev/golang.org/x/net/proxy) und
@@ -43,19 +58,6 @@ Microservices.
 24.02.2025 - IRC ist eine der ältesten Chat-Standards im Internet.
 Mit [ErGo](https://github.com/ergochat/ergo) steht ein moderner, in Go
 geschriebener Server zur Verfügung.
-
-19.02.2025 - Am nächsten Montag (24.2.) werden neue Versionen der Packages
-[golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh) und
-[golang.org/x/uaoth2/jws](https://golang.org/x/uaoth2/jws)
-veröffentlicht, in denen die Sicherheitsschwächen
-[CVE-2025-22869](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22869)
-respektive
-[CVE-2025-22868](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22868)
-beseitigt werden.
-
-15.02.2025 - Der Telemetrie-Anbieter dagger.io
-berichtet in seinem Blog von der Migration seiner Web-Frontends auf
-[Go und Web Assembly](https://dagger.io/blog/replaced-react-with-go).
 
 [Alle Nachrichten](News)
 

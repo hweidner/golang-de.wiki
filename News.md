@@ -2,6 +2,20 @@
 
 ## 2025
 
+* 10.03.2025 - Auf den Chemnitzer Linuxtagen am 22./23. März gibt es mit
+  [Programmiersprache Golang: Langweilig und
+  produktiv](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/281)
+  einen Vortrag über Go.
+  Weitere Vorträge betreffen in Go geschriebene Software, etwa
+  [OpenCloud: Exzellentes
+  File-Management](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/364),
+  [Backups mit Restic und
+  resticprofile](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/141),
+  [Incus – ein System Container und Virtual Machine
+  Manager](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/299)
+  und
+  [Kubernetes ist genial, aber ggf. brauche ich es gar
+  nicht?](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/280)
 * 28.02.2025 - Am kommenden Dienstag (4.3.) sollen Go 1.24.1 und 1.23.7 sowie
   neue Versionen der Packages
   [golang.org/x/net/proxy](https://pkg.go.dev/golang.org/x/net/proxy) und
