@@ -2,6 +2,14 @@
 
 ## 2025
 
+* 19.03.2025 - Ein
+  [Erfahrungsbericht](https://medium.com/@utsavmadaan823/how-we-slashed-api-response-times-by-50-with-go-compiler-optimizations-3c2592c2d241)
+  auf Medium.com beschreibt Optimierungen an einem Web Service durch Tuning von
+  Go-Compiler und Speichernutzung.
+* 18.03.2025 - Heise [berichtet](https://heise.de/-10312947) und
+  [kommentiert](https://heise.de/-10317343) den Plan von Microsoft, den
+  Compiler und Language Server für Typescript von Javascript nach Go zu
+  portieren und ihn dadurch um Faktor 10 zu beschleunigen.
 * 10.03.2025 - Auf den Chemnitzer Linuxtagen am 22./23. März gibt es mit
   [Programmiersprache Golang: Langweilig und
   produktiv](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/281)

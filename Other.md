@@ -166,6 +166,11 @@ englisch).
 - [Moving From NodeJs To Go – Doing More, Faster For
   Less](https://similarweb.engineering/moving-from-nodejs-to-go-doing-more-faster-for-less/)
 - [We Replaced Our React Frontend with Go and WebAssembly](https://dagger.io/blog/replaced-react-with-go)
+- Artikel [TypeScript zehnmal schneller: Microsofts Pläne für die Programmiersprache](https://heise.de/-10312947)
+  und Kommentar
+  [Microsoft beerdigt TypeScript – und erfindet es in Go neu: Warum?](https://heise.de/-10317343) zu den
+  Plänen von Microsoft, den Typescipt-Compiler und Language Server von bisher Javacript nach Go
+  zu portieren und ihn dadurch um Faktor 10 zu beschleunigen.
 
 ## Kotlin
 
