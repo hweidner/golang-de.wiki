@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+22.03.2025 - Hashicorp Vault ist ein verbreitetes Tool zur Verwaltung von
+Credentials und PKI Secrets. Wegen der Lizenzänderung wurde der Fork
+[OpenBAO](https://openbao.org/) auf Basis der letzten freien Vault-Version
+(unter MPL 2 Lizenz) gestartet.
+
 21.03.2025 - In einem
 [Blogbeitrag](https://packagemain.tech/p/different-ways-of-working-with-sql)
 werden die verschiedenen Möglichkeiten, in Go mit SQL Datenbanken zu arbeiten,
@@ -54,14 +59,6 @@ Manager](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/299)
 und
 [Kubernetes ist genial, aber ggf. brauche ich es gar
 nicht?](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/280)
-
-28.02.2025 - Am kommenden Dienstag (4.3.) sollen Go 1.24.1 und 1.23.7 sowie
-neue Versionen der Packages
-[golang.org/x/net/proxy](https://pkg.go.dev/golang.org/x/net/proxy) und
-[golang.org/x/net/http/httpproxy](https://pkg.go.dev/golang.org/x/net/http/httpproxy)
-erscheinen. Darin wird die Sicherheitslücke
-[CVE-2025-22870](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22870)
-behoben.
 
 [Alle Nachrichten](News)
 

@@ -2,6 +2,10 @@
 
 ## 2025
 
+* 22.03.2025 - Hashicorp Vault ist ein verbreitetes Tool zur Verwaltung von
+  Credentials und PKI Secrets. Wegen der Lizenzänderung wurde der Fork
+  [OpenBAO](https://openbao.org/) auf Basis der letzten freien Vault-Version
+  (unter MPL 2 Lizenz) gestartet.
 * 21.03.2025 - In einem
   [Blogbeitrag](https://packagemain.tech/p/different-ways-of-working-with-sql)
   werden die verschiedenen Möglichkeiten, in Go mit SQL Datenbanken zu arbeiten,
