@@ -2,6 +2,10 @@
 
 ## 2025
 
+* 21.03.2025 - In einem
+  [Blogbeitrag](https://packagemain.tech/p/different-ways-of-working-with-sql)
+  werden die verschiedenen Möglichkeiten, in Go mit SQL Datenbanken zu arbeiten,
+  erläutert.
 * 19.03.2025 - Ein
   [Erfahrungsbericht](https://medium.com/@utsavmadaan823/how-we-slashed-api-response-times-by-50-with-go-compiler-optimizations-3c2592c2d241)
   auf Medium.com beschreibt Optimierungen an einem Web Service durch Tuning von

@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+21.03.2025 - In einem
+[Blogbeitrag](https://packagemain.tech/p/different-ways-of-working-with-sql)
+werden die verschiedenen Möglichkeiten, in Go mit SQL Datenbanken zu arbeiten,
+erläutert.
+
 19.03.2025 - Ein
 [Erfahrungsbericht](https://medium.com/@utsavmadaan823/how-we-slashed-api-response-times-by-50-with-go-compiler-optimizations-3c2592c2d241)
 auf Medium.com beschreibt Optimierungen an einem Web Service durch Tuning von
@@ -57,13 +62,6 @@ neue Versionen der Packages
 erscheinen. Darin wird die Sicherheitslücke
 [CVE-2025-22870](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22870)
 behoben.
-
-25.02.2025 - Die Filesharing- und Kollaborationsplattform
-[OpenCloud](https://github.com/opencloud-eu) wurde in Version 1.0 unter der
-Apache 2 Lizenz veröffentlicht. OpenCloud ist ein Fork von
-[ownCloud infinite scale (oCIS)](https://owncloud.dev/ocis/),
-einer vollständigen Neuimplementierung von ownCloud in Go auf Basis von
-Microservices.
 
 [Alle Nachrichten](News)
 
