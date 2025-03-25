@@ -2,6 +2,11 @@
 
 ## 2025
 
+* 25.03.2025 - Am kommenden Donnerstag (27.3.) wird es ein Security Update für
+  das Package [golang.org/x/net/html](https://golang.org/x/net/html) geben, um
+  das Sicherheitsproblem
+  [CVE-2025-22872](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22872)
+  zu beseitigen.
 * 22.03.2025 - Hashicorp Vault ist ein verbreitetes Tool zur Verwaltung von
   Credentials und PKI Secrets. Wegen der Lizenzänderung wurde der Fork
   [OpenBAO](https://openbao.org/) auf Basis der letzten freien Vault-Version

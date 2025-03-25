@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+25.03.2025 - Am kommenden Donnerstag (27.3.) wird es ein Security Update für
+das Package [golang.org/x/net/html](https://golang.org/x/net/html) geben, um
+das Sicherheitsproblem
+[CVE-2025-22872](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22872)
+zu beseitigen.
+
 22.03.2025 - Hashicorp Vault ist ein verbreitetes Tool zur Verwaltung von
 Credentials und PKI Secrets. Wegen der Lizenzänderung wurde der Fork
 [OpenBAO](https://openbao.org/) auf Basis der letzten freien Vault-Version
@@ -44,21 +50,6 @@ Go-Compiler und Speichernutzung.
 [kommentiert](https://heise.de/-10317343) den Plan von Microsoft, den
 Compiler und Language Server für Typescript von Javascript nach Go zu
 portieren und ihn dadurch um Faktor 10 zu beschleunigen.
-
-10.03.2025 - Auf den Chemnitzer Linuxtagen am 22./23. März gibt es mit
-[Programmiersprache Golang: Langweilig und
-produktiv](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/281)
-einen Vortrag über Go.
-Weitere Vorträge betreffen in Go geschriebene Software, etwa
-[OpenCloud: Exzellentes
-File-Management](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/364),
-[Backups mit Restic und
-resticprofile](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/141),
-[Incus – ein System Container und Virtual Machine
-Manager](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/299)
-und
-[Kubernetes ist genial, aber ggf. brauche ich es gar
-nicht?](https://chemnitzer.linux-tage.de/2025/de/programm/beitrag/280)
 
 [Alle Nachrichten](News)
 
