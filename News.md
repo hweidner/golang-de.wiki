@@ -2,6 +2,9 @@
 
 ## 2025
 
+* 02.04.2025 - Gestern wurden Go 1.24.2 und 1.23.8 freigegeben. Die Releases
+  enthalten neben kleinen Fehlerkorrekturen auch einen Security Fix für den
+  [CVE-2025-22871](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22871).
 * 25.03.2025 - Am kommenden Donnerstag (27.3.) wird es ein Security Update für
   das Package [golang.org/x/net/html](https://golang.org/x/net/html) geben, um
   das Sicherheitsproblem
