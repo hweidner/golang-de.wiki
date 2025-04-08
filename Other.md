@@ -47,6 +47,10 @@ englisch).
   erweitert den o.g. Vergleich um die Skriptsprachen Python und Typescript.
 - [Benchmarking CSV File Processing: Golang vs NestJS vs PHP vs
   Python](https://dev.to/rocklinda/benchmarking-csv-file-processing-golang-vs-nestjs-vs-php-vs-python-332e)
+- [Cutting 70% of Infra Costs with Go: A benchmark between Go, NextJS, Java and GraalVM](https://medium.com/@lucas01/insights-and-optimizations-from-benchmarking-frameworks-a089bf44320)
+  vergleicht Web-Frameworks in Javascript, Java und Go bzgl. CPU-Last,
+  Speicherverbrauch und Antwortzeiten.
+  
 
 ## Algol
 

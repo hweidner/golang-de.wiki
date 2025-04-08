@@ -2,6 +2,11 @@
 
 ## 2025
 
+* 08.04.2025 - Der Artikel
+  [Cutting 70% of Infra Costs with Go: A benchmark between Go, NextJS, Java and GraalVM](https://medium.com/@lucas01/insights-and-optimizations-from-benchmarking-frameworks-a089bf44320)
+  vergleicht die Performance mehrerer Web-Frameworks in Javascript, Java und Go
+  bezüglich CPU-Auslastung, Memory-Verbrauch und Antwortzeiten. Klarer Sieger
+  ist Go mit dem [Chi Framework](https://github.com/go-chi/chi).
 * 08.04.2025 - Ein
   [Blogartikel](https://hewi.blog/a-backend-engineer-lost-in-the-devops-world-making-a-kubernetes-operator-with-go)
   erklärt das Schreiben eines Kubernetes Operators in Go.

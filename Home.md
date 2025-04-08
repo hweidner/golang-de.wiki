@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+08.04.2025 - Der Artikel
+[Cutting 70% of Infra Costs with Go: A benchmark between Go, NextJS, Java and GraalVM](https://medium.com/@lucas01/insights-and-optimizations-from-benchmarking-frameworks-a089bf44320)
+vergleicht die Performance mehrerer Web-Frameworks in Javascript, Java und Go
+bezüglich CPU-Auslastung, Memory-Verbrauch und Antwortzeiten. Klarer Sieger
+ist Go mit dem [Chi Framework](https://github.com/go-chi/chi).
+
 08.04.2025 - Ein
 [Blogartikel](https://hewi.blog/a-backend-engineer-lost-in-the-devops-world-making-a-kubernetes-operator-with-go)
 erklärt das Schreiben eines Kubernetes Operators in Go.
@@ -48,11 +54,6 @@ Credentials und PKI Secrets. Wegen der Lizenzänderung wurde der Fork
 [Blogbeitrag](https://packagemain.tech/p/different-ways-of-working-with-sql)
 werden die verschiedenen Möglichkeiten, in Go mit SQL Datenbanken zu arbeiten,
 erläutert.
-
-19.03.2025 - Ein
-[Erfahrungsbericht](https://medium.com/@utsavmadaan823/how-we-slashed-api-response-times-by-50-with-go-compiler-optimizations-3c2592c2d241)
-auf Medium.com beschreibt Optimierungen an einem Web Service durch Tuning von
-Go-Compiler und Speichernutzung.
 
 [Alle Nachrichten](News)
 
