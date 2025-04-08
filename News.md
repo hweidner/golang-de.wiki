@@ -2,6 +2,9 @@
 
 ## 2025
 
+* 08.04.2025 - Ein
+  [Blogartikel](https://hewi.blog/a-backend-engineer-lost-in-the-devops-world-making-a-kubernetes-operator-with-go)
+  erklärt das Schreiben eines Kubernetes Operators in Go.
 * 02.04.2025 - Gestern wurden Go 1.24.2 und 1.23.8 freigegeben. Die Releases
   enthalten neben kleinen Fehlerkorrekturen auch einen Security Fix für den
   [CVE-2025-22871](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22871).

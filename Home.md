@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+08.04.2025 - Ein
+[Blogartikel](https://hewi.blog/a-backend-engineer-lost-in-the-devops-world-making-a-kubernetes-operator-with-go)
+erklärt das Schreiben eines Kubernetes Operators in Go.
+
 02.04.2025 - Gestern wurden Go 1.24.2 und 1.23.8 freigegeben. Die Releases
 enthalten neben kleinen Fehlerkorrekturen auch einen Security Fix für den
 [CVE-2025-22871](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22871).
@@ -49,11 +53,6 @@ erläutert.
 [Erfahrungsbericht](https://medium.com/@utsavmadaan823/how-we-slashed-api-response-times-by-50-with-go-compiler-optimizations-3c2592c2d241)
 auf Medium.com beschreibt Optimierungen an einem Web Service durch Tuning von
 Go-Compiler und Speichernutzung.
-
-18.03.2025 - Heise [berichtet](https://heise.de/-10312947) und
-[kommentiert](https://heise.de/-10317343) den Plan von Microsoft, den
-Compiler und Language Server für Typescript von Javascript nach Go zu
-portieren und ihn dadurch um Faktor 10 zu beschleunigen.
 
 [Alle Nachrichten](News)
 
