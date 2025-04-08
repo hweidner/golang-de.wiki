@@ -23,6 +23,9 @@ englisch).
 - [Benchmark Game](https://benchmarksgame-team.pages.debian.net/benchmarksgame/)
   vergleicht Codegröße, Speicherverbrauch und Geschwindigkeit diverser
   Programmiersprachen anhand einem Dutzend ausgewählter Benchmarks.
+- [Programming Language Benchmarks](https://programming-language-benchmarks.vercel.app/go)
+  ist vom Benchmark Game abgeleitet, hat aber mehr verschiedene Benchmarks und
+  andere Regeln bzgl. akzeptierter Implementierungen.
 - [Loop Recognition in
   C++/Java/Go/Scala](https://days2011.scala-lang.org/sites/days2011/files/ws3-1-Hundt.pdf),
   ein Benchmark eines Graphen-Algorithmus mit C, Java, Scala und Go
