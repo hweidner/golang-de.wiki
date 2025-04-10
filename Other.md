@@ -53,7 +53,8 @@ englisch).
 - [Cutting 70% of Infra Costs with Go: A benchmark between Go, NextJS, Java and GraalVM](https://medium.com/@lucas01/insights-and-optimizations-from-benchmarking-frameworks-a089bf44320)
   vergleicht Web-Frameworks in Javascript, Java und Go bzgl. CPU-Last,
   Speicherverbrauch und Antwortzeiten.
-  
+  (Der Benchmark hat allerdings einige Mängel, wie in den Kommentaren sichtbar wird.)
+
 
 ## Algol
 
