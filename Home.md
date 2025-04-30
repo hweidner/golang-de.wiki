@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+30.04.2025 - Zwei in Go geschriebene Tools beherrschen die Schlagzeilen rund
+um die Cloud Native Computing Foundation.
+Während [OpenTofu](https://opentofu.org/) zum
+[Sandbox-Projekt](https://heise.de/-10367600) ernannt wurde, verlässt
+[NATS](https://nats.io/) wohl die CNCF, um einen
+[Lizenzwechsel vorzubereiten](https://heise.de/-10366601).
+
 08.04.2025 - Ein
 [Blogartikel](https://hewi.blog/a-backend-engineer-lost-in-the-devops-world-making-a-kubernetes-operator-with-go)
 erklärt das Schreiben eines Kubernetes Operators in Go.
@@ -38,16 +45,6 @@ das Package [golang.org/x/net/html](https://golang.org/x/net/html) geben, um
 das Sicherheitsproblem
 [CVE-2025-22872](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22872)
 zu beseitigen.
-
-22.03.2025 - Hashicorp Vault ist ein verbreitetes Tool zur Verwaltung von
-Credentials und PKI Secrets. Wegen der Lizenzänderung wurde der Fork
-[OpenBAO](https://openbao.org/) auf Basis der letzten freien Vault-Version
-(unter MPL 2 Lizenz) gestartet.
-
-21.03.2025 - In einem
-[Blogbeitrag](https://packagemain.tech/p/different-ways-of-working-with-sql)
-werden die verschiedenen Möglichkeiten, in Go mit SQL Datenbanken zu arbeiten,
-erläutert.
 
 [Alle Nachrichten](News)
 

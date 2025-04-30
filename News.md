@@ -2,6 +2,12 @@
 
 ## 2025
 
+* 30.04.2025 - Zwei in Go geschriebene Tools beherrschen die Schlagzeilen rund
+  um die Cloud Native Computing Foundation.
+  Während [OpenTofu](https://opentofu.org/) zum
+  [Sandbox-Projekt](https://heise.de/-10367600) ernannt wurde, verlässt
+  [NATS](https://nats.io/) wohl die CNCF, um einen
+  [Lizenzwechsel vorzubereiten](https://heise.de/-10366601).
 * 08.04.2025 - Ein
   [Blogartikel](https://hewi.blog/a-backend-engineer-lost-in-the-devops-world-making-a-kubernetes-operator-with-go)
   erklärt das Schreiben eines Kubernetes Operators in Go.
