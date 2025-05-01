@@ -2,6 +2,10 @@
 
 ## 2025
 
+* 01.05.2025 - Für nächsten Dienstag (6.5.) ist die Veröffentlichung von
+  Go 1.24.3 and Go 1.23.9 angekündigt. Darin wird das Sicherheitsproblem
+  [CVE-2025-22873](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22873)
+  behoben.
 * 30.04.2025 - Zwei in Go geschriebene Tools beherrschen die Schlagzeilen rund
   um die Cloud Native Computing Foundation.
   Während [OpenTofu](https://opentofu.org/) zum
