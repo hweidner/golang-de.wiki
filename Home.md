@@ -25,6 +25,20 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+22.05.2025 - Ian Lance Tailor
+[verlässt Google](https://www.airs.com/blog/archives/670)
+und nimmt eine Auszeit vom Go-Projekt.
+Der Entwickler, der bereits seit den 80er Jahren für
+[Taylor UUCP](https://github.com/quinot/taylor-uucp) bekannt ist,
+war kurz nach der Veröffentlichung der ersten Go-Version dem Projekt beigetreten
+und verantwortete das Go-Frontend für GCC.
+Zudem war er maßgeblich am Design der Generics in Go 1.18 beteiligt.
+
+22.05.2025 - Wieder wurde Go für Malware mißbraucht:
+[Ein Trojaner](https://www.golem.de/news/fuer-kryptomining-neuer-zombie-trojaner-beisst-sich-durch-docker-container-2505-196424.html)
+schürft auf fremde Stromkosten eine Kryptowährung und verbreitet sich über
+ungeschützte Docker API Zugänge.
+
 01.05.2025 - Für nächsten Dienstag (6.5.) ist die Veröffentlichung von
 Go 1.24.3 and Go 1.23.9 angekündigt. Darin wird das Sicherheitsproblem
 [CVE-2025-22873](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22873)
@@ -37,13 +51,6 @@ Während [OpenTofu](https://opentofu.org/) zum
 [NATS](https://nats.io/) wohl die CNCF, um einen
 [Lizenzwechsel vorzubereiten](https://heise.de/-10366601).
 
-08.04.2025 - Ein
-[Blogartikel](https://hewi.blog/a-backend-engineer-lost-in-the-devops-world-making-a-kubernetes-operator-with-go)
-erklärt das Schreiben eines Kubernetes Operators in Go.
-
-02.04.2025 - Gestern wurden Go 1.24.2 und 1.23.8 freigegeben. Die Releases
-enthalten neben kleinen Fehlerkorrekturen auch einen Security Fix für den
-[CVE-2025-22871](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22871).
 
 [Alle Nachrichten](News)
 

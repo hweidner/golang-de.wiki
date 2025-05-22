@@ -2,6 +2,18 @@
 
 ## 2025
 
+* 22.05.2025 - Ian Lance Tailor
+  [verlässt Google](https://www.airs.com/blog/archives/670)
+  und nimmt eine Auszeit vom Go-Projekt.
+  Der Entwickler, der bereits seit den 80er Jahren für
+  [Taylor UUCP](https://github.com/quinot/taylor-uucp) bekannt ist,
+  war kurz nach der Veröffentlichung der ersten Go-Version dem Projekt beigetreten
+  und verantwortete das Go-Frontend für GCC.
+  Zudem war er maßgeblich am Design der Generics in Go 1.18 beteiligt.
+* 22.05.2025 - Wieder wurde Go für Malware mißbraucht:
+  [Ein Trojaner](https://www.golem.de/news/fuer-kryptomining-neuer-zombie-trojaner-beisst-sich-durch-docker-container-2505-196424.html)
+  schürft auf fremde Stromkosten eine Kryptowährung und verbreitet sich über
+  ungeschützte Docker API Zugänge.
 * 01.05.2025 - Für nächsten Dienstag (6.5.) ist die Veröffentlichung von
   Go 1.24.3 and Go 1.23.9 angekündigt. Darin wird das Sicherheitsproblem
   [CVE-2025-22873](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22873)
