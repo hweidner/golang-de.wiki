@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+28.05.2025 - Letzte Woche war Feature Freeze für Go 1.25. Der erste Release
+Candidate soll im Juni, das finale Release im August erscheinen. Die
+[vorläufigen Release Notes](https://tip.golang.org/doc/go1.25) geben einen
+ersten Überblick über die Änderungen.
+
 22.05.2025 - Ian Lance Tailor
 [verlässt Google](https://www.airs.com/blog/archives/670)
 und nimmt eine Auszeit vom Go-Projekt.
@@ -43,14 +48,6 @@ ungeschützte Docker API Zugänge.
 Go 1.24.3 and Go 1.23.9 angekündigt. Darin wird das Sicherheitsproblem
 [CVE-2025-22873](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22873)
 behoben.
-
-30.04.2025 - Zwei in Go geschriebene Tools beherrschen die Schlagzeilen rund
-um die Cloud Native Computing Foundation.
-Während [OpenTofu](https://opentofu.org/) zum
-[Sandbox-Projekt](https://heise.de/-10367600) ernannt wurde, verlässt
-[NATS](https://nats.io/) wohl die CNCF, um einen
-[Lizenzwechsel vorzubereiten](https://heise.de/-10366601).
-
 
 [Alle Nachrichten](News)
 

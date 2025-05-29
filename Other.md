@@ -329,6 +329,8 @@ englisch).
 - [Rust Versus Go - Which Is My Preferred Language?](https://medium.com/pragmatic-programmers/rust-versus-go-ac4a30cb7033)
 - [Rust vs Go in 2024](https://bitfieldconsulting.com/posts/rust-vs-go)
 - [Rust vs. Go](https://medium.com/@mcgeehan/rust-vs-go-cdb75665047c)
+- [I Tried Rust in Production. Everything Died. Go Is King](https://abhinavvsingh.medium.com/i-tried-rust-in-production-everything-died-go-is-king-a1600eaa5b94)
+- [Why Rust Is the Most Overrated Language of the Decade](https://abhinavvsingh.medium.com/why-rust-is-the-most-overrated-language-of-the-decade-4dbc1eaa8bf9)
 
 ## Scala
 
@@ -343,3 +345,8 @@ englisch).
 ## Swift
 
 - [Go vs. Swift - The Languages of The Modern Tech Giants](http://jakerockland.com/go-vs-swift.pdf)
+
+## Zig
+
+- [Zig Is Quietly Doing What Go Fans Always Wanted](https://abhinavvsingh.medium.com/zig-is-quietly-doing-what-go-fans-always-wanted-fe0778e16ce1)
+

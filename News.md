@@ -2,6 +2,10 @@
 
 ## 2025
 
+* 28.05.2025 - Letzte Woche war Feature Freeze für Go 1.25. Der erste Release
+  Candidate soll im Juni, das finale Release im August erscheinen. Die
+  [vorläufigen Release Notes](https://tip.golang.org/doc/go1.25) geben einen
+  ersten Überblick über die Änderungen.
 * 22.05.2025 - Ian Lance Tailor
   [verlässt Google](https://www.airs.com/blog/archives/670)
   und nimmt eine Auszeit vom Go-Projekt.
