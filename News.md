@@ -18,7 +18,7 @@
 * 22.05.2025 - Ian Lance Tailor
   [verlässt Google](https://www.airs.com/blog/archives/670)
   und nimmt eine Auszeit vom Go-Projekt.
-  Der Entwickler, der bereits seit den 80er Jahren für
+  Der Entwickler, der bereits seit den 90er Jahren für
   [Taylor UUCP](https://github.com/quinot/taylor-uucp) bekannt ist,
   war kurz nach der Veröffentlichung der ersten Go-Version dem Projekt beigetreten
   und verantwortete das Go-Frontend für GCC.
