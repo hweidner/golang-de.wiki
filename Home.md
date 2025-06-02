@@ -25,6 +25,17 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+02.06.2025 - Für kommenden Donnerstag (5.6.25) ist die Veröffentlichung von
+Go 1.24.4 und 1.23.10 geplant. Darin werden die Sicherheitsprobleme
+[CVE-2025-4673](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-4673),
+[CVE-2025-0913](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-0913) und
+[CVE-2025-22874](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22874)
+adressiert.
+
+02.06.2025 - Die kryptographischen Funktionen von Go wurden einem Security
+Audit unterzogen. Das Go-Blog
+[berichtet über die Ergebnisse](https://go.dev/blog/tob-crypto-audit).
+
 28.05.2025 - Letzte Woche war Feature Freeze für Go 1.25. Der erste Release
 Candidate soll im Juni, das finale Release im August erscheinen. Die
 [vorläufigen Release Notes](https://tip.golang.org/doc/go1.25) geben einen
@@ -39,15 +50,10 @@ war kurz nach der Veröffentlichung der ersten Go-Version dem Projekt beigetrete
 und verantwortete das Go-Frontend für GCC.
 Zudem war er maßgeblich am Design der Generics in Go 1.18 beteiligt.
 
-22.05.2025 - Wieder wurde Go für Malware mißbraucht:
+22.05.2025 - Wieder wurde Go für Malware missbraucht:
 [Ein Trojaner](https://www.golem.de/news/fuer-kryptomining-neuer-zombie-trojaner-beisst-sich-durch-docker-container-2505-196424.html)
 schürft auf fremde Stromkosten eine Kryptowährung und verbreitet sich über
 ungeschützte Docker API Zugänge.
-
-01.05.2025 - Für nächsten Dienstag (6.5.) ist die Veröffentlichung von
-Go 1.24.3 and Go 1.23.9 angekündigt. Darin wird das Sicherheitsproblem
-[CVE-2025-22873](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22873)
-behoben.
 
 [Alle Nachrichten](News)
 
