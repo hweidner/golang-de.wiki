@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+05.06.2025 - Die Fehlerbehandlung in Go gehört zu den am häufigsten kritisierten
+Themen. [Das Go-Team diskutiert nun über neue syntaktische
+Unterstützung.](https://go.dev/blog/error-syntax)
+
 02.06.2025 - Für kommenden Donnerstag (5.6.25) ist die Veröffentlichung von
 Go 1.24.4 und 1.23.10 geplant. Darin werden die Sicherheitsprobleme
 [CVE-2025-4673](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-4673),
