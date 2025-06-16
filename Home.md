@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+17.06.2025 - OpenTelemetry ist zum de-facto Standard für die Messung
+applikationsinterner Performancedaten geworden. Ein
+[Blogartikel](https://coroot.com/blog/opentelemetry-for-go-measuring-the-overhead/)
+misst die Auswirkungen des aktiven OpenTelemetry-Moduls für Go bezüglich
+Durchsatz, Antwortzeiten sowie CPU- und Memory-Auslastung.
+
 17.06.2025 - Das verbreitete Tool [Kaniko](https://github.com/GoogleContainerTools/kaniko)
 zum Bauen von OCI Containern wurde vor einiger Zeit abgekündigt. Seit Anfang Juni
 ist das Repository nun archiviert und wird keine Updates oder Security Patches
