@@ -2,6 +2,17 @@
 
 ## 2025
 
+* 17.06.2025 - Das verbreitete Tool [Kaniko](https://github.com/GoogleContainerTools/kaniko)
+  zum Bauen von OCI Containern wurde vor einiger Zeit abgekündigt. Seit Anfang Juni
+  ist das Repository nun archiviert und wird keine Updates oder Security Patches
+  mehr enthalten. Zu den Alternativen gehören [BuildKit](https://github.com/moby/buildkit)
+  und [Buildah](https://github.com/containers/buildah).
+* 16.06.2026 - Nach [Docker in
+  Docker](https://www.docker.com/resources/docker-in-docker-containerized-ci-workflows-dockercon-2023/)
+  und [Kubernetes in Docker](https://github.com/k3d-io/k3d) gibt es nun auch
+  [Kubernetes in Kubernetes](https://github.com/rancher/k3k). Letztes ist nicht
+  für den produktiven Einsatz empfohlen, ermöglicht aber das schnelle Aufsetzen
+  eines Clusters, etwa zum Testen neuer Konfigurationen.
 * 05.06.2025 - Die Fehlerbehandlung in Go gehört zu den am häufigsten kritisierten
   Themen. [Das Go-Team diskutiert nun über neue syntaktische
   Unterstützung.](https://go.dev/blog/error-syntax)

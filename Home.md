@@ -25,6 +25,19 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+17.06.2025 - Das verbreitete Tool [Kaniko](https://github.com/GoogleContainerTools/kaniko)
+zum Bauen von OCI Containern wurde vor einiger Zeit abgekündigt. Seit Anfang Juni
+ist das Repository nun archiviert und wird keine Updates oder Security Patches
+mehr enthalten. Zu den Alternativen gehören [BuildKit](https://github.com/moby/buildkit)
+und [Buildah](https://github.com/containers/buildah).
+
+16.06.2026 - Nach [Docker in
+Docker](https://www.docker.com/resources/docker-in-docker-containerized-ci-workflows-dockercon-2023/)
+und [Kubernetes in Docker](https://github.com/k3d-io/k3d) gibt es nun auch
+[Kubernetes in Kubernetes](https://github.com/rancher/k3k). Letztes ist nicht
+für den produktiven Einsatz empfohlen, ermöglicht aber das schnelle Aufsetzen
+eines Clusters, etwa zum Testen neuer Konfigurationen.
+
 05.06.2025 - Die Fehlerbehandlung in Go gehört zu den am häufigsten kritisierten
 Themen. [Das Go-Team diskutiert nun über neue syntaktische
 Unterstützung.](https://go.dev/blog/error-syntax)
@@ -44,20 +57,6 @@ Audit unterzogen. Das Go-Blog
 Candidate soll im Juni, das finale Release im August erscheinen. Die
 [vorläufigen Release Notes](https://tip.golang.org/doc/go1.25) geben einen
 ersten Überblick über die Änderungen.
-
-22.05.2025 - Ian Lance Tailor
-[verlässt Google](https://www.airs.com/blog/archives/670)
-und nimmt eine Auszeit vom Go-Projekt.
-Der Entwickler, der bereits seit den 90er Jahren für
-[Taylor UUCP](https://github.com/quinot/taylor-uucp) bekannt ist,
-war kurz nach der Veröffentlichung der ersten Go-Version dem Projekt beigetreten
-und verantwortete das Go-Frontend für GCC.
-Zudem war er maßgeblich am Design der Generics in Go 1.18 beteiligt.
-
-22.05.2025 - Wieder wurde Go für Malware missbraucht:
-[Ein Trojaner](https://www.golem.de/news/fuer-kryptomining-neuer-zombie-trojaner-beisst-sich-durch-docker-container-2505-196424.html)
-schürft auf fremde Stromkosten eine Kryptowährung und verbreitet sich über
-ungeschützte Docker API Zugänge.
 
 [Alle Nachrichten](News)
 
