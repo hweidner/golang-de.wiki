@@ -2,6 +2,11 @@
 
 ## 2025
 
+* 23.06.2025 - Go 1.25 wird ein neues, überarbeites JSON Package mitbringen,
+  das wegen inkompatibler Änderungen die Version v2 bekommt.
+  [JSON evolution in Go: from v1 to v2](https://antonz.org/go-json-v2/)
+  erklärt die Motivation und die Unterschiede bei Funktionalität und
+  Performance.
 * 17.06.2025 - OpenTelemetry ist zum de-facto Standard für die Messung
   applikationsinterner Performancedaten geworden. Ein
   [Blogartikel](https://coroot.com/blog/opentelemetry-for-go-measuring-the-overhead/)
