@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+24.06.2025 - Im aktuellen [Programmiersprachen-Ranking von
+Redmonk](https://redmonk.com/rstephens/2025/06/18/top20-jan2025/)
+belegt Go Platz 12. Die Auswertung basiert im Wesentlichen aus Pull Requests
+von GitHub und Diskussionen auf StackOverflow.
+
 23.06.2025 - Go 1.25 wird ein neues, überarbeites JSON Package mitbringen,
 das wegen inkompatibler Änderungen die Version v2 bekommt.
 [JSON evolution in Go: from v1 to v2](https://antonz.org/go-json-v2/)
@@ -53,17 +58,6 @@ eines Clusters, etwa zum Testen neuer Konfigurationen.
 05.06.2025 - Die Fehlerbehandlung in Go gehört zu den am häufigsten kritisierten
 Themen. [Das Go-Team diskutiert nun über neue syntaktische
 Unterstützung.](https://go.dev/blog/error-syntax)
-
-02.06.2025 - Für kommenden Donnerstag (5.6.25) ist die Veröffentlichung von
-Go 1.24.4 und 1.23.10 geplant. Darin werden die Sicherheitsprobleme
-[CVE-2025-4673](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-4673),
-[CVE-2025-0913](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-0913) und
-[CVE-2025-22874](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-22874)
-adressiert.
-
-02.06.2025 - Die kryptographischen Funktionen von Go wurden einem Security
-Audit unterzogen. Das Go-Blog
-[berichtet über die Ergebnisse](https://go.dev/blog/tob-crypto-audit).
 
 [Alle Nachrichten](News)
 

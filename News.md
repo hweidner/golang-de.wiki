@@ -2,6 +2,10 @@
 
 ## 2025
 
+* 24.06.2025 - Im aktuellen [Programmiersprachen-Ranking von
+  Redmonk](https://redmonk.com/rstephens/2025/06/18/top20-jan2025/)
+  belegt Go Platz 12. Die Auswertung basiert im Wesentlichen aus Pull Requests
+  von GitHub und Diskussionen auf StackOverflow.
 * 23.06.2025 - Go 1.25 wird ein neues, überarbeites JSON Package mitbringen,
   das wegen inkompatibler Änderungen die Version v2 bekommt.
   [JSON evolution in Go: from v1 to v2](https://antonz.org/go-json-v2/)
