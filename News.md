@@ -2,6 +2,11 @@
 
 ## 2025
 
+* 02.07.2025 - Am kommenden Dienstag (8.7.) sollen Go 1.24.5, 1.23.11 sowie ein
+  neuer Release Candidate von Go 1.25 veröffentlicht werden. Darin wird die
+  (wie immer zunächst nicht näher beschriebene) Sicherheitslücke
+  [CVE-2025-4674](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-4674)
+  beseitigt.
 * 01.07.2025 - Am 16. und 17. August 2025 findet in St. Augustin die
   [FrOSCon](https://froscon.org/) statt. Das
   [Programm](https://programm.froscon.org/) beinhaltet mit
