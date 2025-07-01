@@ -2,6 +2,18 @@
 
 ## 2025
 
+* 01.07.2025 - Am 16. und 17. August 2025 findet in St. Augustin die
+  [FrOSCon](https://froscon.org/) statt. Das
+  [Programm](https://programm.froscon.org/) beinhaltet mit
+  [OpenCloud: Unsere Learnings für eine einfache, stabile Filecloud](https://programm.froscon.org/2025/events/3287.html),
+  [Incus - The Poweful system container and virtual machine manager](https://programm.froscon.org/2025/events/3286.html),
+  [Open Source overlay network](https://programm.froscon.org/2025/events/3240.html),
+  [Bootable containers](https://programm.froscon.org/2025/events/3245.html),
+  [Föderiertes Forgejo](https://programm.froscon.org/2025/events/3275.html),
+  [Immutable Turtles All the Way Down](https://programm.froscon.org/2025/events/3330.html),
+  [Develop Secure Software - The DevGuard Project](https://programm.froscon.org/2025/events/3322.html) und
+  [Scale Your Monitoring Solution With the VictoriaMetrics Ecosystem](https://programm.froscon.org/2025/events/3368.html)
+  zahlreiche Vorträge über Software in Go.
 * 24.06.2025 - Im aktuellen [Programmiersprachen-Ranking von
   Redmonk](https://redmonk.com/rstephens/2025/06/18/top20-jan2025/)
   belegt Go Platz 12. Die Auswertung basiert im Wesentlichen aus Pull Requests
