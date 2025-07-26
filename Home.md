@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+26.07.2025 - Das Identity Management System Keycloak gilt als leistungsfähig,
+aber komplex und ressourcenintensiv. Mit dem (teilweise) in Go geschriebenen
+[Authentik](https://github.com/goauthentik/authentik) gibt es eine schlanke
+Alternative mit geringerer Einstiegshürde.
+
 02.07.2025 - Am kommenden Dienstag (8.7.) sollen Go 1.24.5, 1.23.11 sowie ein
 neuer Release Candidate von Go 1.25 veröffentlicht werden. Darin wird die
 (wie immer zunächst nicht näher beschriebene) Sicherheitslücke
@@ -54,25 +59,6 @@ das wegen inkompatibler Änderungen die Version v2 bekommt.
 [JSON evolution in Go: from v1 to v2](https://antonz.org/go-json-v2/)
 erklärt die Motivation und die Unterschiede bei Funktionalität und
 Performance.
-
-17.06.2025 - OpenTelemetry ist zum de-facto Standard für die Messung
-applikationsinterner Performancedaten geworden. Ein
-[Blogartikel](https://coroot.com/blog/opentelemetry-for-go-measuring-the-overhead/)
-misst die Auswirkungen des aktiven OpenTelemetry-Moduls für Go bezüglich
-Durchsatz, Antwortzeiten sowie CPU- und Memory-Auslastung.
-
-17.06.2025 - Das verbreitete Tool [Kaniko](https://github.com/GoogleContainerTools/kaniko)
-zum Bauen von OCI Containern wurde vor einiger Zeit abgekündigt. Seit Anfang Juni
-ist das Repository nun archiviert und wird keine Updates oder Security Patches
-mehr enthalten. Zu den Alternativen gehören [BuildKit](https://github.com/moby/buildkit)
-und [Buildah](https://github.com/containers/buildah).
-
-16.06.2026 - Nach [Docker in
-Docker](https://www.docker.com/resources/docker-in-docker-containerized-ci-workflows-dockercon-2023/)
-und [Kubernetes in Docker](https://github.com/k3d-io/k3d) gibt es nun auch
-[Kubernetes in Kubernetes](https://github.com/rancher/k3k). Letztes ist nicht
-für den produktiven Einsatz empfohlen, ermöglicht aber das schnelle Aufsetzen
-eines Clusters, etwa zum Testen neuer Konfigurationen.
 
 [Alle Nachrichten](News)
 
