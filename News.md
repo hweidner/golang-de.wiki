@@ -5,7 +5,9 @@
 * 26.07.2025 - Das Identity Management System Keycloak gilt als leistungsfähig,
   aber komplex und ressourcenintensiv. Mit dem (teilweise) in Go geschriebenen
   [Authentik](https://github.com/goauthentik/authentik) gibt es eine schlanke
-  Alternative mit geringerer Einstiegshürde.
+  Alternative mit geringerer Einstiegshürde. Ähnliches gilt für
+  [Authelia](https://github.com/authelia/authelia), das speziell für Reverse
+  Proxies zur Abicherung von Web-Applikationen gedacht ist.
 * 02.07.2025 - Am kommenden Dienstag (8.7.) sollen Go 1.24.5, 1.23.11 sowie ein
   neuer Release Candidate von Go 1.25 veröffentlicht werden. Darin wird die
   (wie immer zunächst nicht näher beschriebene) Sicherheitslücke
