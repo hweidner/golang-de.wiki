@@ -2,6 +2,12 @@
 
 ## 2025
 
+* 01.08.2025 - Am kommenden Mittwoch (6. August) sollen Go 1.24.6 und 1.23.12
+  veröffentlicht werden und einen Fix für das unter
+  [CVE-2025-47907](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-47907)
+  beschriebene Sicherheitsproblem beinhalten.
+  Außerdem wird es einen weiteren Release Candidate Go 1.25RC3 geben.
+  Das fertige Go 1.25.0 soll noch im August erscheinen.
 * 26.07.2025 - Das Identity Management System Keycloak gilt als leistungsfähig,
   aber komplex und ressourcenintensiv. Mit dem (teilweise) in Go geschriebenen
   [Authentik](https://github.com/goauthentik/authentik) gibt es eine schlanke

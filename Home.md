@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+01.08.2025 - Am kommenden Mittwoch (6. August) sollen Go 1.24.6 und 1.23.12
+veröffentlicht werden und einen Fix für das unter
+[CVE-2025-47907](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-47907)
+beschriebene Sicherheitsproblem beinhalten.
+Außerdem wird es einen weiteren Release Candidate Go 1.25RC3 geben.
+Das fertige Go 1.25.0 soll noch im August erscheinen.
+
 26.07.2025 - Das Identity Management System Keycloak gilt als leistungsfähig,
 aber komplex und ressourcenintensiv. Mit dem (teilweise) in Go geschriebenen
 [Authentik](https://github.com/goauthentik/authentik) gibt es eine schlanke
@@ -50,17 +57,6 @@ beseitigt.
 [Develop Secure Software - The DevGuard Project](https://programm.froscon.org/2025/events/3322.html) und
 [Scale Your Monitoring Solution With the VictoriaMetrics Ecosystem](https://programm.froscon.org/2025/events/3368.html)
 zahlreiche Vorträge über Software in Go.
-
-24.06.2025 - Im aktuellen [Programmiersprachen-Ranking von
-Redmonk](https://redmonk.com/rstephens/2025/06/18/top20-jan2025/)
-belegt Go Platz 12. Die Auswertung basiert im Wesentlichen aus Pull Requests
-von GitHub und Diskussionen auf StackOverflow.
-
-23.06.2025 - Go 1.25 wird ein neues, überarbeites JSON Package mitbringen,
-das wegen inkompatibler Änderungen die Version v2 bekommt.
-[JSON evolution in Go: from v1 to v2](https://antonz.org/go-json-v2/)
-erklärt die Motivation und die Unterschiede bei Funktionalität und
-Performance.
 
 [Alle Nachrichten](News)
 
