@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+02.08.2025 - Microsoft pflegt seit einiger Zeit einen eigenen Build von Go.
+Dieser unterscheidet sich in einigen Details von offiziellen Builds. Jetzt
+verwendet er per Default die
+[Kryptographie-Funktionen des Betriebssystems](https://devblogs.microsoft.com/go/microsoft-go-defaults-to-system-crypto/)
+anstelle der von Go mitgelieferten `crypto` Libraries.
+
 01.08.2025 - Am kommenden Mittwoch (6. August) sollen Go 1.24.6 und 1.23.12
 veröffentlicht werden und einen Fix für das unter
 [CVE-2025-47907](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-47907)
@@ -38,12 +44,6 @@ aber komplex und ressourcenintensiv. Mit dem (teilweise) in Go geschriebenen
 Alternative mit geringerer Einstiegshürde. Ähnliches gilt für
 [Authelia](https://github.com/authelia/authelia), das speziell für Reverse
 Proxies zur Abicherung von Web-Applikationen gedacht ist.
-
-02.07.2025 - Am kommenden Dienstag (8.7.) sollen Go 1.24.5, 1.23.11 sowie ein
-neuer Release Candidate von Go 1.25 veröffentlicht werden. Darin wird die
-(wie immer zunächst nicht näher beschriebene) Sicherheitslücke
-[CVE-2025-4674](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-4674)
-beseitigt.
 
 01.07.2025 - Am 16. und 17. August 2025 findet in St. Augustin die
 [FrOSCon](https://froscon.org/) statt. Das

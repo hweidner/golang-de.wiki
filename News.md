@@ -2,6 +2,11 @@
 
 ## 2025
 
+* 02.08.2025 - Microsoft pflegt seit einiger Zeit einen eigenen Build von Go.
+  Dieser unterscheidet sich in einigen Details von offiziellen Builds. Jetzt
+  verwendet er per Default die
+  [Kryptographie-Funktionen des Betriebssystems](https://devblogs.microsoft.com/go/microsoft-go-defaults-to-system-crypto/)
+  anstelle der von Go mitgelieferten `crypto` Libraries.
 * 01.08.2025 - Am kommenden Mittwoch (6. August) sollen Go 1.24.6 und 1.23.12
   veröffentlicht werden und einen Fix für das unter
   [CVE-2025-47907](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-47907)
