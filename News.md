@@ -2,6 +2,7 @@
 
 ## 2025
 
+* 13.08.2025 - Heute Nacht wurde [Go 1.25.0 veröffentlicht](https://go.dev/blog/go1.25).
 * 02.08.2025 - Microsoft pflegt seit einiger Zeit einen eigenen Build von Go.
   Dieser unterscheidet sich in einigen Details von offiziellen Builds. Jetzt
   verwendet er per Default die
