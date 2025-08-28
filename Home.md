@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+28.08.2025 - Der [Open Source Contributor Index](https://opensourceindex.io/)
+zeigt Monatsstatistiken über Beiträge zu Open Source Projekten. Im Juli 2025
+lag Go mit 8% aller Beiträge auf dem dritten Platz hinter Python (27%) und
+Typescript (10%). In den Top-20 der Unternehmen befinden sich mit Red Hat,
+SAP, DataDog und SUSE vier Firmen, bei denen Go die am häufigsten genutzte
+Sprache für Open Source Contributions ist.
+
 13.08.2025 - Heute Nacht wurde [Go 1.25.0 veröffentlicht](https://go.dev/blog/go1.25).
 
 02.08.2025 - Microsoft pflegt seit einiger Zeit einen eigenen Build von Go.
@@ -46,19 +53,6 @@ aber komplex und ressourcenintensiv. Mit dem (teilweise) in Go geschriebenen
 Alternative mit geringerer Einstiegshürde. Ähnliches gilt für
 [Authelia](https://github.com/authelia/authelia), das speziell für Reverse
 Proxies zur Abicherung von Web-Applikationen gedacht ist.
-
-01.07.2025 - Am 16. und 17. August 2025 findet in St. Augustin die
-[FrOSCon](https://froscon.org/) statt. Das
-[Programm](https://programm.froscon.org/) beinhaltet mit
-[OpenCloud: Unsere Learnings für eine einfache, stabile Filecloud](https://programm.froscon.org/2025/events/3287.html),
-[Incus - The Poweful system container and virtual machine manager](https://programm.froscon.org/2025/events/3286.html),
-[Open Source overlay network](https://programm.froscon.org/2025/events/3240.html),
-[Bootable containers](https://programm.froscon.org/2025/events/3245.html),
-[Föderiertes Forgejo](https://programm.froscon.org/2025/events/3275.html),
-[Immutable Turtles All the Way Down](https://programm.froscon.org/2025/events/3330.html),
-[Develop Secure Software - The DevGuard Project](https://programm.froscon.org/2025/events/3322.html) und
-[Scale Your Monitoring Solution With the VictoriaMetrics Ecosystem](https://programm.froscon.org/2025/events/3368.html)
-zahlreiche Vorträge über Software in Go.
 
 [Alle Nachrichten](News)
 

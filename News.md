@@ -2,6 +2,12 @@
 
 ## 2025
 
+* 28.08.2025 - Der [Open Source Contributor Index](https://opensourceindex.io/)
+  zeigt Monatsstatistiken über Beiträge zu Open Source Projekten. Im Juli 2025
+  lag Go mit 8% aller Beiträge auf dem dritten Platz hinter Python (27%) und
+  Typescript (10%). In den Top-20 der Unternehmen befinden sich mit Red Hat,
+  SAP, DataDog und SUSE vier Firmen, bei denen Go die am häufigsten genutzte
+  Sprache für Open Source Contributions ist.
 * 13.08.2025 - Heute Nacht wurde [Go 1.25.0 veröffentlicht](https://go.dev/blog/go1.25).
 * 02.08.2025 - Microsoft pflegt seit einiger Zeit einen eigenen Build von Go.
   Dieser unterscheidet sich in einigen Details von offiziellen Builds. Jetzt
