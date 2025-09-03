@@ -125,4 +125,7 @@ Implementierungen von Go.
 - [Go+](https://github.com/goplus/gop) ist eine Spracherweiterung, die Go für
   Schüler, wissenschaftliche Anwendungen und Skripting attraktiver machen soll.
 - [Elvish](https://elv.sh/) ist eine in Go geschriebene Shell.
+- [Goro](https://github.com/MagicalTux/goro) ist ein PHP-Interpreter in Go.
+- [FrankenPHP](https://frankenphp.dev/) ist ein PHP Application Server als
+  Plugin des Webservers [Caddy](https://caddyserver.com/).
 
