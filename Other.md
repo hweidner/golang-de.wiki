@@ -218,6 +218,11 @@ englisch).
 - [FrankenPHP](https://frankenphp.dev/) ist ein in Go geschriebener Application
   Server für PHP, basierend auf [Caddy](https://caddyserver.com/).
   ([Artikel auf Heise](https://heise.de/-9570404))
+- [FrankenPHP vs PHP-FPM: Benchmarks, Surprises, and One Clear
+  Winner](https://vulke.medium.com/frankenphp-vs-php-fpm-benchmarks-surprises-and-one-clear-winner-173231cb1ad5)
+  ist der erste Teil einer (bisher) dreiteiligen Artikelserie über Benchmarks
+  des in Go geschriebenen PHP Application Servers [FrankenPHP](https://frankenphp.dev/)
+  im Vergleich zu PHP-PFM.
 
 ## Prolog
 
