@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+13.09.2025 - Der Artikel
+[A new experimental Go API for JSON](https://go.dev/blog/jsonv2-exp)
+im Go Blog erläutert die Motivation und Umsetzung des neuen JSON
+Packages in Go 1.25.
+
 28.08.2025 - Der [Open Source Contributor Index](https://opensourceindex.io/)
 zeigt Monatsstatistiken über Beiträge zu Open Source Projekten. Im Juli 2025
 lag Go mit 8% aller Beiträge auf dem dritten Platz hinter Python (27%) und
@@ -33,26 +38,6 @@ SAP, DataDog und SUSE vier Firmen, bei denen Go die am häufigsten genutzte
 Sprache für Open Source Contributions ist.
 
 13.08.2025 - Heute Nacht wurde [Go 1.25.0 veröffentlicht](https://go.dev/blog/go1.25).
-
-02.08.2025 - Microsoft pflegt seit einiger Zeit einen eigenen Build von Go.
-Dieser unterscheidet sich in einigen Details von offiziellen Builds. Jetzt
-verwendet er per Default die
-[Kryptographie-Funktionen des Betriebssystems](https://devblogs.microsoft.com/go/microsoft-go-defaults-to-system-crypto/)
-anstelle der von Go mitgelieferten `crypto` Libraries.
-
-01.08.2025 - Am kommenden Mittwoch (6. August) sollen Go 1.24.6 und 1.23.12
-veröffentlicht werden und einen Fix für das unter
-[CVE-2025-47907](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-47907)
-beschriebene Sicherheitsproblem beinhalten.
-Außerdem wird es einen weiteren Release Candidate Go 1.25RC3 geben.
-Das fertige Go 1.25.0 soll noch im August erscheinen.
-
-26.07.2025 - Das Identity Management System Keycloak gilt als leistungsfähig,
-aber komplex und ressourcenintensiv. Mit dem (teilweise) in Go geschriebenen
-[Authentik](https://github.com/goauthentik/authentik) gibt es eine schlanke
-Alternative mit geringerer Einstiegshürde. Ähnliches gilt für
-[Authelia](https://github.com/authelia/authelia), das speziell für Reverse
-Proxies zur Abicherung von Web-Applikationen gedacht ist.
 
 [Alle Nachrichten](News)
 

@@ -2,6 +2,10 @@
 
 ## 2025
 
+* 13.09.2025 - Der Artikel
+  [A new experimental Go API for JSON](https://go.dev/blog/jsonv2-exp)
+  im Go Blog erläutert die Motivation und Umsetzung des neuen JSON
+  Packages in Go 1.25.
 * 28.08.2025 - Der [Open Source Contributor Index](https://opensourceindex.io/)
   zeigt Monatsstatistiken über Beiträge zu Open Source Projekten. Im Juli 2025
   lag Go mit 8% aller Beiträge auf dem dritten Platz hinter Python (27%) und
