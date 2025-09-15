@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+15.09.2025 - Knapp ein Jahr nach der Vorstellung der ersten Alpha-Version
+veröffentlicht Google die [Version 1.0 seines GenKit
+Go](https://developers.googleblog.com/en/announcing-genkit-go-10-and-enhanced-ai-assisted-development/),
+mit dem sich KI-Funktionen in Go nutzen lassen
+([Artikel bei Heise](https://heise.de/-10644009)).
+
 13.09.2025 - Der Artikel
 [A new experimental Go API for JSON](https://go.dev/blog/jsonv2-exp)
 im Go Blog erläutert die Motivation und Umsetzung des neuen JSON
