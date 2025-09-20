@@ -2,6 +2,8 @@
 
 ## 2025
 
+* 21.09.2025 - Das Go-Blog ruft zur Teilnahmen an der
+  [Go-Entwicklerbefragung 2025](https://go.dev/blog/survey2025-announce) auf.
 * 15.09.2025 - Knapp ein Jahr nach der Vorstellung der ersten Alpha-Version
   veröffentlicht Google die [Version 1.0 seines GenKit
   Go](https://developers.googleblog.com/en/announcing-genkit-go-10-and-enhanced-ai-assisted-development/),
