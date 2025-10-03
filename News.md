@@ -2,6 +2,10 @@
 
 ## 2025
 
+* 03.10.2025 - Für den kommenden Dienstag (07.10.25) sind Go 1.25.2, 1.24.8
+  sowie eine neue Version der Lib [golang.org/x/net](https://golang.org/x/net)
+  angekündigt. Darin werden zahlreiche Sicherheitsprobleme behoben, die wie
+  immer im Vorfeld nicht näher benannt sind.
 * 21.09.2025 - Das Go-Blog ruft zur Teilnahme an der
   [Go-Entwicklerbefragung 2025](https://go.dev/blog/survey2025-announce) auf.
 * 15.09.2025 - Knapp ein Jahr nach der Vorstellung der ersten Alpha-Version

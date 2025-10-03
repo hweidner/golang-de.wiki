@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+03.10.2025 - Für den kommenden Dienstag (07.10.25) sind Go 1.25.2, 1.24.8
+sowie eine neue Version der Lib [golang.org/x/net](https://golang.org/x/net)
+angekündigt. Darin werden zahlreiche Sicherheitsprobleme behoben, die wie
+immer im Vorfeld nicht näher benannt sind.
+
 21.09.2025 - Das Go-Blog ruft zur Teilnahme an der
 [Go-Entwicklerbefragung 2025](https://go.dev/blog/survey2025-announce) auf.
 
@@ -38,15 +43,6 @@ mit dem sich KI-Funktionen in Go nutzen lassen
 [A new experimental Go API for JSON](https://go.dev/blog/jsonv2-exp)
 im Go Blog erläutert die Motivation und Umsetzung des neuen JSON
 Packages in Go 1.25.
-
-28.08.2025 - Der [Open Source Contributor Index](https://opensourceindex.io/)
-zeigt Monatsstatistiken über Beiträge zu Open Source Projekten. Im Juli 2025
-lag Go mit 8% aller Beiträge auf dem dritten Platz hinter Python (27%) und
-Typescript (10%). In den Top-20 der Unternehmen befinden sich mit Red Hat,
-SAP, DataDog und SUSE vier Firmen, bei denen Go die am häufigsten genutzte
-Sprache für Open Source Contributions ist.
-
-13.08.2025 - Heute Nacht wurde [Go 1.25.0 veröffentlicht](https://go.dev/blog/go1.25).
 
 [Alle Nachrichten](News)
 
