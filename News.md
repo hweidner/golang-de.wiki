@@ -2,6 +2,8 @@
 
 ## 2025
 
+* 23.10.2025 - [lazyssh](https://github.com/Adembc/lazyssh) ist ein in Go
+  geschriebenes TUI zum Mamagement von SSH Verbindungen.
 * 03.10.2025 - Für den kommenden Dienstag (07.10.25) sind Go 1.25.2, 1.24.8
   sowie eine neue Version der Lib [golang.org/x/net](https://golang.org/x/net)
   angekündigt. Darin werden zahlreiche Sicherheitsprobleme behoben, die wie
