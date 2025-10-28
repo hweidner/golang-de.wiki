@@ -25,6 +25,14 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+28.10.2025 - Das wegen seines Lizenzwechsels in Ungnade gefallene IaC Tool
+Terraform bekommt Konkurrenz durch
+[formae](https://github.com/platform-engineering-labs/formae), das allerdings
+ebenfalls unter einer proprietären source-available Lizenz steht.
+Eine echte Open Source Alternative ist der Terraform-Fork
+[OpenTofu](https://opentofu.org/). Allen dreien ist gemeinsam, dass sie in
+Go geschrieben sind.
+
 23.10.2025 - [lazyssh](https://github.com/Adembc/lazyssh) ist ein in Go
 geschriebenes TUI zum Mamagement von SSH Verbindungen.
 
@@ -32,20 +40,6 @@ geschriebenes TUI zum Mamagement von SSH Verbindungen.
 sowie eine neue Version der Lib [golang.org/x/net](https://golang.org/x/net)
 angekündigt. Darin werden zahlreiche Sicherheitsprobleme behoben, die wie
 immer im Vorfeld nicht näher benannt sind.
-
-21.09.2025 - Das Go-Blog ruft zur Teilnahme an der
-[Go-Entwicklerbefragung 2025](https://go.dev/blog/survey2025-announce) auf.
-
-15.09.2025 - Knapp ein Jahr nach der Vorstellung der ersten Alpha-Version
-veröffentlicht Google die [Version 1.0 seines GenKit
-Go](https://developers.googleblog.com/en/announcing-genkit-go-10-and-enhanced-ai-assisted-development/),
-mit dem sich KI-Funktionen in Go nutzen lassen
-([Artikel bei Heise](https://heise.de/-10644009)).
-
-13.09.2025 - Der Artikel
-[A new experimental Go API for JSON](https://go.dev/blog/jsonv2-exp)
-im Go Blog erläutert die Motivation und Umsetzung des neuen JSON
-Packages in Go 1.25.
 
 [Alle Nachrichten](News)
 

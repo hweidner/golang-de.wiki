@@ -2,6 +2,13 @@
 
 ## 2025
 
+* 28.10.2025 - Das wegen seines Lizenzwechsels in Ungnade gefallene IaC Tool
+  Terraform bekommt Konkurrenz durch
+  [formae](https://github.com/platform-engineering-labs/formae), das allerdings
+  ebenfalls unter einer proprietären source-available Lizenz steht.
+  Eine echte Open Source Alternative ist der Terraform-Fork
+  [OpenTofu](https://opentofu.org/). Allen dreien ist gemeinsam, dass sie in
+  Go geschrieben sind.
 * 23.10.2025 - [lazyssh](https://github.com/Adembc/lazyssh) ist ein in Go
   geschriebenes TUI zum Mamagement von SSH Verbindungen.
 * 03.10.2025 - Für den kommenden Dienstag (07.10.25) sind Go 1.25.2, 1.24.8
