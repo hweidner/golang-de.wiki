@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+03.11.2025 - [gopass](https://github.com/gopasspw/gopass) ist ein freies
+Tool (MIT Lizenz) zur Verwaltung von Passwörtern mit GnuPG Verschlüsselung und
+Git-Versionierung.
+
 28.10.2025 - Das wegen seines Lizenzwechsels in Ungnade gefallene IaC Tool
 Terraform bekommt Konkurrenz durch
 [formae](https://github.com/platform-engineering-labs/formae), das allerdings
@@ -35,11 +39,6 @@ Go geschrieben sind.
 
 23.10.2025 - [lazyssh](https://github.com/Adembc/lazyssh) ist ein in Go
 geschriebenes TUI zum Mamagement von SSH Verbindungen.
-
-03.10.2025 - Für den kommenden Dienstag (07.10.25) sind Go 1.25.2, 1.24.8
-sowie eine neue Version der Lib [golang.org/x/net](https://golang.org/x/net)
-angekündigt. Darin werden zahlreiche Sicherheitsprobleme behoben, die wie
-immer im Vorfeld nicht näher benannt sind.
 
 [Alle Nachrichten](News)
 

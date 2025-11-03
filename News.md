@@ -2,6 +2,9 @@
 
 ## 2025
 
+* 03.03.11.2025 - [gopass](https://github.com/gopasspw/gopass) ist ein freies
+  Tool (MIT Lizenz) zur Verwaltung von Passwörtern mit GnuPG Verschlüsselung und
+  Git-Versionierung.
 * 28.10.2025 - Das wegen seines Lizenzwechsels in Ungnade gefallene IaC Tool
   Terraform bekommt Konkurrenz durch
   [formae](https://github.com/platform-engineering-labs/formae), das allerdings
