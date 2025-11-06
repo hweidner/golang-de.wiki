@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.11.2025 - Gestern wurden Go 1.25.4 und 1.24.10
+[freigegeben](https://go.dev/doc/devel/release#go1.25.4). Darin sind kleinere
+[Fehler](https://github.com/golang/go/issues?q=milestone%3AGo1.25.4+label%3ACherryPickApproved)
+in Compiler, Runtime und Standardbibliothek behoben.
+
 03.11.2025 - [gopass](https://github.com/gopasspw/gopass) ist ein freies
 Tool (MIT Lizenz) zur Verwaltung von Passwörtern mit GnuPG Verschlüsselung und
 Git-Versionierung.
