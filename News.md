@@ -2,6 +2,12 @@
 
 ## 2025
 
+* 08.11.2025 - Zu den ältesten Vorzeige-Anwendungen in Go gehört der von Google
+  initiierte und bei Youtube verwendete Datenbank-Proxy
+  [Vitess](https://vitess.io/).
+  Er ist mittlerweile ein Projekt der Cloud Native Foundation und wurde gestern
+  in der neuen Major-Version 23
+  [veröffentlicht](https://www.cncf.io/blog/2025/11/04/announcing-vitess-23-0-0/).
 * 06.11.2025 - Gestern wurden Go 1.25.4 und 1.24.10
   [freigegeben](https://go.dev/doc/devel/release#go1.25.4). Darin sind kleinere
   [Fehler](https://github.com/golang/go/issues?q=milestone%3AGo1.25.4+label%3ACherryPickApproved)
