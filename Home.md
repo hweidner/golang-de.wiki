@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+16.11.2025 - Am nächsten Mittwoch (19.11.) wird es ein Update für das
+Package [golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh) geben.
+Darin werden die Sicherheitsprobleme
+[CVE-2025-58181](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-58181) und
+[CVE-2025-47914](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-47914)
+behoben.
+
 08.11.2025 - Zu den ältesten Vorzeige-Anwendungen in Go gehört der von Google
 initiierte und bei Youtube verwendete Datenbank-Proxy
 [Vitess](https://vitess.io/).
@@ -48,9 +55,6 @@ ebenfalls unter einer proprietären source-available Lizenz steht.
 Eine echte Open Source Alternative ist der Terraform-Fork
 [OpenTofu](https://opentofu.org/). Allen dreien ist gemeinsam, dass sie in
 Go geschrieben sind.
-
-23.10.2025 - [lazyssh](https://github.com/Adembc/lazyssh) ist ein in Go
-geschriebenes TUI zum Mamagement von SSH Verbindungen.
 
 [Alle Nachrichten](News)
 

@@ -2,6 +2,12 @@
 
 ## 2025
 
+* 16.11.2025 - Am nächsten Mittwoch (19.11.) wird es ein Update für das
+  Package [golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh) geben.
+  Darin werden die Sicherheitsprobleme
+  [CVE-2025-58181](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-58181) und
+  [CVE-2025-47914](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-47914)
+  behoben.
 * 08.11.2025 - Zu den ältesten Vorzeige-Anwendungen in Go gehört der von Google
   initiierte und bei Youtube verwendete Datenbank-Proxy
   [Vitess](https://vitess.io/).
