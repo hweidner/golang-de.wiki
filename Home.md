@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+23.11.2025 - Nach dem Vorbild von Typscript und Javascipt ist
+[Dingo](https://github.com/MadAppGang/dingo) ein Transpiler, der Go um
+weitere Features ergänzt und nach Go übersetzt. Zu den Features gehören
+Sum Types, vereinfachte Fehlerbehandlung und Konstrukte der Funktionalen
+Programmierung.
+
 16.11.2025 - Am nächsten Mittwoch (19.11.) wird es ein Update für das
 Package [golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh) geben.
 Darin werden die Sicherheitsprobleme
@@ -47,14 +53,6 @@ in Compiler, Runtime und Standardbibliothek behoben.
 03.11.2025 - [gopass](https://github.com/gopasspw/gopass) ist ein freies
 Tool (MIT Lizenz) zur Verwaltung von Passwörtern mit GnuPG Verschlüsselung und
 Git-Versionierung.
-
-28.10.2025 - Das wegen seines Lizenzwechsels in Ungnade gefallene IaC Tool
-Terraform bekommt Konkurrenz durch
-[formae](https://github.com/platform-engineering-labs/formae), das allerdings
-ebenfalls unter einer proprietären source-available Lizenz steht.
-Eine echte Open Source Alternative ist der Terraform-Fork
-[OpenTofu](https://opentofu.org/). Allen dreien ist gemeinsam, dass sie in
-Go geschrieben sind.
 
 [Alle Nachrichten](News)
 

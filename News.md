@@ -2,6 +2,11 @@
 
 ## 2025
 
+* 23.11.2025 - Nach dem Vorbild von Typscript und Javascipt ist
+  [Dingo](https://github.com/MadAppGang/dingo) ein Transpiler, der Go um
+  weitere Features ergänzt und nach Go übersetzt. Zu den Features gehören
+  Sum Types, vereinfachte Fehlerbehandlung und Konstrukte der Funktionalen
+  Programmierung.
 * 16.11.2025 - Am nächsten Mittwoch (19.11.) wird es ein Update für das
   Package [golang.org/x/crypto/ssh](https://golang.org/x/crypto/ssh) geben.
   Darin werden die Sicherheitsprobleme

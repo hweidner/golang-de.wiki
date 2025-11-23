@@ -101,7 +101,10 @@ Implementierungen von Go.
   erzeugte Javascript-Code schneller, schlanker und besser lesbar sein.
 - [Gomoku](https://github.com/lpereira/gomoku) übersetzt Go-Programme nach
   C oder C++.
-
+- [Dingo](https://github.com/MadAppGang/dingo) ist ein Transpiler, der Go um
+  weitere Features ergänzt und nach Go übersetzt. Zu den Features gehören
+  Sum Types, vereinfachte Fehlerbehandlung und Konstrukte der Funktionalen
+  Programmierung.
 
 ## Embedded Systems
 
