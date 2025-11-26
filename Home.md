@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+26.11.2025 - Nach dem Update ist vor dem Update. Am kommenden Dienstag werden
+Go 1.25.5 und 1.24.11 veröffentlicht und beheben
+[CVE-2025-61729](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61729).
+
 23.11.2025 - Nach dem Vorbild von Typscript und Javascipt ist
 [Dingo](https://github.com/MadAppGang/dingo) ein Transpiler, der Go um
 weitere Features ergänzt und nach Go übersetzt. Zu den Features gehören
@@ -49,10 +53,6 @@ in der neuen Major-Version 23
 [freigegeben](https://go.dev/doc/devel/release#go1.25.4). Darin sind kleinere
 [Fehler](https://github.com/golang/go/issues?q=milestone%3AGo1.25.4+label%3ACherryPickApproved)
 in Compiler, Runtime und Standardbibliothek behoben.
-
-03.11.2025 - [gopass](https://github.com/gopasspw/gopass) ist ein freies
-Tool (MIT Lizenz) zur Verwaltung von Passwörtern mit GnuPG Verschlüsselung und
-Git-Versionierung.
 
 [Alle Nachrichten](News)
 

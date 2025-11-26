@@ -2,6 +2,9 @@
 
 ## 2025
 
+* 26.11.2025 - Nach dem Update ist vor dem Update. Am kommenden Dienstag werden
+  Go 1.25.5 und 1.24.11 veröffentlicht und beheben
+  [CVE-2025-61729](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61729).
 * 23.11.2025 - Nach dem Vorbild von Typscript und Javascipt ist
   [Dingo](https://github.com/MadAppGang/dingo) ein Transpiler, der Go um
   weitere Features ergänzt und nach Go übersetzt. Zu den Features gehören
