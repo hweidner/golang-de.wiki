@@ -2,6 +2,10 @@
 
 ## 2025
 
+* 30.11.2025 - Mit dem Feature Freeze für Go 1.26 kristallisieren sich die neuen
+  Features und Änderungen heraus. Eine davon ist die Unterstützung von
+  [Goroutine-Metriken](https://antonz.org/accepted/goroutine-metrics/) zur
+  einfacheren Analyse von Performance-Engpässen.
 * 26.11.2025 - Nach dem Update ist vor dem Update. Am kommenden Dienstag werden
   Go 1.25.5 und 1.24.11 veröffentlicht und beheben
   [CVE-2025-61729](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61729).

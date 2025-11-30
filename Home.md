@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+30.11.2025 - Mit dem Feature Freeze für Go 1.26 kristallisieren sich die neuen
+Features und Änderungen heraus. Eine davon ist die Unterstützung von
+[Goroutine-Metriken](https://antonz.org/accepted/goroutine-metrics/) zur
+einfacheren Analyse von Performance-Engpässen.
+
 26.11.2025 - Nach dem Update ist vor dem Update. Am kommenden Dienstag werden
 Go 1.25.5 und 1.24.11 veröffentlicht und beheben
 [CVE-2025-61729](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61729).
@@ -48,11 +53,6 @@ initiierte und bei Youtube verwendete Datenbank-Proxy
 Er ist mittlerweile ein Projekt der Cloud Native Foundation und wurde gestern
 in der neuen Major-Version 23
 [veröffentlicht](https://www.cncf.io/blog/2025/11/04/announcing-vitess-23-0-0/).
-
-06.11.2025 - Gestern wurden Go 1.25.4 und 1.24.10
-[freigegeben](https://go.dev/doc/devel/release#go1.25.4). Darin sind kleinere
-[Fehler](https://github.com/golang/go/issues?q=milestone%3AGo1.25.4+label%3ACherryPickApproved)
-in Compiler, Runtime und Standardbibliothek behoben.
 
 [Alle Nachrichten](News)
 
