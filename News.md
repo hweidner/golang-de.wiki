@@ -2,6 +2,16 @@
 
 ## 2025
 
+* 25.12.2025 - Letzte Woche wurde der erste Release Candidate von Go 1.26
+  veröffentlicht. Die
+  [vorläufigen Release Notes](https://tip.golang.org/doc/go1.26) geben einen
+  Überblick über die zu erwartenden Neuerungen.
+* 25.12.2025 - In der Go-Erweiterung für Visual Studio Code wurde mit der neuen
+  Version 0.52.1 die Schwachstelle
+  [CVE-2025-68120](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68120)
+  behoben. Die Erweiterung wird vom Go-Team geflegt, ist jedoch nicht Bestandteil
+  des Go Core (Compiler, Runtime, Standardbibliothek und Toolchain) und seines
+  halbjährigen Releasezyklus.
 * 30.11.2025 - Mit dem Feature Freeze für Go 1.26 kristallisieren sich die neuen
   Features und Änderungen heraus. Eine davon ist die Unterstützung von
   [Goroutine-Metriken](https://antonz.org/accepted/goroutine-metrics/) zur
