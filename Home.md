@@ -25,6 +25,14 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+25.12.2025 - Auf der Konferenz [FOSDEM 2026](https://fosdem.org/2026/) am
+Wochenende 31. Januar und 1. Februar in Brüssel gibt es wieder einen
+[Go Developer Room](https://fosdem.org/2026/schedule/track/go/). Darüber hinaus
+behandeln zahlreiche Vorträge in anderen Developer Rooms, etwa zu
+[Containers](https://fosdem.org/2026/schedule/track/containers/) und
+[Virtualization and Cloud Infrastructure](https://fosdem.org/2026/schedule/track/virtualization-and-cloud-infrastructure/)
+Softwareprojekte in Go.
+
 25.12.2025 - Letzte Woche wurde der erste Release Candidate von Go 1.26
 veröffentlicht. Die
 [vorläufigen Release Notes](https://tip.golang.org/doc/go1.26) geben einen
