@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+04.01.2026 - Mit [Marmot](https://maxpert.github.io/marmot/) gibt es eine
+weitere verteilte Datenbank in Go. Marmot bietet eine Multi-Master
+Replikation von SQLite Datenbanken zwischen verschiedenen Instanzen mit
+einstellbarem Konsistenzlevel (ONE, QUORUM oder ALL).
+
 25.12.2025 - Auf der Konferenz [FOSDEM 2026](https://fosdem.org/2026/) am
 Wochenende 31. Januar und 1. Februar in Brüssel gibt es wieder einen
 [Go Developer Room](https://fosdem.org/2026/schedule/track/go/). Darüber hinaus
@@ -44,21 +49,6 @@ Version 0.52.1 die Schwachstelle
 behoben. Die Erweiterung wird vom Go-Team geflegt, ist jedoch nicht Bestandteil
 des Go Core (Compiler, Runtime, Standardbibliothek und Toolchain) und seines
 halbjährigen Releasezyklus.
-
-30.11.2025 - Mit dem Feature Freeze für Go 1.26 kristallisieren sich die neuen
-Features und Änderungen heraus. Eine davon ist die Unterstützung von
-[Goroutine-Metriken](https://antonz.org/accepted/goroutine-metrics/) zur
-einfacheren Analyse von Performance-Engpässen.
-
-26.11.2025 - Nach dem Update ist vor dem Update. Am kommenden Dienstag werden
-Go 1.25.5 und 1.24.11 veröffentlicht und beheben
-[CVE-2025-61729](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61729).
-
-23.11.2025 - Nach dem Vorbild von Typscript und Javascipt ist
-[Dingo](https://github.com/MadAppGang/dingo) ein Transpiler, der Go um
-weitere Features ergänzt und nach Go übersetzt. Zu den Features gehören
-Sum Types, vereinfachte Fehlerbehandlung und Konstrukte der Funktionalen
-Programmierung.
 
 [Alle Nachrichten](News)
 

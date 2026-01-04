@@ -1,6 +1,13 @@
 # Aktuelles über Go
 
-## 2025
+# 2026
+
+* 04.01.2026 - Mit [Marmot](https://maxpert.github.io/marmot/) gibt es eine
+  weitere verteilte Datenbank in Go. Marmot bietet eine Multi-Master
+  Replikation von SQLite Datenbanken zwischen verschiedenen Instanzen mit
+  einstellbarem Konsistenzlevel (ONE, QUORUM oder ALL).
+
+# 2025
 
 * 25.12.2025 - Auf der Konferenz [FOSDEM 2026](https://fosdem.org/2026/) am
   Wochenende 31. Januar und 1. Februar in Brüssel gibt es wieder einen
