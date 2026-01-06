@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.01.2026 - Der Artikel
+[Welche Programmiersprachen 2026 zählen](https://www.golem.de/news/zwischen-ki-boom-und-cloudrealitaet-welche-programmiersprachen-2026-zaehlen-2601-203745.html)
+listet Go als unkomplizierte Cloudsprache, die wegen der engen Bindung von
+Container-Orchestrierung und Observability-Tools unersetzlich ist.
+
 04.01.2026 - Mit [Marmot](https://maxpert.github.io/marmot/) gibt es eine
 weitere verteilte Datenbank in Go. Marmot bietet eine Multi-Master
 Replikation von SQLite Datenbanken zwischen verschiedenen Instanzen mit
