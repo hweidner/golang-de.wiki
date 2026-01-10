@@ -2,6 +2,10 @@
 
 # 2026
 
+* 10.01.2026 - Der bekannte verteilte Storage Server mit S3-kompatibler API
+  [MinIO](https://github.com/minio/minio) hat die Weiterentwicklung der Open
+  Source Version eingestellt. Eine ebenfalls in Go geschriebene Alternative
+  ist [SeaweedFS](https://github.com/seaweedfs/seaweedfs).
 * 06.01.2026 - Der Artikel
   [Welche Programmiersprachen 2026 zählen](https://www.golem.de/news/zwischen-ki-boom-und-cloudrealitaet-welche-programmiersprachen-2026-zaehlen-2601-203745.html)
   listet Go als unkomplizierte Cloudsprache, die wegen der engen Bindung von
