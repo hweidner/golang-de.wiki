@@ -2,6 +2,14 @@
 
 # 2026
 
+* 12.08.2026 - Am kommenden Donnerstag werden Go 1.25.6 und 1.24.12 mit
+  Sicherheitsupdates für
+  [CVE-2025-61728](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61728),
+  [CVE-2025-61726](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61726),
+  [CVE-2025-68121](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68121),
+  [CVE-2025-61731](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61731) und
+  [CVE-2025-68119](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68119)
+  veröffentlicht. Zudem gibt es einen zweiten Release Candidate für Go 1.26.
 * 10.01.2026 - Der bekannte verteilte Storage Server mit S3-kompatibler API
   [MinIO](https://github.com/minio/minio) hat die Weiterentwicklung der Open
   Source Version eingestellt. Eine ebenfalls in Go geschriebene Alternative
@@ -31,7 +39,7 @@
 * 25.12.2025 - In der Go-Erweiterung für Visual Studio Code wurde mit der neuen
   Version 0.52.1 die Schwachstelle
   [CVE-2025-68120](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68120)
-  behoben. Die Erweiterung wird vom Go-Team geflegt, ist jedoch nicht Bestandteil
+  behoben. Die Erweiterung wird vom Go-Team gepflegt, ist jedoch nicht Bestandteil
   des Go Core (Compiler, Runtime, Standardbibliothek und Toolchain) und seines
   halbjährigen Releasezyklus.
 * 30.11.2025 - Mit dem Feature Freeze für Go 1.26 kristallisieren sich die neuen
