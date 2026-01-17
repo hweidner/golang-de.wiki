@@ -25,7 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
-12.08.2026 - Am kommenden Donnerstag werden Go 1.25.6 und 1.24.12 mit
+17.01.2026 - [Marten](https://gomarten.github.io/) ist ein neues Framework für
+webbasierte Anwendungen in Go.
+Vom Ansatz und den Features her vergleichbar mit 
+[Gin](https://gin-gonic.com/) oder [Chi](https://go-chi.io/),
+kommt es ohne weitere Abhängigkeiten zu Drittmodulen aus.
+
+12.01.2026 - Am kommenden Donnerstag werden Go 1.25.6 und 1.24.12 mit
 Sicherheitsupdates für
 [CVE-2025-61728](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61728),
 [CVE-2025-61726](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61726),
@@ -56,13 +62,6 @@ behandeln zahlreiche Vorträge in anderen Developer Rooms, etwa zu
 [Containers](https://fosdem.org/2026/schedule/track/containers/) und
 [Virtualization and Cloud Infrastructure](https://fosdem.org/2026/schedule/track/virtualization-and-cloud-infrastructure/)
 Softwareprojekte in Go.
-
-25.12.2025 - In der Go-Erweiterung für Visual Studio Code wurde mit der neuen
-Version 0.52.1 die Schwachstelle
-[CVE-2025-68120](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68120)
-behoben. Die Erweiterung wird vom Go-Team gepflegt, ist jedoch nicht Bestandteil
-des Go Core (Compiler, Runtime, Standardbibliothek und Toolchain) und seines
-halbjährigen Releasezyklus.
 
 [Alle Nachrichten](News)
 

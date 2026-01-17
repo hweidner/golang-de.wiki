@@ -2,7 +2,12 @@
 
 # 2026
 
-* 12.08.2026 - Am kommenden Donnerstag werden Go 1.25.6 und 1.24.12 mit
+* 17.01.2026 - [Marten](https://gomarten.github.io/) ist ein neues Framework für
+  webbasierte Anwendungen in Go.
+  Vom Ansatz und den Features her vergleichbar mit 
+  [Gin](https://gin-gonic.com/) oder [Chi](https://go-chi.io/),
+  kommt es ohne weitere Abhängigkeiten zu Drittmodulen aus.
+* 12.01.2026 - Am kommenden Donnerstag werden Go 1.25.6 und 1.24.12 mit
   Sicherheitsupdates für
   [CVE-2025-61728](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61728),
   [CVE-2025-61726](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61726),
