@@ -2,6 +2,10 @@
 
 # 2026
 
+* 23.01.2026 - Generics (parametrisierte Typen) gibt es seit Go 1.18, allerdings
+  nur für Funktionen und Typen. Das Go Team diskutiert nun über den
+  [Vorschlag](https://github.com/golang/go/issues/77273),
+  diese auch für Methoden einzuführen.
 * 17.01.2026 - [Marten](https://gomarten.github.io/) ist ein neues Framework für
   webbasierte Anwendungen in Go.
   Vom Ansatz und den Features her vergleichbar mit 

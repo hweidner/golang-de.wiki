@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+23.01.2026 - Generics (parametrisierte Typen) gibt es seit Go 1.18, allerdings
+nur für Funktionen und Typen. Das Go Team diskutiert nun über den
+[Vorschlag](https://github.com/golang/go/issues/77273),
+diese auch für Methoden einzuführen.
+
 17.01.2026 - [Marten](https://gomarten.github.io/) ist ein neues Framework für
 webbasierte Anwendungen in Go.
 Vom Ansatz und den Features her vergleichbar mit 
@@ -49,11 +54,6 @@ ist [SeaweedFS](https://github.com/seaweedfs/seaweedfs).
 [Welche Programmiersprachen 2026 zählen](https://www.golem.de/news/zwischen-ki-boom-und-cloudrealitaet-welche-programmiersprachen-2026-zaehlen-2601-203745.html)
 listet Go als unkomplizierte Cloudsprache, die wegen der engen Bindung von
 Container-Orchestrierung und Observability-Tools unersetzlich ist.
-
-04.01.2026 - Mit [Marmot](https://maxpert.github.io/marmot/) gibt es eine
-weitere verteilte Datenbank in Go. Marmot bietet eine Multi-Master
-Replikation von SQLite Datenbanken zwischen verschiedenen Instanzen mit
-einstellbarem Konsistenzlevel (ONE, QUORUM oder ALL).
 
 25.12.2025 - Auf der Konferenz [FOSDEM 2026](https://fosdem.org/2026/) am
 Wochenende 31. Januar und 1. Februar in Brüssel gibt es wieder einen
