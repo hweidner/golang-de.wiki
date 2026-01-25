@@ -2,6 +2,11 @@
 
 # 2026
 
+* 25.01.2026 - Neben [k9s](https://k9scli.io/) ist [ktop](https://ktop.app/)
+  eine TUI, die Einblicke in einen Kubernetes Cluster liefert.
+  Während bei k9s seinen Schwerpunkt in der Navigation durch die verschiedenen
+  Kubernetes-Objekte, Manifeste und Logfiles hat, zeigt ktop vor allem
+  Performancedaten aus dem Kubernetes Metrics Server an.
 * 23.01.2026 - Generics (parametrisierte Typen) gibt es seit Go 1.18, allerdings
   nur für Funktionen und Typen. Das Go Team diskutiert nun über den
   [Vorschlag](https://github.com/golang/go/issues/77273),
@@ -39,7 +44,7 @@
   [Go Developer Room](https://fosdem.org/2026/schedule/track/go/). Darüber hinaus
   behandeln zahlreiche Vorträge in anderen Developer Rooms, etwa zu
   [Containers](https://fosdem.org/2026/schedule/track/containers/) und
-  [Virtualization and Cloud Infrastructure](https://fosdem.org/2026/schedule/track/virtualization-and-cloud-infrastructure/)
+  [Virtualization and Cloud Infrastructure](https://fosdem.org/2026/schedule/track/virtualization-and-cloud-infrastructure/),
   Softwareprojekte in Go.
 * 25.12.2025 - Letzte Woche wurde der erste Release Candidate von Go 1.26
   veröffentlicht. Die

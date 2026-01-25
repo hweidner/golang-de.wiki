@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+25.01.2026 - Neben [k9s](https://k9scli.io/) ist [ktop](https://ktop.app/)
+eine TUI, die Einblicke in einen Kubernetes Cluster liefert.
+Während bei k9s seinen Schwerpunkt in der Navigation durch die verschiedenen
+Kubernetes-Objekte, Manifeste und Logfiles hat, zeigt ktop vor allem
+Performancedaten aus dem Kubernetes Metrics Server an.
+
 23.01.2026 - Generics (parametrisierte Typen) gibt es seit Go 1.18, allerdings
 nur für Funktionen und Typen. Das Go Team diskutiert nun über den
 [Vorschlag](https://github.com/golang/go/issues/77273),
@@ -50,17 +56,12 @@ veröffentlicht. Zudem gibt es einen zweiten Release Candidate für Go 1.26.
 Source Version eingestellt. Eine ebenfalls in Go geschriebene Alternative
 ist [SeaweedFS](https://github.com/seaweedfs/seaweedfs).
 
-06.01.2026 - Der Artikel
-[Welche Programmiersprachen 2026 zählen](https://www.golem.de/news/zwischen-ki-boom-und-cloudrealitaet-welche-programmiersprachen-2026-zaehlen-2601-203745.html)
-listet Go als unkomplizierte Cloudsprache, die wegen der engen Bindung von
-Container-Orchestrierung und Observability-Tools unersetzlich ist.
-
 25.12.2025 - Auf der Konferenz [FOSDEM 2026](https://fosdem.org/2026/) am
 Wochenende 31. Januar und 1. Februar in Brüssel gibt es wieder einen
 [Go Developer Room](https://fosdem.org/2026/schedule/track/go/). Darüber hinaus
 behandeln zahlreiche Vorträge in anderen Developer Rooms, etwa zu
 [Containers](https://fosdem.org/2026/schedule/track/containers/) und
-[Virtualization and Cloud Infrastructure](https://fosdem.org/2026/schedule/track/virtualization-and-cloud-infrastructure/)
+[Virtualization and Cloud Infrastructure](https://fosdem.org/2026/schedule/track/virtualization-and-cloud-infrastructure/),
 Softwareprojekte in Go.
 
 [Alle Nachrichten](News)
