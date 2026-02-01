@@ -56,14 +56,6 @@ veröffentlicht. Zudem gibt es einen zweiten Release Candidate für Go 1.26.
 Source Version eingestellt. Eine ebenfalls in Go geschriebene Alternative
 ist [SeaweedFS](https://github.com/seaweedfs/seaweedfs).
 
-25.12.2025 - Auf der Konferenz [FOSDEM 2026](https://fosdem.org/2026/) am
-Wochenende 31. Januar und 1. Februar in Brüssel gibt es wieder einen
-[Go Developer Room](https://fosdem.org/2026/schedule/track/go/). Darüber hinaus
-behandeln zahlreiche Vorträge in anderen Developer Rooms, etwa zu
-[Containers](https://fosdem.org/2026/schedule/track/containers/) und
-[Virtualization and Cloud Infrastructure](https://fosdem.org/2026/schedule/track/virtualization-and-cloud-infrastructure/),
-Softwareprojekte in Go.
-
 [Alle Nachrichten](News)
 
 ## Infrastruktur
