@@ -131,4 +131,6 @@ Implementierungen von Go.
 - [Goro](https://github.com/MagicalTux/goro) ist ein PHP-Interpreter in Go.
 - [FrankenPHP](https://frankenphp.dev/) ist ein PHP Application Server als
   Plugin des Webservers [Caddy](https://caddyserver.com/).
+- [Go-Starlark](https://github.com/google/starlark-go) ist ein Interpreter
+  für Starlark, ein Derivat von Python ohne Klassen und Exceptions.
 
