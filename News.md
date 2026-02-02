@@ -39,6 +39,10 @@
 
 # 2025
 
+* 01.02.2026 - Der Artikel [Open Source Backup für Datenresilienz und
+  Cloud-IT](https://www.computerweekly.com/de/feature/Plakar-Open-Source-Backup-fuer-Datenresilienz-und-Cloud-IT)
+  stellt das in Go geschriebene Ope Source (ISC License) Backup-System für
+  Cloud Native Umgebunden [Plakar](https://plakar.io/) vor.
 * 25.12.2025 - Auf der Konferenz [FOSDEM 2026](https://fosdem.org/2026/) am
   Wochenende 31. Januar und 1. Februar in Brüssel gibt es wieder einen
   [Go Developer Room](https://fosdem.org/2026/schedule/track/go/). Darüber hinaus
