@@ -118,6 +118,9 @@ Implementierungen von Go.
 
 ## Andere Sprachen
 
+- [XGo](https://github.com/goplus/xgo) ist eine Erweiterung von Go, die viele
+  syntaktische Vereinfachungen anbietet und das einfache Mischen von Code
+  in Go, C/C++, Python und Javascript ermöglicht.
 - [Borgo](https://github.com/borgo-lang/borgo) ist ein Compiler für eine
   Programmiersprache, die die Einfachheit von Go mit der Ausdrucksstärke von
   Rust kombinieren soll. Der Compiler ist ein Transpiler nach Go.
