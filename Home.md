@@ -25,6 +25,16 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.02.2026 - Gestern sind Go 1.25.7 und 1.24.13 sowie ein dritter Release
+Candidate für Go 1.26 erschienen. Darin sind die Sicherheitsprobleme
+[CVE-2025-61732](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61732)
+[CVE-2025-68121](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68121)
+behoben.
+
+05.02.2026 - Neben SeaweedFS ist auch [CubeFS](https://github.com/cubefs/cubefs)
+ein S3-kompatibler Storage Server in Go und damit ein potenzieller Ersatz
+für das abgekündigte MinIO.
+
 01.02.2026 - Der Artikel [Open Source Backup für Datenresilienz und
 Cloud-IT](https://www.computerweekly.com/de/feature/Plakar-Open-Source-Backup-fuer-Datenresilienz-und-Cloud-IT)
 stellt das in Go geschriebene Ope Source (ISC License) Backup-System für
@@ -46,20 +56,6 @@ webbasierte Anwendungen in Go.
 Vom Ansatz und den Features her vergleichbar mit 
 [Gin](https://gin-gonic.com/) oder [Chi](https://go-chi.io/),
 kommt es ohne weitere Abhängigkeiten zu Drittmodulen aus.
-
-12.01.2026 - Am kommenden Donnerstag werden Go 1.25.6 und 1.24.12 mit
-Sicherheitsupdates für
-[CVE-2025-61728](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61728),
-[CVE-2025-61726](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61726),
-[CVE-2025-68121](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68121),
-[CVE-2025-61731](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61731) und
-[CVE-2025-68119](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68119)
-veröffentlicht. Zudem gibt es einen zweiten Release Candidate für Go 1.26.
-
-10.01.2026 - Der bekannte verteilte Storage Server mit S3-kompatibler API
-[MinIO](https://github.com/minio/minio) hat die Weiterentwicklung der Open
-Source Version eingestellt. Eine ebenfalls in Go geschriebene Alternative
-ist [SeaweedFS](https://github.com/seaweedfs/seaweedfs).
 
 [Alle Nachrichten](News)
 

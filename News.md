@@ -2,6 +2,14 @@
 
 # 2026
 
+* 06.02.2026 - Gestern sind Go 1.25.7 und 1.24.13 sowie ein dritter Release
+  Candidate für Go 1.26 erschienen. Darin sind die Sicherheitsprobleme
+  [CVE-2025-61732](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61732)
+  [CVE-2025-68121](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68121)
+  behoben.
+* 05.02.2026 - Neben SeaweedFS ist auch [CubeFS](https://github.com/cubefs/cubefs)
+  ein S3-kompatibler Storage Server in Go und damit ein potenzieller Ersatz
+  für das abgekündigte MinIO.
 * 25.01.2026 - Neben [k9s](https://k9scli.io/) ist [ktop](https://ktop.app/)
   eine TUI, die Einblicke in einen Kubernetes Cluster liefert.
   Während bei k9s seinen Schwerpunkt in der Navigation durch die verschiedenen
