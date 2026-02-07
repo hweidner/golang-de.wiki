@@ -27,7 +27,7 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 06.02.2026 - Gestern sind Go 1.25.7 und 1.24.13 sowie ein dritter Release
 Candidate für Go 1.26 erschienen. Darin sind die Sicherheitsprobleme
-[CVE-2025-61732](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61732)
+[CVE-2025-61732](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61732) und
 [CVE-2025-68121](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-68121)
 behoben.
 
