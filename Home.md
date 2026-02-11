@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+11.02.2026 - Heute wurde [Go 1.26.0 freigegeben](https://go.dev/blog/go1.26).
+Zu den Neuerungen gehören zwei Sprachänderungen:
+Anonyme Objekte können mit `new()` nicht mehr nur erzeugt, sondern auch direkt
+initialisiert werden, und bei generischen Typen können die Typparameter sich
+selber referenzieren. Eine Übersicht über alle Änderungen geben die
+[Release Notes](https://go.dev/doc/go1.26).
+
 06.02.2026 - Gestern sind Go 1.25.7 und 1.24.13 sowie ein dritter Release
 Candidate für Go 1.26 erschienen. Darin sind die Sicherheitsprobleme
 [CVE-2025-61732](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-61732) und
