@@ -120,7 +120,9 @@ Implementierungen von Go.
 
 - [XGo](https://github.com/goplus/xgo) ist eine Erweiterung von Go, die viele
   syntaktische Vereinfachungen anbietet und das einfache Mischen von Code
-  in Go, C/C++, Python und Javascript ermöglicht.
+  in Go, C/C++, Python und Javascript ermöglicht. XGo ist der Nachfolger
+  der Sprache Go+, die Go für Schüler, Studenten, wissenschaftliche Anwendungen
+  und Skripting attraktiver machen sollte.
 - [Borgo](https://github.com/borgo-lang/borgo) ist ein Compiler für eine
   Programmiersprache, die die Einfachheit von Go mit der Ausdrucksstärke von
   Rust kombinieren soll. Der Compiler ist ein Transpiler nach Go.
@@ -128,8 +130,6 @@ Implementierungen von Go.
   AWK-Interpreter, geschrieben in Go.
 - [cxgo](https://github.com/gotranspile/cxgo) ist ein Transpiler von C nach Go.
 - [GoJa](https://github.com/dop251/goja) ist eine Javascript Runtime in Go.
-- [Go+](https://github.com/goplus/gop) ist eine Spracherweiterung, die Go für
-  Schüler, wissenschaftliche Anwendungen und Skripting attraktiver machen soll.
 - [Elvish](https://elv.sh/) ist eine in Go geschriebene Shell.
 - [Goro](https://github.com/MagicalTux/goro) ist ein PHP-Interpreter in Go.
 - [FrankenPHP](https://frankenphp.dev/) ist ein PHP Application Server als

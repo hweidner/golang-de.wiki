@@ -196,6 +196,8 @@ englisch).
 - [Implementing Lua Coroutines in
   Go](http://0value.com/implementing-lua-coroutines-in-Go)
 - [go-lua](https://github.com/Shopify/go-lua) ist ein LUA Interpreter in Go.
+- [golua](https://github.com/arnodel/golua) ist ein Compiler und eine Runtime
+  für Lua.
 
 ## Perl
 
