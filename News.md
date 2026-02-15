@@ -2,6 +2,9 @@
 
 # 2026
 
+* 14.01.2026 - Auf den [Chemnitzer Linuxtagen](https://chemnitzer.linux-tage.de/2026/)
+  am 28./29. März gibt es den Vortrag
+  [Easy Going: Programmierung mit Go](https://chemnitzer.linux-tage.de/2026/de/programm/beitrag/185).
 * 11.02.2026 - Heute wurde [Go 1.26.0 freigegeben](https://go.dev/blog/go1.26).
   Zu den Neuerungen gehören zwei Sprachänderungen:
   Anonyme Objekte können mit `new()` nicht mehr nur erzeugt, sondern auch direkt

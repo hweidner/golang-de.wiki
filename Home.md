@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+14.01.2026 - Auf den [Chemnitzer Linuxtagen](https://chemnitzer.linux-tage.de/2026/)
+am 28./29. März gibt es den Vortrag
+[Easy Going: Programmierung mit Go](https://chemnitzer.linux-tage.de/2026/de/programm/beitrag/185).
+
 11.02.2026 - Heute wurde [Go 1.26.0 freigegeben](https://go.dev/blog/go1.26).
 Zu den Neuerungen gehören zwei Sprachänderungen:
 Anonyme Objekte können mit `new()` nicht mehr nur erzeugt, sondern auch direkt
@@ -57,12 +61,6 @@ Performancedaten aus dem Kubernetes Metrics Server an.
 nur für Funktionen und Typen. Das Go Team diskutiert nun über den
 [Vorschlag](https://github.com/golang/go/issues/77273),
 diese auch für Methoden einzuführen.
-
-17.01.2026 - [Marten](https://gomarten.github.io/) ist ein neues Framework für
-webbasierte Anwendungen in Go.
-Vom Ansatz und den Features her vergleichbar mit 
-[Gin](https://gin-gonic.com/) oder [Chi](https://go-chi.io/),
-kommt es ohne weitere Abhängigkeiten zu Drittmodulen aus.
 
 [Alle Nachrichten](News)
 
