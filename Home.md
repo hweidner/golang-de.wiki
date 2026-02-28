@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+Am kommenden Donnerstag (5. März) wird es wieder ein Sicherheitsupdate für Go geben:
+Go 1.26.1 und 1.25.8 beheben die Schwachstellen
+[CVE-2026-27137](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27137), 
+[CVE-2026-27138](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27138), 
+[CVE-2026-25679](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-25679) und 
+[CVE-2026-27142](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27142).
+
 14.01.2026 - Auf den [Chemnitzer Linuxtagen](https://chemnitzer.linux-tage.de/2026/)
 am 28./29. März gibt es den Vortrag
 [Easy Going: Programmierung mit Go](https://chemnitzer.linux-tage.de/2026/de/programm/beitrag/185).
@@ -50,18 +57,7 @@ für das abgekündigte MinIO.
 Cloud-IT](https://www.computerweekly.com/de/feature/Plakar-Open-Source-Backup-fuer-Datenresilienz-und-Cloud-IT)
 stellt das in Go geschriebene Ope Source (ISC License) Backup-System für
 Cloud Native Umgebunden [Plakar](https://plakar.io/) vor.
-
-25.01.2026 - Neben [k9s](https://k9scli.io/) ist [ktop](https://ktop.app/)
-eine TUI, die Einblicke in einen Kubernetes Cluster liefert.
-Während bei k9s seinen Schwerpunkt in der Navigation durch die verschiedenen
-Kubernetes-Objekte, Manifeste und Logfiles hat, zeigt ktop vor allem
-Performancedaten aus dem Kubernetes Metrics Server an.
-
-23.01.2026 - Generics (parametrisierte Typen) gibt es seit Go 1.18, allerdings
-nur für Funktionen und Typen. Das Go Team diskutiert nun über den
-[Vorschlag](https://github.com/golang/go/issues/77273),
-diese auch für Methoden einzuführen.
-
+q
 [Alle Nachrichten](News)
 
 ## Infrastruktur
