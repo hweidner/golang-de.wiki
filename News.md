@@ -25,6 +25,10 @@
 * 05.02.2026 - Neben SeaweedFS ist auch [CubeFS](https://github.com/cubefs/cubefs)
   ein S3-kompatibler Storage Server in Go und damit ein potenzieller Ersatz
   für das abgekündigte MinIO.
+* 01.02.2026 - Der Artikel [Open Source Backup für Datenresilienz und
+  Cloud-IT](https://www.computerweekly.com/de/feature/Plakar-Open-Source-Backup-fuer-Datenresilienz-und-Cloud-IT)
+  stellt das in Go geschriebene Open Source (ISC License) Backup-System für
+  Cloud Native Umgebunden [Plakar](https://plakar.io/) vor.
 * 25.01.2026 - Neben [k9s](https://k9scli.io/) ist [ktop](https://ktop.app/)
   eine TUI, die Einblicke in einen Kubernetes Cluster liefert.
   Während bei k9s seinen Schwerpunkt in der Navigation durch die verschiedenen

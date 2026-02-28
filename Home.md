@@ -55,9 +55,9 @@ für das abgekündigte MinIO.
 
 01.02.2026 - Der Artikel [Open Source Backup für Datenresilienz und
 Cloud-IT](https://www.computerweekly.com/de/feature/Plakar-Open-Source-Backup-fuer-Datenresilienz-und-Cloud-IT)
-stellt das in Go geschriebene Ope Source (ISC License) Backup-System für
+stellt das in Go geschriebene Open Source (ISC License) Backup-System für
 Cloud Native Umgebunden [Plakar](https://plakar.io/) vor.
-q
+
 [Alle Nachrichten](News)
 
 ## Infrastruktur
