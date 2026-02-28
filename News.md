@@ -2,8 +2,8 @@
 
 # 2026
 
-* Am kommenden Donnerstag (5. März) wird es wieder ein Sicherheitsupdate für Go geben:
-  Go 1.26.1 und 1.25.8 beheben die Schwachstellen
+* 28.02.2026 - Am kommenden Donnerstag (5. März) wird es wieder ein Sicherheitsupdate
+  für Go geben: Go 1.26.1 und 1.25.8 beheben die Schwachstellen
   [CVE-2026-27137](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27137), 
   [CVE-2026-27138](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27138), 
   [CVE-2026-25679](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-25679) und 
