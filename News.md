@@ -2,6 +2,12 @@
 
 # 2026
 
+* Am kommenden Donnerstag (5. März) wird es wieder ein Sicherheitsupdate für Go geben:
+  Go 1.26.1 und 1.25.8 beheben die Schwachstellen
+  [CVE-2026-27137](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27137), 
+  [CVE-2026-27138](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27138), 
+  [CVE-2026-25679](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-25679) und 
+  [CVE-2026-27142](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27142).
 * 14.01.2026 - Auf den [Chemnitzer Linuxtagen](https://chemnitzer.linux-tage.de/2026/)
   am 28./29. März gibt es den Vortrag
   [Easy Going: Programmierung mit Go](https://chemnitzer.linux-tage.de/2026/de/programm/beitrag/185).
