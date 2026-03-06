@@ -18,6 +18,20 @@ englisch).
   Exercise](https://medium.com/@alistairisrael/dockerizing-java-ruby-go-elixir-and-crystal-a-comparative-exercise-part-1-4a077ba71e99)
   vergleicht Go, Java, Ruby, Elixir und Crystal bei der Dockerisierung einfacher Anwendungen.
 
+## Programmiersprachen-Index
+
+* [Redmonk Index](https://redmonk.com/sogrady/category/programming-languages/)
+  basierend auf Rankings aus GitHub (Code) und StackOverflow (Diskussionen)
+* [Tiobe Index](https://www.tiobe.com/tiobe-index/) - Auswertung von Suchtreffern
+  in verschiedenen Suchmaschinen
+* [PyPl Index](https://pypl.github.io/PYPL.html) - Auswertung von Suchanfragen bei
+  Google
+* [StackOverflow Survey](https://survey.stackoverflow.co/2025/technology), jährliche
+  Entwicklerbefragung zu verschiedenen Themen
+* [IEEE Ranking](https://spectrum.ieee.org/top-programming-languages-2025),
+  jährliche Analyse verschiedener Faktoren wie Web-Suchanfragen und Stellenangeboten
+* [Top 14 programming languages for 2025](https://www.itransition.com/developers/in-demand-programming-languages)
+
 ## Performance (Vergleich mehrerer Sprachen)
 
 - [Benchmark Game](https://benchmarksgame-team.pages.debian.net/benchmarksgame/)
