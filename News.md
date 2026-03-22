@@ -2,6 +2,9 @@
 
 # 2026
 
+* 22.03.2026 - [Kubara](https://github.com/kubara-io/kubara) ist ein freies
+  (Apache 2 Lizenz) CLI Tool zum Aufsetzen und Verwalten einer Kubernetes-Umgebung
+  und passendem GitOps Workflow.
 * 28.02.2026 - Am kommenden Donnerstag (5. März) wird es wieder ein Sicherheitsupdate
   für Go geben: Go 1.26.1 und 1.25.8 beheben die Schwachstellen
   [CVE-2026-27137](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27137), 
