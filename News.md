@@ -2,6 +2,11 @@
 
 # 2026
 
+* 26.03.2026 - Canonical hat den
+  [MicroCloud Cluster Manager](https://github.com/canonical/microcloud-cluster-manager)
+  in einem [Blogartikel](https://ubuntu.com//blog/introducing-microcloud-cluster-manager)
+  vorgestellt. Dabei handelt es sich um eine zentrale Verwaltungssoftware für Instanzen
+  der [MicroCloud](https://canonical.com/microcloud).
 * 22.03.2026 - [Kubara](https://github.com/kubara-io/kubara) ist ein freies
   (Apache 2 Lizenz) CLI Tool zum Aufsetzen und Verwalten einer Kubernetes-Umgebung
   und passendem GitOps Workflow.
@@ -11,7 +16,7 @@
   [CVE-2026-27138](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27138), 
   [CVE-2026-25679](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-25679) und 
   [CVE-2026-27142](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27142).
-* 14.01.2026 - Auf den [Chemnitzer Linuxtagen](https://chemnitzer.linux-tage.de/2026/)
+* 14.02.2026 - Auf den [Chemnitzer Linuxtagen](https://chemnitzer.linux-tage.de/2026/)
   am 28./29. März gibt es den Vortrag
   [Easy Going: Programmierung mit Go](https://chemnitzer.linux-tage.de/2026/de/programm/beitrag/185).
 * 11.02.2026 - Heute wurde [Go 1.26.0 freigegeben](https://go.dev/blog/go1.26).
