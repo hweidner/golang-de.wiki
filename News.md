@@ -2,6 +2,16 @@
 
 # 2026
 
+* 03.04.2026 - Am kommenden Dienstag (7. April) wird es wieder Security Updates in
+  Form der Versionen 1.26.2 und 1.25.9 geben. Die betroffenen Sicherheitsschwächen sind
+  [CVE-2026-32282](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32282),
+  [CVE-2026-32289](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32289),
+  [CVE-2026-33810](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33810),
+  [CVE-2026-27144](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27144),
+  [CVE-2026-27143](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27143),
+  [CVE-2026-32288](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32288),
+  [CVE-2026-32283](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32283) und
+  [CVE-2026-27140](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27140).
 * 26.03.2026 - Canonical hat den
   [MicroCloud Cluster Manager](https://github.com/canonical/microcloud-cluster-manager)
   in einem [Blogartikel](https://ubuntu.com//blog/introducing-microcloud-cluster-manager)

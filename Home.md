@@ -25,6 +25,17 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+03.04.2026 - Am kommenden Dienstag (7. April) wird es wieder Security Updates in
+Form der Versionen 1.26.2 und 1.25.9 geben. Die betroffenen Sicherheitsschwächen sind
+[CVE-2026-32282](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32282),
+[CVE-2026-32289](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32289),
+[CVE-2026-33810](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33810),
+[CVE-2026-27144](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27144),
+[CVE-2026-27143](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27143),
+[CVE-2026-32288](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32288),
+[CVE-2026-32283](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32283) und
+[CVE-2026-27140](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27140).
+
 26.03.2026 - Canonical hat den
 [MicroCloud Cluster Manager](https://github.com/canonical/microcloud-cluster-manager)
 in einem [Blogartikel](https://ubuntu.com//blog/introducing-microcloud-cluster-manager)
@@ -34,17 +45,6 @@ der [MicroCloud](https://canonical.com/microcloud).
 22.03.2026 - [Kubara](https://github.com/kubara-io/kubara) ist ein freies
 (Apache 2 Lizenz) CLI Tool zum Aufsetzen und Verwalten einer Kubernetes-Umgebung
 und passendem GitOps Workflow.
-
-28.02.2026 - Am kommenden Donnerstag (5. März) wird es wieder ein Sicherheitsupdate
-für Go geben: Go 1.26.1 und 1.25.8 beheben die Schwachstellen
-[CVE-2026-27137](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27137), 
-[CVE-2026-27138](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27138), 
-[CVE-2026-25679](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-25679) und 
-[CVE-2026-27142](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27142).
-
-14.02.2026 - Auf den [Chemnitzer Linuxtagen](https://chemnitzer.linux-tage.de/2026/)
-am 28./29. März gibt es den Vortrag
-[Easy Going: Programmierung mit Go](https://chemnitzer.linux-tage.de/2026/de/programm/beitrag/185).
 
 [Alle Nachrichten](News)
 
