@@ -1,8 +1,7 @@
-Externe Links zu Go
-===================
+# Externe Links zu Go
 
-Übersichtsartikel
------------------
+## Übersichtsartikel
+
 
 - [Go - Programmiersprache](http://de.wikipedia.org/wiki/Go_%28Programmiersprache%29)
   in der deutschen Wikipedia.
@@ -13,8 +12,7 @@ Externe Links zu Go
   mit Installationshinweisen, Literaturliste und Linksammlung.
 - [Golang: Die einfache Programmiersprache aus dem Hause Google](https://www.ionos.de/digitalguide/server/knowhow/golang/)
 
-Einführung und Tutorials
-------------------------
+## Einführung und Tutorials
 
 - Artikelserie [Ein Einstieg in die Programmiersprache Go](https://heise.de/-4282998)
   auf Heise online ([Teil 2](https://heise.de/-4317947))
@@ -28,8 +26,7 @@ Einführung und Tutorials
 - Online-Buch [Die Programmiersprache Go](https://www.gobuch.de/gobuch/), im Aufbau (dazugehöriger [Twitter-Kanal](https://twitter.com/gobuch_de))
 - [Golang Tutorial: So programmieren Sie mit Go](https://www.computerwoche.de/a/so-programmieren-sie-mit-go,3613178)
 
-Weiterführende Artikel
-----------------------
+## Weiterführende Artikel
 
 ### Allgemeines
 
@@ -72,8 +69,7 @@ Weiterführende Artikel
 - [Hidden Champion - SQLite Datenbanken in Go](https://www.innoq.com/de/blog/sqlite-and-go/)
 
  
-Vorträge auf FLOSS-Events
--------------------------
+## Vorträge auf FLOSS-Events
 
 - [Go - eine moderne
   Programmiersprache](https://entropia.de/wiki/images/4/4f/Gpn12-Go.pdf)
@@ -95,8 +91,7 @@ Vorträge auf FLOSS-Events
 - [Die Programmiersprache Go](http://fuz.su/~fuz/talks/go/go.pdf)
   (Vortrag am Linuxtag 2013)
 
-Videos
-------
+## Videos
 
 - [Golang Tutorial - Einführung und Installation](https://www.youtube.com/watch?v=V02OnQmQEks)
 - [Einführung in Go — ein Gopher im Netz](https://jaxenter.de/go-einfuehrung-video-jax-86687)
@@ -108,6 +103,8 @@ Videos
 - [Go als Programmiersprache für Backend und Frontend: Interview mit Frank Müller](https://www.youtube.com/watch?v=LGqlkqqsJO0)
 - [Die Progammiersprache Go](https://media.ccc.de/v/fsacgn.2019.11.go), Vortrag am Freier-Software-Abend Köln 2019
 - [Einführung in Go](https://media.ccc.de/v/camp19-85-einfhrung-in-go), CCC Technik Camp 2019
+- [Easy Going: Programmierung mit Go](https://media.ccc.de/v/clt26-185-easy-going-programmierung-mit-go),
+  Vortrag bei dem CLT 2026 mit viel Live Coding
 - [Go für Programmierer](https://www.youtube.com/watch?v=Bq9zubsyPSg) von der GPN 18
 - [Von Taschenratten und Typen: Die Programmiersprache Go ](https://media.ccc.de/v/cccac-taschenratten),
   CCC Aachen, 2016
@@ -119,8 +116,7 @@ Videos
 - Playlist: [Golang Tutorial Deutsch](https://www.youtube.com/watch?v=9GAYj92SqOc&list=PLStQc0GqppuXxopO-pCAJWyqP7a5_IwSg)
 - [Go Generics Tutorial](https://www.youtube.com/watch?v=EdonvtyK8AA)
 
-Wissenschaftliche Arbeiten und Lehre
-------------------------------------
+## Wissenschaftliche Arbeiten und Lehre
 
 - Vorlesung "Modellierung nebenläufiger Systeme" an der Uni Duisburg/Essen, Folien von
   2016 und 2012 (Folien nicht mehr online).
@@ -137,15 +133,13 @@ Wissenschaftliche Arbeiten und Lehre
   Vorlesungsskript an der Uni Frankfurt, 2015
   ([Folien dazu](http://www.sepl.informatik.uni-frankfurt.de/2014-ws/b-ps2/folien-01.pdf))
 
-Presseartikel
--------------
+## Presseartikel
 
 - [Go-Channel von Golem](https://www.golem.de/specials/go/)
 - [Mit Go getaggte Artikel beim Linux-Magazin](http://www.linux-magazin.de/tag/go/)
 - [Go-Channel von entwickler.de](https://entwickler.de/?s=Go) (ehemals JAXenter)
 
-Communities
------------
+## Communities
 
 - Diskussionsforum
   [Die Programmiersprache Go](https://mewe.com/group/5c4b0dcb1c1ea52d0c45b6b0)
@@ -159,8 +153,7 @@ Communities
   abgekündigt.)
 - [Online-Ressourcen über Go](https://geekflare.com/de/learn-golang/)
 
-Usergroups / Meetups
---------------------
+## Usergroups / Meetups
 
 - [Berlin](http://www.meetup.com/golang-users-berlin/)
 - [Darmstadt](https://www.meetup.com/de-DE/Gophers-Darmstadt/)
