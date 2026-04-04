@@ -2,6 +2,9 @@
 
 # 2026
 
+* 04.04.2026 - Content Management Systeme waren lange Zeit eine Domäne von
+  Skriptsprachen, vor allem PHP. Mit [spurtCMS](https://github.com/spurtcms)
+  gibt es eine interessante Open Source Alternative in Go.
 * 03.04.2026 - Am kommenden Dienstag (7. April) wird es wieder Security Updates in
   Form der Versionen 1.26.2 und 1.25.9 geben. Die betroffenen Sicherheitsschwächen sind
   [CVE-2026-32282](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32282),
