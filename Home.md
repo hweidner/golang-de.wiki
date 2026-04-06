@@ -25,6 +25,17 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.04.2026 - [Vinkuja](https://vikunja.io/) ist ein webbasiertes Tool zur
+Afgabenverwaltung in Go.
+
+06.04.2026 - Das Go-Team diskutiert über den Vorschlag,
+[UUID als eigenen Datentyp in die Standardbibliothek
+aufzunehmen](https://github.com/golang/go/issues/62026#issuecomment-4041188661).
+
+05.04.2026 - Im Rahmen einer Artikelserie über die Interna der Go Runtime wird der
+[Scheduler für Goroutinen(https://internals-for-interns.com/posts/go-runtime-scheduler/)
+beleuchtet.
+
 04.04.2026 - Content Management Systeme waren lange Zeit eine Domäne von
 Skriptsprachen, vor allem PHP. Mit [spurtCMS](https://github.com/spurtcms)
 gibt es eine interessante Open Source Alternative in Go.
@@ -45,10 +56,6 @@ Form der Versionen 1.26.2 und 1.25.9 geben. Die betroffenen Sicherheitsschwäche
 in einem [Blogartikel](https://ubuntu.com//blog/introducing-microcloud-cluster-manager)
 vorgestellt. Dabei handelt es sich um eine zentrale Verwaltungssoftware für Instanzen
 der [MicroCloud](https://canonical.com/microcloud).
-
-22.03.2026 - [Kubara](https://github.com/kubara-io/kubara) ist ein freies
-(Apache 2 Lizenz) CLI Tool zum Aufsetzen und Verwalten einer Kubernetes-Umgebung
-und passendem GitOps Workflow.
 
 [Alle Nachrichten](News)
 
