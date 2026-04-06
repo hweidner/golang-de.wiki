@@ -8,7 +8,7 @@
   [UUID als eigenen Datentyp in die Standardbibliothek
   aufzunehmen](https://github.com/golang/go/issues/62026#issuecomment-4041188661).
 * 05.04.2026 - Im Rahmen einer Artikelserie über die Interna der Go Runtime wird der
-  [Scheduler für Goroutinen(https://internals-for-interns.com/posts/go-runtime-scheduler/)
+  [Scheduler für Goroutinen](https://internals-for-interns.com/posts/go-runtime-scheduler/)
   beleuchtet.
 * 04.04.2026 - Content Management Systeme waren lange Zeit eine Domäne von
   Skriptsprachen, vor allem PHP. Mit [spurtCMS](https://github.com/spurtcms)
