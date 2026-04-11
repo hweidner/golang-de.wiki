@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+11.04.2026 - [sops](https://github.com/getsops/sops) ist ein freies Tool (MPLv2)
+zur verschlüsselten Speicherung und dem sicheren Austausch von Informationen.
+
 06.04.2026 - [Vinkuja](https://vikunja.io/) ist ein webbasiertes Tool zur
 Afgabenverwaltung in Go.
 
