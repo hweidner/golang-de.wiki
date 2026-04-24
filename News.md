@@ -2,6 +2,10 @@
 
 # 2026
 
+* 24.04.2026 - CLI Programme in Go werden meist statisch mit den benötigten
+  Libraries und der Go-Runtime gebaut und sind dementsprechend groß.
+  [Go Busybox](https://github.com/u-root/gobusybox) kann mehrere CLI Programme
+  in ein gemeinsames Binary packen und dadurch Platz sparen.
 * 11.04.2026 - [sops](https://github.com/getsops/sops) ist ein freies Tool (MPLv2)
   zur verschlüsselten Speicherung und dem sicheren Austausch von Informationen.
 * 06.04.2026 - [Vinkuja](https://vikunja.io/) ist ein webbasiertes Tool zur

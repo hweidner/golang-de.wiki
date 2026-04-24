@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+24.04.2026 - CLI Programme in Go werden meist statisch mit den benötigten
+Libraries und der Go-Runtime gebaut und sind dementsprechend groß.
+[Go Busybox](https://github.com/u-root/gobusybox) kann mehrere CLI Programme
+in ein gemeinsames Binary packen und dadurch Platz sparen.
+
 11.04.2026 - [sops](https://github.com/getsops/sops) ist ein freies Tool (MPLv2)
 zur verschlüsselten Speicherung und dem sicheren Austausch von Informationen.
 
@@ -42,23 +47,6 @@ beleuchtet.
 04.04.2026 - Content Management Systeme waren lange Zeit eine Domäne von
 Skriptsprachen, vor allem PHP. Mit [spurtCMS](https://github.com/spurtcms)
 gibt es eine interessante Open Source Alternative in Go.
-
-03.04.2026 - Am kommenden Dienstag (7. April) wird es wieder Security Updates in
-Form der Versionen 1.26.2 und 1.25.9 geben. Die betroffenen Sicherheitsschwächen sind
-[CVE-2026-32282](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32282),
-[CVE-2026-32289](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32289),
-[CVE-2026-33810](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33810),
-[CVE-2026-27144](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27144),
-[CVE-2026-27143](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27143),
-[CVE-2026-32288](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32288),
-[CVE-2026-32283](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32283) und
-[CVE-2026-27140](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-27140).
-
-26.03.2026 - Canonical hat den
-[MicroCloud Cluster Manager](https://github.com/canonical/microcloud-cluster-manager)
-in einem [Blogartikel](https://ubuntu.com//blog/introducing-microcloud-cluster-manager)
-vorgestellt. Dabei handelt es sich um eine zentrale Verwaltungssoftware für Instanzen
-der [MicroCloud](https://canonical.com/microcloud).
 
 [Alle Nachrichten](News)
 
