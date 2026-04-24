@@ -2,6 +2,11 @@
 
 # 2026
 
+* 24.04.2026 - [lfk](https://github.com/janosmiko/lfk) ist ein freies (Apache 2
+  Lizenz) TUI Tool zum Management von Kubernetes-Ressourcen in Go.
+  Wie k9s erlaubt lfk eine Navigation durch die Kubernetes-Objekte.
+  Die Hierarchieebenen sind in drei Spalten angeordnet, was bei hinreichend
+  großem Terminal eine sehr übersichtliche Darstellung ermöglicht.
 * 24.04.2026 - CLI Programme in Go werden meist statisch mit den benötigten
   Libraries und der Go-Runtime gebaut und sind dementsprechend groß.
   [Go Busybox](https://github.com/u-root/gobusybox) kann mehrere CLI Programme
