@@ -14,7 +14,7 @@
 * 11.04.2026 - [sops](https://github.com/getsops/sops) ist ein freies Tool (MPLv2)
   zur verschlüsselten Speicherung und dem sicheren Austausch von Informationen.
 * 06.04.2026 - [Vinkuja](https://vikunja.io/) ist ein webbasiertes Tool zur
-  Afgabenverwaltung in Go.
+  Aufgabenverwaltung in Go.
 * 06.04.2026 - Das Go-Team diskutiert über den Vorschlag,
   [UUID als eigenen Datentyp in die Standardbibliothek
   aufzunehmen](https://github.com/golang/go/issues/62026#issuecomment-4041188661).

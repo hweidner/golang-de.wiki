@@ -40,7 +40,7 @@ in ein gemeinsames Binary packen und dadurch Platz sparen.
 zur verschlüsselten Speicherung und dem sicheren Austausch von Informationen.
 
 06.04.2026 - [Vinkuja](https://vikunja.io/) ist ein webbasiertes Tool zur
-Afgabenverwaltung in Go.
+Aufgabenverwaltung in Go.
 
 06.04.2026 - Das Go-Team diskutiert über den Vorschlag,
 [UUID als eigenen Datentyp in die Standardbibliothek
