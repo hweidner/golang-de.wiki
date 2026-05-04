@@ -90,6 +90,8 @@ Implementierungen von Go.
   [GoNB](https://github.com/janpfeifer/gonb) sind Go-Kernel für Jupyter Notebook
 - [Gore](https://github.com/motemen/gore), ein REPL (read-eval-print-loop)
   zum interaktiven Testen von Go-Code
+- [MVM](https://github.com/mvm-sh/mvm) ist ein weiterer Go-Interpreter vom
+  selben Autor wie Yaegi
 
 ## Transpiler
 
