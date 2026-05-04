@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+04.05.2026 - Am kommenden Donnerstag (7.5.) sollen Go 1.26.3 und 1.15.10
+freigegeben werden. Darin sind die Sicherheitsprobleme
+[CVE-2026-39836](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-39836) und
+[CVE-2026-42501](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-42501)
+behoben.
+
 24.04.2026 - [lfk](https://github.com/janosmiko/lfk) ist ein freies (Apache 2
 Lizenz) TUI Tool zum Management von Kubernetes-Ressourcen in Go.
 Wie k9s erlaubt lfk eine Navigation durch die Kubernetes-Objekte.
@@ -45,14 +51,6 @@ Aufgabenverwaltung in Go.
 06.04.2026 - Das Go-Team diskutiert über den Vorschlag,
 [UUID als eigenen Datentyp in die Standardbibliothek
 aufzunehmen](https://github.com/golang/go/issues/62026#issuecomment-4041188661).
-
-05.04.2026 - Im Rahmen einer Artikelserie über die Interna der Go Runtime wird der
-[Scheduler für Goroutinen](https://internals-for-interns.com/posts/go-runtime-scheduler/)
-beleuchtet.
-
-04.04.2026 - Content Management Systeme waren lange Zeit eine Domäne von
-Skriptsprachen, vor allem PHP. Mit [spurtCMS](https://github.com/spurtcms)
-gibt es eine interessante Open Source Alternative in Go.
 
 [Alle Nachrichten](News)
 

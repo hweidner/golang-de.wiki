@@ -2,6 +2,11 @@
 
 # 2026
 
+* 04.05.2026 - Am kommenden Donnerstag (7.5.) sollen Go 1.26.3 und 1.15.10
+  freigegeben werden. Darin sind die Sicherheitsprobleme
+  [CVE-2026-39836](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-39836) und
+  [CVE-2026-42501](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-42501)
+  behoben.
 * 24.04.2026 - [lfk](https://github.com/janosmiko/lfk) ist ein freies (Apache 2
   Lizenz) TUI Tool zum Management von Kubernetes-Ressourcen in Go.
   Wie k9s erlaubt lfk eine Navigation durch die Kubernetes-Objekte.
