@@ -2,6 +2,8 @@
 
 # 2026
 
+* 31.05.2026 - [Scorecard](https://github.com/ossf/scorecard) ist ein Tool für
+  Security Checks von Open Source Projekten.
 * 04.05.2026 - Am kommenden Donnerstag (7.5.) sollen Go 1.26.3 und 1.15.10
   freigegeben werden. Darin sind die Sicherheitsprobleme
   [CVE-2026-39836](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-39836) und

@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+31.05.2026 - [Scorecard](https://github.com/ossf/scorecard) ist ein Tool für
+Security Checks von Open Source Projekten.
+
 04.05.2026 - Am kommenden Donnerstag (7.5.) sollen Go 1.26.3 und 1.15.10
 freigegeben werden. Darin sind die Sicherheitsprobleme
 [CVE-2026-39836](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-39836) und
@@ -41,16 +44,6 @@ großem Terminal eine sehr übersichtliche Darstellung ermöglicht.
 Libraries und der Go-Runtime gebaut und sind dementsprechend groß.
 [Go Busybox](https://github.com/u-root/gobusybox) kann mehrere CLI Programme
 in ein gemeinsames Binary packen und dadurch Platz sparen.
-
-11.04.2026 - [sops](https://github.com/getsops/sops) ist ein freies Tool (MPLv2)
-zur verschlüsselten Speicherung und dem sicheren Austausch von Informationen.
-
-06.04.2026 - [Vinkuja](https://vikunja.io/) ist ein webbasiertes Tool zur
-Aufgabenverwaltung in Go.
-
-06.04.2026 - Das Go-Team diskutiert über den Vorschlag,
-[UUID als eigenen Datentyp in die Standardbibliothek
-aufzunehmen](https://github.com/golang/go/issues/62026#issuecomment-4041188661).
 
 [Alle Nachrichten](News)
 
