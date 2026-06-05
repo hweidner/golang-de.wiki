@@ -25,25 +25,14 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+05.06.2026 - Diese Woche wurden Go 1.26.4 und 1.25.11 veröffentlicht. Darin
+sind Sicherheitsprobleme in den Bibliotheken
+[mime](https://pkg.go.dev/mime),
+[crypto/x509](https://pkg.go.dev/crypto/x509) und
+[net/textproto](https://pkg.go.dev/net/textproto) behoben.
+
 31.05.2026 - [Scorecard](https://github.com/ossf/scorecard) ist ein Tool für
 Security Checks von Open Source Projekten.
-
-04.05.2026 - Am kommenden Donnerstag (7.5.) sollen Go 1.26.3 und 1.15.10
-freigegeben werden. Darin sind die Sicherheitsprobleme
-[CVE-2026-39836](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-39836) und
-[CVE-2026-42501](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-42501)
-behoben.
-
-24.04.2026 - [lfk](https://github.com/janosmiko/lfk) ist ein freies (Apache 2
-Lizenz) TUI Tool zum Management von Kubernetes-Ressourcen in Go.
-Wie k9s erlaubt lfk eine Navigation durch die Kubernetes-Objekte.
-Die Hierarchieebenen sind in drei Spalten angeordnet, was bei hinreichend
-großem Terminal eine sehr übersichtliche Darstellung ermöglicht.
-
-24.04.2026 - CLI Programme in Go werden meist statisch mit den benötigten
-Libraries und der Go-Runtime gebaut und sind dementsprechend groß.
-[Go Busybox](https://github.com/u-root/gobusybox) kann mehrere CLI Programme
-in ein gemeinsames Binary packen und dadurch Platz sparen.
 
 [Alle Nachrichten](News)
 

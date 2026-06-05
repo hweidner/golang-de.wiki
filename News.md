@@ -2,6 +2,11 @@
 
 # 2026
 
+* 05.06.2026 - Diese Woche wurden Go 1.26.4 und 1.25.11 veröffentlicht. Darin
+  sind Sicherheitsprobleme in den Bibliotheken
+  [mime](https://pkg.go.dev/mime),
+  [crypto/x509](https://pkg.go.dev/crypto/x509) und
+  [net/textproto](https://pkg.go.dev/net/textproto) behoben.
 * 31.05.2026 - [Scorecard](https://github.com/ossf/scorecard) ist ein Tool für
   Security Checks von Open Source Projekten.
 * 04.05.2026 - Am kommenden Donnerstag (7.5.) sollen Go 1.26.3 und 1.15.10
