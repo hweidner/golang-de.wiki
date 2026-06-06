@@ -108,6 +108,12 @@ Implementierungen von Go.
   Sum Types, vereinfachte Fehlerbehandlung und Konstrukte der Funktionalen
   Programmierung.
 
+## Preprocessors
+
+* [Gown](https://github.com/glycerine/gown) (Go+Own) ist ein Präprozessor, der
+  Compile-Time Ownership-Modell bietet, vergleichbar mit dem Borrow-Checker
+  von Rust/Pony.
+
 ## Embedded Systems
 
 - [EmGo](https://github.com/ziutek/emgo) ist ein (Cross-)Compiler für
