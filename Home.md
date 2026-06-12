@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+14.06.2026 - In etwa zwei Monaten soll Go 1.27 freigegeben werden. Die
+[vorläufigen Release Notes](https://tip.golang.org/doc/go1.27) geben eine
+Einstimmung auf die zu erwartenden Changes, unter denen sich auch drei
+kleinere Sprachänderungen befinden.
+
 05.06.2026 - Diese Woche wurden Go 1.26.4 und 1.25.11 veröffentlicht. Darin
 sind Sicherheitsprobleme in den Bibliotheken
 [mime](https://pkg.go.dev/mime),
