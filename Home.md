@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+16.06.2026 - Fast alle Frameworks zu GUI Programmierung in Go nutzen CGO
+zum Aufruf nativer Grafikprimitive der jeweiligen Plattform,
+was plattformübergreifende Entwicklung und Cross Compiling erschwert.
+[GoGPU](https://github.com/gogpu) bietet GUI und GPU Computing und kommt
+vollständig ohne CGO aus.
+
 14.06.2026 - In etwa zwei Monaten soll Go 1.27 freigegeben werden. Die
 [vorläufigen Release Notes](https://tip.golang.org/doc/go1.27) geben eine
 Einstimmung auf die zu erwartenden Changes, unter denen sich auch drei
