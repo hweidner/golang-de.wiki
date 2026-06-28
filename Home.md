@@ -27,9 +27,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 28.06.2026 - Beim Compilieren für die AMD64 Architektur erzeugt der Go Compiler
 standardmäßig Code für die älteste x86_64 Microarchitektur v1, was sich aber
-mit der Environment-Variablen GOAMD64 steuern lässt.. Ein
+mit der Environment-Variablen GOAMD64 steuern lässt. Ein
 [Artikel](https://lemire.me/blog/2026/06/06/how-much-do-amd64-microarchitecture-levels-help-in-go/)
-beleuchtet die möglichen Performancegewinn bei verschiedenen CPU-intensiven
+beleuchtet den möglichen Performancegewinn bei verschiedenen CPU-intensiven
 Aufgaben.
 
 16.06.2026 - Fast alle Frameworks zu GUI Programmierung in Go nutzen CGO
