@@ -2,6 +2,10 @@
 
 # 2026
 
+* 02.07.2026 - Am kommenden Dienstag (7.7.) gibt es wieder ein Security Update
+  in Form von Go 1.26.5 und 1.25.12. Darin wird die Sicherheitslücke
+  [CVE-2026-39822](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-39822)
+  adressiert.
 * 28.06.2026 - Beim Compilieren für die AMD64 Architektur erzeugt der Go Compiler
   standardmäßig Code für die älteste x86_64 Microarchitektur v1, was sich aber
   mit der Environment-Variablen GOAMD64 steuern lässt. Ein

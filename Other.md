@@ -370,4 +370,5 @@ englisch).
 ## Zig
 
 - [Zig Is Quietly Doing What Go Fans Always Wanted](https://abhinavvsingh.medium.com/zig-is-quietly-doing-what-go-fans-always-wanted-fe0778e16ce1)
+- [Why Zig instead of C, Rust or Go?](https://tomas-svojanovsky.medium.com/why-zig-instead-of-c-rust-or-go-662a6c7031c4)
 

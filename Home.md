@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+02.07.2026 - Am kommenden Dienstag (7.7.) gibt es wieder ein Security Update
+in Form von Go 1.26.5 und 1.25.12. Darin wird die Sicherheitslücke
+[CVE-2026-39822](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-39822)
+adressiert.
+
 28.06.2026 - Beim Compilieren für die AMD64 Architektur erzeugt der Go Compiler
 standardmäßig Code für die älteste x86_64 Microarchitektur v1, was sich aber
 mit der Environment-Variablen GOAMD64 steuern lässt. Ein
@@ -42,15 +47,6 @@ vollständig ohne CGO aus.
 [vorläufigen Release Notes](https://tip.golang.org/doc/go1.27) geben eine
 Einstimmung auf die zu erwartenden Changes, unter denen sich auch drei
 kleinere Sprachänderungen befinden.
-
-05.06.2026 - Diese Woche wurden Go 1.26.4 und 1.25.11 veröffentlicht. Darin
-sind Sicherheitsprobleme in den Bibliotheken
-[mime](https://pkg.go.dev/mime),
-[crypto/x509](https://pkg.go.dev/crypto/x509) und
-[net/textproto](https://pkg.go.dev/net/textproto) behoben.
-
-31.05.2026 - [Scorecard](https://github.com/ossf/scorecard) ist ein Tool für
-Security Checks von Open Source Projekten.
 
 [Alle Nachrichten](News)
 
