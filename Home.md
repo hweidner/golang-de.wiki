@@ -25,6 +25,9 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+11.07.2026 - [Gickup](https://github.com/cooperspencer/gickup) ist ein
+Backup-Tool für Git Repositories.
+
 02.07.2026 - Am kommenden Dienstag (7.7.) gibt es wieder ein Security Update
 in Form von Go 1.26.5 und 1.25.12. Darin wird die Sicherheitslücke
 [CVE-2026-39822](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-39822)
