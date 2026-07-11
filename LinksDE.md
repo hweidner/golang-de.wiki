@@ -11,6 +11,7 @@
 - [Hinweise zu Go](https://maurer-berlin.eu/go/) von Dr. Christian Maurer
   mit Installationshinweisen, Literaturliste und Linksammlung.
 - [Golang: Die einfache Programmiersprache aus dem Hause Google](https://www.ionos.de/digitalguide/server/knowhow/golang/)
+- [Going Go](https://blog.stefan-betz.net/2026/06/20/going-golang/)
 
 ## Einführung und Tutorials
 
