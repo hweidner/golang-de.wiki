@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+11.07.2026 - Der Artikel [Socket-Activation for a Go HTTP service. Part 1: On Linux with
+systemd.](https://poweruser.blog/socket-activation-for-a-go-http-service-part-1-on-linux-with-systemd-0e530ed463a3)
+erklärt, wie man einen Go Service implementiert, der nur bei Bedarf läuft
+und Speicher verbraucht. Die Aktivierung geschieht über Systemd, die Terminierung
+bei Nichtnutzung programmatisch im Service selber.
+
 11.07.2026 - [Gickup](https://github.com/cooperspencer/gickup) ist ein
 Backup-Tool für Git Repositories.
 
