@@ -2,6 +2,12 @@
 
 # 2026
 
+* 08.08.2026 - Am kommenden Dienstag (11.8.) werden Go 1.26.6 und 1.25.13
+  freigegeben. Darin sind die Sicherheitsprobleme
+  [CVE-2026-56865](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56865),
+  [CVE-2026-56864](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56864) und
+  [CVE-2026-33818](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33818)
+  behoben.
 * 11.07.2026 - Der Artikel [Socket-Activation for a Go HTTP service. Part 1: On Linux with
   systemd.](https://poweruser.blog/socket-activation-for-a-go-http-service-part-1-on-linux-with-systemd-0e530ed463a3)
   erklärt, wie man einen Go Service implementiert, der nur bei Bedarf läuft
