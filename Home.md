@@ -30,7 +30,7 @@ freigegeben. Darin sind die Sicherheitsprobleme
 [CVE-2026-56865](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56865),
 [CVE-2026-56864](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56864) und
 [CVE-2026-33818](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33818)
-behoben.
+behoben. Update: das Release verschiebt sich auf Donnerstag 13.8.
 
 11.07.2026 - Der Artikel [Socket-Activation for a Go HTTP service. Part 1: On Linux with
 systemd.](https://poweruser.blog/socket-activation-for-a-go-http-service-part-1-on-linux-with-systemd-0e530ed463a3)
