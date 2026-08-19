@@ -2,6 +2,9 @@
 
 # 2026
 
+* 19.08.2026 - Heute wurden [Go 1.27.0](https://go.dev/doc/go1.27),
+  1.26.6 und 1.25.14 veröffentlicht.
+  Letzteres dürfte damit das letzte Release der Version 1.25 gewesen sein.
 * 08.08.2026 - Am kommenden Dienstag (11.8.) werden Go 1.26.6 und 1.25.13
   freigegeben. Darin sind die Sicherheitsprobleme
   [CVE-2026-56865](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56865),
