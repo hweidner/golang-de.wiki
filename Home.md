@@ -25,16 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+01.09.2026 - Mit Go 1.27.1 (und 1.26.8) gibt es das erste Update für Go 1.27,
+in dem kleinere Fehler in allen Subsystemen behoben werden.
+
 19.08.2026 - Heute wurden [Go 1.27.0](https://go.dev/doc/go1.27),
 1.26.6 und 1.25.14 veröffentlicht.
 Letzteres dürfte damit das letzte Release der Version 1.25 gewesen sein.
-
-08.08.2026 - Am kommenden Dienstag (11.8.) werden Go 1.26.6 und 1.25.13
-freigegeben. Darin sind die Sicherheitsprobleme
-[CVE-2026-56865](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56865),
-[CVE-2026-56864](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56864) und
-[CVE-2026-33818](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33818)
-behoben. Update: das Release verschiebt sich auf Donnerstag 13.8.
 
 11.07.2026 - Der Artikel [Socket-Activation for a Go HTTP service. Part 1: On Linux with
 systemd.](https://poweruser.blog/socket-activation-for-a-go-http-service-part-1-on-linux-with-systemd-0e530ed463a3)
