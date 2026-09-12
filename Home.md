@@ -25,6 +25,11 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+12.09.2026 - [pg_migrate](https://gitlab.com/dalibo/pg_migrate) ist ein in Go
+geschriebenes Tool zur Mogration von Oracle und MySQL/MariaDB Datenbanken nach
+PostgreSQL. Es hat jetzt [die Version 1.0
+erreicht](https://www.postgresql.org/about/news/postgresql-migrator-10-first-stable-release-3377/).
+
 01.09.2026 - Mit Go 1.27.1 (und 1.26.8) gibt es das erste Update für Go 1.27,
 in dem kleinere Fehler in allen Subsystemen behoben werden.
 
