@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+20.09.2026 - Das ehemals beliebte webbasierte Docker Management-Tool Portainer
+wird die neue Version 3 nicht mehr als Freie Software anbieten, sondern auf
+eine Source Available Lizenz (BSL 1.1) setzen.
+[Arcane](https://github.com/getarcaneapp/arcane) ist eine vielversprechende
+Alternative in Go unter BSD Lizenz.
+
 12.09.2026 - [pg_migrate](https://gitlab.com/dalibo/pg_migrate) ist ein in Go
 geschriebenes Tool zur Migration von Oracle und MySQL/MariaDB Datenbanken nach
 PostgreSQL. Es hat jetzt [die Version 1.0
@@ -36,15 +42,6 @@ in dem kleinere Fehler in allen Subsystemen behoben werden.
 19.08.2026 - Heute wurden [Go 1.27.0](https://go.dev/doc/go1.27),
 1.26.6 und 1.25.14 veröffentlicht.
 Letzteres dürfte damit das letzte Release der Version 1.25 gewesen sein.
-
-11.07.2026 - Der Artikel [Socket-Activation for a Go HTTP service. Part 1: On Linux with
-systemd.](https://poweruser.blog/socket-activation-for-a-go-http-service-part-1-on-linux-with-systemd-0e530ed463a3)
-erklärt, wie man einen Go Service implementiert, der nur bei Bedarf läuft
-und Speicher verbraucht. Die Aktivierung geschieht über Systemd, die Terminierung
-bei Nichtnutzung programmatisch im Service selber.
-
-11.07.2026 - [Gickup](https://github.com/cooperspencer/gickup) ist ein
-Backup-Tool für Git Repositories.
 
 [Alle Nachrichten](News)
 

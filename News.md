@@ -2,6 +2,11 @@
 
 # 2026
 
+* 20.09.2026 - Das ehemals beliebte webbasierte Docker Management-Tool Portainer
+  wird die neue Version 3 nicht mehr als Freie Software anbieten, sondern auf
+  eine Source Available Lizenz (BSL 1.1) setzen.
+  [Arcane](https://github.com/getarcaneapp/arcane) ist eine vielversprechende
+  Alternative in Go unter BSD Lizenz.
 * 12.09.2026 - [pg_migrate](https://gitlab.com/dalibo/pg_migrate) ist ein in Go
   geschriebenes Tool zur Migration von Oracle und MySQL/MariaDB Datenbanken nach
   PostgreSQL. Es hat jetzt [die Version 1.0
