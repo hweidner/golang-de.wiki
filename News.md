@@ -2,6 +2,9 @@
 
 # 2026
 
+* 06.10.2026 - Am kommenden Donnerstag (8.10.) werden Go 1.27.2 und 1.26.9 veröffentlicht.
+  Darin werden Sicherheitsprobleme aus zehn CVEs beseitigt,
+  deren Inhalt wie immer nicht im Vorfeld bekannt ist.
 * 20.09.2026 - Das ehemals beliebte webbasierte Docker Management-Tool Portainer
   wird die neue Version 3 nicht mehr als Freie Software anbieten, sondern auf
   eine Source Available Lizenz (BSL 1.1) setzen.

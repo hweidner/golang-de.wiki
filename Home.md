@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.10.2026 - Am kommenden Donnerstag (8.10.) werden Go 1.27.2 und 1.26.9 veröffentlicht.
+Darin werden Sicherheitsprobleme aus zehn CVEs beseitigt,
+deren Inhalt wie immer nicht im Vorfeld bekannt ist.
+
 20.09.2026 - Das ehemals beliebte webbasierte Docker Management-Tool Portainer
 wird die neue Version 3 nicht mehr als Freie Software anbieten, sondern auf
 eine Source Available Lizenz (BSL 1.1) setzen.
@@ -35,13 +39,6 @@ Alternative in Go unter BSD Lizenz.
 geschriebenes Tool zur Migration von Oracle und MySQL/MariaDB Datenbanken nach
 PostgreSQL. Es hat jetzt [die Version 1.0
 erreicht](https://www.postgresql.org/about/news/postgresql-migrator-10-first-stable-release-3377/).
-
-01.09.2026 - Mit Go 1.27.1 (und 1.26.8) gibt es das erste Update für Go 1.27,
-in dem kleinere Fehler in allen Subsystemen behoben werden.
-
-19.08.2026 - Heute wurden [Go 1.27.0](https://go.dev/doc/go1.27),
-1.26.6 und 1.25.14 veröffentlicht.
-Letzteres dürfte damit das letzte Release der Version 1.25 gewesen sein.
 
 [Alle Nachrichten](News)
 
