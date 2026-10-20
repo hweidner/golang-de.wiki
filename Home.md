@@ -26,10 +26,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 ## News
 
 20.10.2026 - Heute wurden ohne vorherige Ankündigung Go 1.27.3 und 1.26.10
-freigegeben. Die einzige Änderung ist die Einführung einer Blockliste mit
-acht [offenbar komprommittierten
+freigegeben. Die
+[einzige Änderung](https://github.com/golang/go/issues?q=milestone%3AGo1.27.3+label%3ACherryPickApproved)
+ist die Einführung einer Blockliste mit acht [offenbar komprommittierten
 Intermediate-Zertifikaten](https://www.golem.de/news/web-zertifikate-kompromittierte-schluessel-gefaehrden-tls-verbindungen-2610-214314.html),
 die von der x509 Zertifikatskettenvalidierung ausgeschlossen werden.
+([Artikel bei Heise](https://heise.de/-11494412))
 
 06.10.2026 - Am kommenden Donnerstag (8.10.) werden Go 1.27.2 und 1.26.9 veröffentlicht.
 Darin werden Sicherheitsprobleme aus zehn CVEs beseitigt,
