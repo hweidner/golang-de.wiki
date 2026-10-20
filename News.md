@@ -2,6 +2,11 @@
 
 # 2026
 
+* 20.10.2026 - Heute wurden ohne vorherige Ankündigung Go 1.27.3 und 1.26.10
+  freigegeben. Die einzige Änderung ist die Einführung einer Blockliste mit
+  acht [offenbar komprommittierten
+  Intermediate-Zertifikaten](https://www.golem.de/news/web-zertifikate-kompromittierte-schluessel-gefaehrden-tls-verbindungen-2610-214314.html),
+  die von der x509 Zertifikatskettenvalidierung ausgeschlossen werden.
 * 06.10.2026 - Am kommenden Donnerstag (8.10.) werden Go 1.27.2 und 1.26.9 veröffentlicht.
   Darin werden Sicherheitsprobleme aus zehn CVEs beseitigt,
   deren Inhalt wie immer nicht im Vorfeld bekannt ist.
