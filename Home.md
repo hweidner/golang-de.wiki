@@ -25,6 +25,18 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+25.10.2026 - Nächsten Dienstag (27.10.) wird es ein Update für das Go-Modul
+[golang.org/x/net](https://pkg.go.dev/golang.org/x/net) geben,
+bei dem im Package golang.org/x/net/html das Sicherheitsproblem
+[CVE-2026-97045](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97045)
+behoben wird. Die Module und Packages unter golang.org/x gehören nicht zum
+Kern von Go, der dem
+[sechsmonatigen Veröffentlichungszyklus](https://go.dev/wiki/Go-Release-Cycle)
+und dem
+[Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat) unterliegt,
+sind aber offizielle Ressourcen des Go Projektes, für die der
+[Go Sicherheitsprozess](https://go.dev/doc/security/policy) gilt.
+
 20.10.2026 - Heute wurden ohne vorherige Ankündigung Go 1.27.3 und 1.26.10
 freigegeben. Die
 [einzige Änderung](https://github.com/golang/go/issues?q=milestone%3AGo1.27.3+label%3ACherryPickApproved)
@@ -33,20 +45,11 @@ Intermediate-Zertifikaten](https://www.golem.de/news/web-zertifikate-kompromitti
 die von der x509 Zertifikatskettenvalidierung ausgeschlossen werden.
 ([Artikel bei Heise](https://heise.de/-11494412))
 
-06.10.2026 - Am kommenden Donnerstag (8.10.) werden Go 1.27.2 und 1.26.9 veröffentlicht.
-Darin werden Sicherheitsprobleme aus zehn CVEs beseitigt,
-deren Inhalt wie immer nicht im Vorfeld bekannt ist.
-
 20.09.2026 - Das ehemals beliebte webbasierte Docker Management-Tool Portainer
 wird die neue Version 3 nicht mehr als Freie Software anbieten, sondern auf
 eine Source Available Lizenz (BSL 1.1) setzen.
 [Arcane](https://github.com/getarcaneapp/arcane) ist eine vielversprechende
 Alternative in Go unter BSD Lizenz.
-
-12.09.2026 - [pg_migrate](https://gitlab.com/dalibo/pg_migrate) ist ein in Go
-geschriebenes Tool zur Migration von Oracle und MySQL/MariaDB Datenbanken nach
-PostgreSQL. Es hat jetzt [die Version 1.0
-erreicht](https://www.postgresql.org/about/news/postgresql-migrator-10-first-stable-release-3377/).
 
 [Alle Nachrichten](News)
 

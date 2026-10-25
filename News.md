@@ -2,6 +2,17 @@
 
 # 2026
 
+* 25.10.2026 - Nächsten Dienstag (27.10.) wird es ein Update für das Go-Modul
+  [golang.org/x/net](https://pkg.go.dev/golang.org/x/net) geben,
+  bei dem im Package golang.org/x/net/html das Sicherheitsproblem
+  [CVE-2026-97045](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97045)
+  behoben wird. Die Module und Packages unter golang.org/x gehören nicht zum
+  Kern von Go, der dem
+  [sechsmonatigen Veröffentlichungszyklus](https://go.dev/wiki/Go-Release-Cycle)
+  und dem
+  [Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat) unterliegt,
+  sind aber offizielle Ressourcen des Go Projektes, für die der
+  [Go Sicherheitsprozess](https://go.dev/doc/security/policy) gilt.
 * 20.10.2026 - Heute wurden ohne vorherige Ankündigung Go 1.27.3 und 1.26.10
   freigegeben. Die
   [einzige Änderung](https://github.com/golang/go/issues?q=milestone%3AGo1.27.3+label%3ACherryPickApproved)
