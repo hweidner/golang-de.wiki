@@ -2,6 +2,9 @@
 
 # 2026
 
+* 06.11.2026 - Es sind wieder Security Updates in Form von Go 1.27.4 und
+  1.16.11 angekündigt, die am kommenden Dienstag (10.11.) erscheinen sollen
+  und zwölf CVEs behandeln.
 * 25.10.2026 - Nächsten Dienstag (27.10.) wird es ein Update für das Go-Modul
   [golang.org/x/net](https://pkg.go.dev/golang.org/x/net) geben,
   bei dem im Package golang.org/x/net/html das Sicherheitsproblem

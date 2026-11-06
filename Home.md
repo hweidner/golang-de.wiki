@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+06.11.2026 - Es sind wieder Security Updates in Form von Go 1.27.4 und
+1.16.11 angekündigt, die am kommenden Dienstag (10.11.) erscheinen sollen
+und zwölf CVEs behandeln.
+
 25.10.2026 - Nächsten Dienstag (27.10.) wird es ein Update für das Go-Modul
 [golang.org/x/net](https://pkg.go.dev/golang.org/x/net) geben,
 bei dem im Package golang.org/x/net/html das Sicherheitsproblem
@@ -44,12 +48,6 @@ ist die Einführung einer Blockliste mit acht [offenbar komprommittierten
 Intermediate-Zertifikaten](https://www.golem.de/news/web-zertifikate-kompromittierte-schluessel-gefaehrden-tls-verbindungen-2610-214314.html),
 die von der x509 Zertifikatskettenvalidierung ausgeschlossen werden.
 ([Artikel bei Heise](https://heise.de/-11494412))
-
-20.09.2026 - Das ehemals beliebte webbasierte Docker Management-Tool Portainer
-wird die neue Version 3 nicht mehr als Freie Software anbieten, sondern auf
-eine Source Available Lizenz (BSL 1.1) setzen.
-[Arcane](https://github.com/getarcaneapp/arcane) ist eine vielversprechende
-Alternative in Go unter BSD Lizenz.
 
 [Alle Nachrichten](News)
 
