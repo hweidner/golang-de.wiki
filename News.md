@@ -2,6 +2,11 @@
 
 # 2026
 
+* 07.11.2026 - [Node64](https://github.com/ipv64net/node64) ist ein freies
+  (Apache 2 Lizenz), in Go geschriebenes Dashboard für das Heimnetz. Es bietet
+  DNS mit Adblocker, ReverseProxy und Monitoring eigener Dienste. Die optionale
+  Kopplung mit dem DynDNS Provider IPv64 ermöglicht externes Monitoring, VPN
+  Tunnels und einen verteilten Honeypot.
 * 06.11.2026 - Es sind wieder Security Updates in Form von Go 1.27.4 und
   1.16.11 angekündigt, die am kommenden Dienstag (10.11.) erscheinen sollen
   und zwölf CVEs behandeln.
