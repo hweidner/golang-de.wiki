@@ -107,6 +107,9 @@ Implementierungen von Go.
   weitere Features ergänzt und nach Go übersetzt. Zu den Features gehören
   Sum Types, vereinfachte Fehlerbehandlung und Konstrukte der Funktionalen
   Programmierung.
+- [Go++](https://github.com/telgatech/gpp) erweitert Go um Features aus anderen
+  Sprachen wie Vererbung, Funktionsüberladung oder Exceptions und ist ein
+  Transpiler nach Go.
 
 ## Preprocessors
 
