@@ -2,6 +2,11 @@
 
 # 2026
 
+* 28.11.2026 - Gestern ist die Entwicklung des nächsten Go Releases 1.28 in
+  den Freeze-Status übergegangen; es werden noch noch Fehler behoben, aber keine
+  neuen Features mehr aufgenommen. Wie immer informieren die
+  [Draft Release Notes](https://tip.golang.org/doc/go1.28) über die zu
+  Änderungen. Go 1.28 soll im Februar 2027 veröffentlicht werden.
 * 07.11.2026 - [Node64](https://github.com/ipv64net/node64) ist ein freies
   (Apache 2 Lizenz), in Go geschriebenes Dashboard für das Heimnetz. Es bietet
   DNS mit Adblocker, ReverseProxy und Monitoring eigener Dienste. Die optionale

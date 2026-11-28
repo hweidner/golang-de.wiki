@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+28.11.2026 - Gestern ist die Entwicklung des nächsten Go Releases 1.28 in
+den Freeze-Status übergegangen; es werden noch noch Fehler behoben, aber keine
+neuen Features mehr aufgenommen. Wie immer informieren die
+[Draft Release Notes](https://tip.golang.org/doc/go1.28) über die zu
+Änderungen. Go 1.28 soll im Februar 2027 veröffentlicht werden.
+
 07.11.2026 - [Node64](https://github.com/ipv64net/node64) ist ein freies
 (Apache 2 Lizenz), in Go geschriebenes Dashboard für das Heimnetz. Es bietet
 DNS mit Adblocker, ReverseProxy und Monitoring eigener Dienste. Die optionale
@@ -46,14 +52,6 @@ und dem
 [Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat) unterliegt,
 sind aber offizielle Ressourcen des Go Projektes, für die der
 [Go Sicherheitsprozess](https://go.dev/doc/security/policy) gilt.
-
-20.10.2026 - Heute wurden ohne vorherige Ankündigung Go 1.27.3 und 1.26.10
-freigegeben. Die
-[einzige Änderung](https://github.com/golang/go/issues?q=milestone%3AGo1.27.3+label%3ACherryPickApproved)
-ist die Einführung einer Blockliste mit acht [offenbar komprommittierten
-Intermediate-Zertifikaten](https://www.golem.de/news/web-zertifikate-kompromittierte-schluessel-gefaehrden-tls-verbindungen-2610-214314.html),
-die von der x509 Zertifikatskettenvalidierung ausgeschlossen werden.
-([Artikel bei Heise](https://heise.de/-11494412))
 
 [Alle Nachrichten](News)
 
