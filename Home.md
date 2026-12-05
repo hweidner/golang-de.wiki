@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+05.12.2026 - Nächsten Dienstag (8.12.) gibt es wieder ein Security Update
+in Form von Go 1.27.5 und 1.26.12. Darin werden Schwachstellen zu sechs
+CVEs behandelt, deren Inhalt wie immer nicht vorab bekannt ist.
+
 28.11.2026 - Gestern ist die Entwicklung des nächsten Go Releases 1.28 in
 den Freeze-Status übergegangen; es werden noch noch Fehler behoben, aber keine
 neuen Features mehr aufgenommen. Wie immer informieren die
@@ -36,22 +40,6 @@ neuen Features mehr aufgenommen. Wie immer informieren die
 DNS mit Adblocker, ReverseProxy und Monitoring eigener Dienste. Die optionale
 Kopplung mit dem DynDNS Provider IPv64 ermöglicht externes Monitoring, VPN
 Tunnels und einen verteilten Honeypot.
-
-06.11.2026 - Es sind wieder Security Updates in Form von Go 1.27.4 und
-1.16.11 angekündigt, die am kommenden Dienstag (10.11.) erscheinen sollen
-und zwölf CVEs behandeln.
-
-25.10.2026 - Nächsten Dienstag (27.10.) wird es ein Update für das Go-Modul
-[golang.org/x/net](https://pkg.go.dev/golang.org/x/net) geben,
-bei dem im Package golang.org/x/net/html das Sicherheitsproblem
-[CVE-2026-97045](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97045)
-behoben wird. Die Module und Packages unter golang.org/x gehören nicht zum
-Kern von Go, der dem
-[sechsmonatigen Veröffentlichungszyklus](https://go.dev/wiki/Go-Release-Cycle)
-und dem
-[Go 1 Kompatibilitätsversprechen](https://go.dev/doc/go1compat) unterliegt,
-sind aber offizielle Ressourcen des Go Projektes, für die der
-[Go Sicherheitsprozess](https://go.dev/doc/security/policy) gilt.
 
 [Alle Nachrichten](News)
 

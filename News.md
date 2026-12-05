@@ -2,6 +2,9 @@
 
 # 2026
 
+* 05.12.2026 - Nächsten Dienstag (8.12.) gibt es wieder ein Security Update
+  in Form von Go 1.27.5 und 1.26.12. Darin werden Schwachstellen zu sechs
+  CVEs behandelt, deren Inhalt wie immer nicht vorab bekannt ist.
 * 28.11.2026 - Gestern ist die Entwicklung des nächsten Go Releases 1.28 in
   den Freeze-Status übergegangen; es werden noch noch Fehler behoben, aber keine
   neuen Features mehr aufgenommen. Wie immer informieren die
