@@ -2,6 +2,9 @@
 
 # 2026
 
+* 05.12.2026 - Laravel ist ein beliebtes Framework für MVC Applikationen in PHP.
+  Mit [Laravel-Go](https://laravel.com/go) wurde nun auch eine Variante für Go
+  vorgestellt.
 * 05.12.2026 - Nächsten Dienstag (8.12.) gibt es wieder ein Security Update
   in Form von Go 1.27.5 und 1.26.12. Darin werden Schwachstellen zu sechs
   CVEs behandelt, deren Inhalt wie immer nicht vorab bekannt ist.
