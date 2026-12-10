@@ -2,6 +2,11 @@
 
 # 2026
 
+* 09.12.2026 - Datadog hat den PostgreSQL Verbindungsproxy
+  [pg-proxy](https://github.com/DataDog/pg-proxy) als freie Software (Apache 2
+  Lizenz) veröffentlicht. Der Proxy bildet kurzlebige einzelne Verbindungen
+  von Client-Applikationen auf einen Connection Pool ab und entlastet damit
+  den Datenbankserver vom häufigen Auf- und Abbau von Verbindungen.
 * 05.12.2026 - Laravel ist ein beliebtes Framework für MVC Applikationen in PHP.
   Mit [Laravel-Go](https://laravel.com/go) wurde nun auch eine Variante für Go
   vorgestellt.

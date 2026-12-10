@@ -212,6 +212,9 @@ englisch).
 - [go-lua](https://github.com/Shopify/go-lua) ist ein LUA Interpreter in Go.
 - [golua](https://github.com/arnodel/golua) ist ein Compiler und eine Runtime
   für Lua.
+- [modernc.org/lua](https://pkg.go.dev/modernc.org/lua) ist ein Embedded
+  LUA Interpreter in Go, der durch automatische Übersetzung der Original
+  LUA Implementierung von C nach Go entstanden ist.
 
 ## Perl
 

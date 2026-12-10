@@ -25,6 +25,12 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+09.12.2026 - Datadog hat den PostgreSQL Verbindungsproxy
+[pg-proxy](https://github.com/DataDog/pg-proxy) als freie Software (Apache 2
+Lizenz) veröffentlicht. Der Proxy bildet kurzlebige einzelne Verbindungen
+von Client-Applikationen auf einen Connection Pool ab und entlastet damit
+den Datenbankserver vom häufigen Auf- und Abbau von Verbindungen.
+
 05.12.2026 - Laravel ist ein beliebtes Framework für MVC Applikationen in PHP.
 Mit [Laravel-Go](https://laravel.com/go) wurde nun auch eine Variante für Go
 vorgestellt.
@@ -38,12 +44,6 @@ den Freeze-Status übergegangen; es werden noch noch Fehler behoben, aber keine
 neuen Features mehr aufgenommen. Wie immer informieren die
 [Draft Release Notes](https://tip.golang.org/doc/go1.28) über die zu
 Änderungen. Go 1.28 soll im Februar 2027 veröffentlicht werden.
-
-07.11.2026 - [Node64](https://github.com/ipv64net/node64) ist ein freies
-(Apache 2 Lizenz), in Go geschriebenes Dashboard für das Heimnetz. Es bietet
-DNS mit Adblocker, ReverseProxy und Monitoring eigener Dienste. Die optionale
-Kopplung mit dem DynDNS Provider IPv64 ermöglicht externes Monitoring, VPN
-Tunnels und einen verteilten Honeypot.
 
 [Alle Nachrichten](News)
 
