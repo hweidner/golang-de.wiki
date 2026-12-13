@@ -25,6 +25,15 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+13.12.2026 - Auf der größten europäischen Open Source Entwicklerkonferenz
+[FOSDEM](https://fosdem.org/) am 30./31.1.2027 gibt es auch 2027 wieder einen
+[Go Devroom](https://fosdem.org/2027/schedule/track/go/).
+
+13.12.2026 - [LCM (Linux Centralized Management)](https://gitlab.techeve.de/techeve/lcm)
+ist ein freies (AGPLv3) webbasiertes Tool in Go zur zentralen Verwaltung von
+Paketinstallationen und Updates von Linux Systemen. Es werden verschiedene
+Paketmanager wie DPKG/APT, RPM/DNF, APK oder Pacman unterstützt.
+
 09.12.2026 - Datadog hat den PostgreSQL Verbindungsproxy
 [pg-proxy](https://github.com/DataDog/pg-proxy) als freie Software (Apache 2
 Lizenz) veröffentlicht. Der Proxy bildet kurzlebige einzelne Verbindungen
@@ -38,12 +47,6 @@ vorgestellt.
 05.12.2026 - Nächsten Dienstag (8.12.) gibt es wieder ein Security Update
 in Form von Go 1.27.5 und 1.26.12. Darin werden Schwachstellen zu sechs
 CVEs behandelt, deren Inhalt wie immer nicht vorab bekannt ist.
-
-28.11.2026 - Gestern ist die Entwicklung des nächsten Go Releases 1.28 in
-den Freeze-Status übergegangen; es werden noch noch Fehler behoben, aber keine
-neuen Features mehr aufgenommen. Wie immer informieren die
-[Draft Release Notes](https://tip.golang.org/doc/go1.28) über die zu
-Änderungen. Go 1.28 soll im Februar 2027 veröffentlicht werden.
 
 [Alle Nachrichten](News)
 

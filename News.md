@@ -2,6 +2,13 @@
 
 # 2026
 
+* 13.12.2026 - Auf der größten europäischen Open Source Entwicklerkonferenz
+  [FOSDEM](https://fosdem.org/) am 30./31.1.2027 gibt es auch 2027 wieder einen
+  [Go Devroom](https://fosdem.org/2027/schedule/track/go/).
+* 13.12.2026 - [LCM (Linux Centralized Management)](https://gitlab.techeve.de/techeve/lcm)
+  ist ein freies (AGPLv3) webbasiertes Tool in Go zur zentralen Verwaltung von
+  Paketinstallationen und Updates von Linux Systemen. Es werden verschiedene
+  Paketmanager wie DPKG/APT, RPM/DNF, APK oder Pacman unterstützt.
 * 09.12.2026 - Datadog hat den PostgreSQL Verbindungsproxy
   [pg-proxy](https://github.com/DataDog/pg-proxy) als freie Software (Apache 2
   Lizenz) veröffentlicht. Der Proxy bildet kurzlebige einzelne Verbindungen
