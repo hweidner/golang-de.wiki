@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+18.12.2026 - [Popeye](https://github.com/derailed/popeye)
+scannt Kubernetes Cluster nach Konfigurationsfehlern, blockierten
+Ressourcen und anderem Optimierungspotenzial.
+
 13.12.2026 - Auf der größten europäischen Open Source Entwicklerkonferenz
 [FOSDEM](https://fosdem.org/) am 30./31.1.2027 gibt es auch 2027 wieder einen
 [Go Devroom](https://fosdem.org/2027/schedule/track/go/).
