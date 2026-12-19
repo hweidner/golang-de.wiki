@@ -2,6 +2,12 @@
 
 # 2026
 
+* 19.12.2026 - Vorgestern wurde der erste Release Candidate von Go 1.28
+  veröffentlicht.
+  Die [vorläuigen Go 1.28 Release Notes](https://tip.golang.org/doc/go1.28)
+  geben Einblick in die Änderungen. Darunter sind neben einer kleinen
+  Sprachänderung hauptsächlich Performance-Verbesserungen und Weiterentwicklung
+  der Kryptographie in Richtung Post-Quanten-Krypto.
 * 18.12.2026 - [Popeye](https://github.com/derailed/popeye)
   scannt Kubernetes Cluster nach Konfigurationsfehlern, blockierten
   Ressourcen und anderem Optimierungspotenzial.
