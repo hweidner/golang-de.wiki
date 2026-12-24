@@ -2,6 +2,9 @@
 
 # 2026
 
+* 23.12.2026 - [gonn](https://github.com/isotopp/gonn) ist ein Server für
+  Usenet News in Go, veröffentlicht unter der
+  [Unlicense](https://en.wikipedia.org/wiki/Unlicense).
 * 19.12.2026 - Vorgestern wurde der erste Release Candidate von Go 1.28
   veröffentlicht.
   Die [vorläuigen Go 1.28 Release Notes](https://tip.golang.org/doc/go1.28)

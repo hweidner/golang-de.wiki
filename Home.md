@@ -25,6 +25,10 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+23.12.2026 - [gonn](https://github.com/isotopp/gonn) ist ein Server für
+Usenet News in Go, veröffentlicht unter der
+[Unlicense](https://en.wikipedia.org/wiki/Unlicense).
+
 19.12.2026 - Vorgestern wurde der erste Release Candidate von Go 1.28
 veröffentlicht.
 Die [vorläuigen Go 1.28 Release Notes](https://tip.golang.org/doc/go1.28)
@@ -50,10 +54,6 @@ Paketmanager wie DPKG/APT, RPM/DNF, APK oder Pacman unterstützt.
 Lizenz) veröffentlicht. Der Proxy bildet kurzlebige einzelne Verbindungen
 von Client-Applikationen auf einen Connection Pool ab und entlastet damit
 den Datenbankserver vom häufigen Auf- und Abbau von Verbindungen.
-
-05.12.2026 - Laravel ist ein beliebtes Framework für MVC Applikationen in PHP.
-Mit [Laravel-Go](https://laravel.com/go) wurde nun auch eine Variante für Go
-vorgestellt.
 
 [Alle Nachrichten](News)
 
