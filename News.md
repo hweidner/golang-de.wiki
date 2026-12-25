@@ -2,6 +2,12 @@
 
 # 2026
 
+* 25.12.2026 - Das freie (GPLv3) Tool
+  [Distrobox](https://github.com/89luca89/distrobox) wurde in Version 2 in Go
+  komplett neu geschrieben.
+  Distribox ermöglicht es, im Terminal verschiedene Linux-Distributionen zu
+  starten, um darin etwas auszuprobieren oder auf Pakete zuzugreifen, die es
+  in der Distribution des Hosts nicht gibt.
 * 23.12.2026 - [gonn](https://github.com/isotopp/gonn) ist ein Server für
   Usenet News in Go, veröffentlicht unter der
   [Unlicense](https://en.wikipedia.org/wiki/Unlicense).

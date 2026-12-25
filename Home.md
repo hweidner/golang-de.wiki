@@ -25,6 +25,13 @@ sollten, schreibt mir an hweidner (at) gmx (dot) net oder per [Telegram](http://
 
 ## News
 
+25.12.2026 - Das freie (GPLv3) Tool
+[Distrobox](https://github.com/89luca89/distrobox) wurde in Version 2 in Go
+komplett neu geschrieben.
+Distribox ermöglicht es, im Terminal verschiedene Linux-Distributionen zu
+starten, um darin etwas auszuprobieren oder auf Pakete zuzugreifen, die es
+in der Distribution des Hosts nicht gibt.
+
 23.12.2026 - [gonn](https://github.com/isotopp/gonn) ist ein Server für
 Usenet News in Go, veröffentlicht unter der
 [Unlicense](https://en.wikipedia.org/wiki/Unlicense).
@@ -48,12 +55,6 @@ Ressourcen und anderem Optimierungspotenzial.
 ist ein freies (AGPLv3) webbasiertes Tool in Go zur zentralen Verwaltung von
 Paketinstallationen und Updates von Linux Systemen. Es werden verschiedene
 Paketmanager wie DPKG/APT, RPM/DNF, APK oder Pacman unterstützt.
-
-09.12.2026 - Datadog hat den PostgreSQL Verbindungsproxy
-[pg-proxy](https://github.com/DataDog/pg-proxy) als freie Software (Apache 2
-Lizenz) veröffentlicht. Der Proxy bildet kurzlebige einzelne Verbindungen
-von Client-Applikationen auf einen Connection Pool ab und entlastet damit
-den Datenbankserver vom häufigen Auf- und Abbau von Verbindungen.
 
 [Alle Nachrichten](News)
 
